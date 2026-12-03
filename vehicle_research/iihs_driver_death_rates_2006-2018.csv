@@ -1,0 +1,757 @@
+study_period,rated_model_year,vehicle_category,size_class,make,model,drive,vehicle,model_years,model_year_start,model_year_end,exposure_vehicle_years,overall_death_rate,ci_low,ci_high,multi_vehicle_rate,single_vehicle_rate,sv_rollover_rate,source_file,source_page
+2006-09,2008,4-door car,mini,Toyota,Yaris,,Toyota Yaris,2007-08,2007,2008,240623,65,50,79,47,18,7,2006-09deaths.pdf,1
+2006-09,2008,4-door car,mini,Hyundai,Accent,,Hyundai Accent,2006-08,2006,2008,117875,70,53,87,42,28,14,2006-09deaths.pdf,1
+2006-09,2008,4-door car,mini,Kia,Rio,,Kia Rio,2006-08,2006,2008,161985,89,72,105,64,25,10,2006-09deaths.pdf,1
+2006-09,2008,4-door car,mini,Chevrolet,Aveo,,Chevrolet Aveo,2007-08,2007,2008,114817,119,92,146,60,60,33,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Toyota,Prius,,Toyota Prius,2007-08,2007,2008,479386,52,43,61,40,12,5,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Mazda,3,,Mazda 3,2005-08,2005,2008,670984,52,45,58,22,29,13,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Honda,Civic Hybrid,,Honda Civic Hybrid,2006-08,2006,2008,186527,53,40,67,42,12,6,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Honda,Civic,,Honda Civic,2006-08,2006,2008,1153249,55,49,61,33,21,5,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Ford,Focus,,Ford Focus,2008,2008,2008,148431,60,43,76,49,11,5,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Suzuki,Forenza,,Suzuki Forenza,2005-08,2005,2008,290549,62,53,72,36,26,13,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Nissan,Sentra,,Nissan Sentra,2007-08,2007,2008,296907,65,52,78,23,42,13,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Toyota,Corolla,,Toyota Corolla,2005-08,2005,2008,3026580,66,62,71,46,20,10,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Hyundai,Elantra,,Hyundai Elantra,2007-08,2007,2008,268744,80,66,95,59,21,10,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Kia,Spectra,,Kia Spectra,2005-08,2005,2008,502861,87,78,96,49,38,20,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Nissan,Versa,,Nissan Versa,2007-08,2007,2008,168017,96,76,115,36,60,30,2006-09deaths.pdf,1
+2006-09,2008,4-door car,small,Chevrolet,Cobalt,,Chevrolet Cobalt,2005-08,2005,2008,1128364,117,109,125,63,54,23,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Honda,Accord,,Honda Accord,2008,2008,2008,326845,19,13,25,11,8,4,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Ford,Fusion,,Ford Fusion,2008,2008,2008,128494,23,13,33,8,16,0,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Acura,TSX,,Acura TSX,2005-08,2005,2008,324601,23,16,30,4,19,12,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Volkswagen,Jetta,,Volkswagen Jetta,2005-08,2005,2008,796450,27,23,32,14,14,9,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Hyundai,Sonata,,Hyundai Sonata,2006-08,2006,2008,834623,27,22,31,18,9,1,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Toyota,Camry Hybrid,,Toyota Camry Hybrid,2007-08,2007,2008,164364,36,24,48,22,14,7,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Dodge,Avenger,,Dodge Avenger,2008,2008,2008,130254,45,31,59,26,19,0,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Toyota,Camry,,Toyota Camry,2007-08,2007,2008,1306055,46,40,52,31,15,8,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Saturn,Aura,,Saturn Aura,2007-08,2007,2008,185079,46,33,59,46,0,0,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Mazda,6,,Mazda 6,2007-08,2007,2008,134201,60,44,77,48,12,0,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Kia,Optima,,Kia Optima,2006-08,2006,2008,211032,61,49,74,26,35,22,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Pontiac,G6,,Pontiac G6,2007-08,2007,2008,385833,65,53,77,39,26,9,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Chevrolet,Malibu,,Chevrolet Malibu,2008,2008,2008,125488,67,48,85,42,25,0,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Nissan,Altima,,Nissan Altima,2007-08,2007,2008,621441,70,60,80,42,28,12,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Chrysler,Sebring,,Chrysler Sebring,2007-08,2007,2008,201150,76,60,92,30,46,15,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Nissan,Maxima,,Nissan Maxima,2005-08,2005,2008,638139,82,73,91,36,46,20,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Mitsubishi,Galant,,Mitsubishi Galant,2005-08,2005,2008,250916,82,69,96,16,66,29,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Subaru,Legacy,,Subaru Legacy,2005-08,2005,2008,143867,83,66,100,38,45,6,2006-09deaths.pdf,1
+2006-09,2008,4-door car,midsize,Chevrolet,Malibu/Malibu Classic,,Chevrolet Malibu/Malibu Classic,2007-08,2007,2008,237026,99,80,118,67,32,28,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Chrysler,300 Hemi,,Chrysler 300 Hemi,2005-08,2005,2008,484778,35,29,42,15,21,6,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Hyundai,Azera,,Hyundai Azera,2006-08,2006,2008,125175,35,22,47,9,26,9,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Chrysler,300,,Chrysler 300,2005-08,2005,2008,1009445,38,33,43,15,23,11,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Toyota,Avalon,,Toyota Avalon,2005-08,2005,2008,723040,47,40,53,27,20,9,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Dodge,Charger,,Dodge Charger,2006-08,2006,2008,474409,51,44,59,19,32,7,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Pontiac,Grand Prix,,Pontiac Grand Prix,2005-08,2005,2008,959166,59,53,64,40,19,12,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Dodge,Charger Hemi,,Dodge Charger Hemi,2006-08,2006,2008,230078,62,50,74,20,43,12,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Chevrolet,Impala,,Chevrolet Impala,2006-08,2006,2008,1621410,65,59,72,35,29,13,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Buick,LaCrosse,,Buick LaCrosse,2006-08,2006,2008,370868,76,57,95,37,39,11,2006-09deaths.pdf,1
+2006-09,2008,4-door car,large,Buick,Lucerne,,Buick Lucerne,2006-08,2006,2008,485267,77,57,97,54,23,6,2006-09deaths.pdf,1
+2006-09,2008,4-door car,very large,Ford,Crown Victoria,,Ford Crown Victoria,2005-08,2005,2008,466892,33,27,38,20,13,5,2006-09deaths.pdf,1
+2006-09,2008,4-door car,very large,Mercury,Grand Marquis,,Mercury Grand Marquis,2005-08,2005,2008,536965,57,50,65,37,20,3,2006-09deaths.pdf,1
+2006-09,2008,2-door car,mini,Toyota,Yaris,,Toyota Yaris,2007-08,2007,2008,132721,79,61,98,46,33,7,2006-09deaths.pdf,1
+2006-09,2008,2-door car,small,Honda,Civic,,Honda Civic,2006-08,2006,2008,491322,64,54,74,34,30,15,2006-09deaths.pdf,1
+2006-09,2008,2-door car,small,Hyundai,Tiburon,,Hyundai Tiburon,2005-08,2005,2008,165081,96,82,110,33,63,22,2006-09deaths.pdf,1
+2006-09,2008,2-door car,midsize,Toyota,Camry Solara convertible,,Toyota Camry Solara convertible,2005-08,2005,2008,192085,27,17,37,21,7,0,2006-09deaths.pdf,1
+2006-09,2008,2-door car,midsize,Mitsubishi,Eclipse,,Mitsubishi Eclipse,2006-08,2006,2008,151399,82,66,99,31,51,46,2006-09deaths.pdf,1
+2006-09,2008,sports car,mini,Mazda,Miata MX-5,,Mazda Miata MX-5,2006-08,2006,2008,101952,83,61,104,62,21,21,2006-09deaths.pdf,1
+2006-09,2008,sports car,small,Mercedes-Benz,SLK-Class,,Mercedes-Benz SLK-Class,2005-08,2005,2008,101150,47,27,67,47,0,0,2006-09deaths.pdf,1
+2006-09,2008,sports car,small,Pontiac,Solstice convertible,,Pontiac Solstice convertible,2006-08,2006,2008,107662,63,45,80,9,54,36,2006-09deaths.pdf,1
+2006-09,2008,sports car,midsize,Chevrolet,Corvette 2-door,,Chevrolet Corvette 2-door,2005-08,2005,2008,196623,69,56,82,27,41,37,2006-09deaths.pdf,1
+2006-09,2008,sports car,midsize,Nissan,350Z 2-door,,Nissan 350Z 2-door,2005-08,2005,2008,150467,143,120,166,53,90,63,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,Saab,9-3 4-door,,Saab 9-3 4-door,2005-08,2005,2008,160496,16,8,24,8,8,8,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,Acura,3.2 TL,,Acura 3.2 TL,2005-08,2005,2008,667804,21,16,26,13,8,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,Audi,A4 4-door,4WD,Audi A4 4-door 4WD,2005-08,2005,2008,189290,28,18,38,21,7,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,Lexus,ES 350,,Lexus ES 350,2007-08,2007,2008,316267,32,22,42,14,18,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,Mercedes-Benz,CLK-Class convertible,,Mercedes CLK-Class convertible,2005-08,2005,2008,112275,33,16,50,20,13,7,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,Lexus,IS 250 4-door,,Lexus IS 250 4-door,2006-08,2006,2008,150891,33,21,45,24,8,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,BMW,3 series 4-door,,BMW 3 series 4-door,2007-08,2007,2008,172597,63,44,81,31,31,16,2006-09deaths.pdf,1
+2006-09,2008,luxury car,midsize,Lincoln,Zephyr/MKZ,,Lincoln Zephyr/MKZ,2006-08,2006,2008,156731,72,53,90,36,36,22,2006-09deaths.pdf,1
+2006-09,2008,luxury car,large,Audi,A6 4-door,4WD,Audi A6 4-door 4WD,2005-08,2005,2008,130298,0,0,28,0,0,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,large,Mercedes-Benz,E-Class 4-door,4WD,Mercedes E-Class 4-door 4WD,2005-08,2005,2008,130696,0,0,43,0,0,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,large,Mercedes-Benz,E-Class 4-door,,Mercedes E-Class 4-door,2005-08,2005,2008,340356,12,7,17,12,0,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,large,Acura,RL,,Acura RL,2005-08,2005,2008,134719,21,10,31,10,10,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,large,Cadillac,STS V6,,Cadillac STS V6,2005-08,2005,2008,183357,38,26,49,13,25,13,2006-09deaths.pdf,1
+2006-09,2008,luxury car,very large,BMW,7 series,,BMW 7 series,2006-08,2006,2008,128483,30,17,43,30,0,0,2006-09deaths.pdf,1
+2006-09,2008,luxury car,very large,Lincoln,Town Car,,Lincoln Town Car,2005-08,2005,2008,357895,54,45,63,28,26,8,2006-09deaths.pdf,1
+2006-09,2008,station wagon,mini,Chevrolet,Aveo,,Chevrolet Aveo,2006-08,2006,2008,137928,58,44,72,35,23,0,2006-09deaths.pdf,1
+2006-09,2008,station wagon,mini,Honda,Fit,,Honda Fit,2007-08,2007,2008,203929,63,49,77,26,37,26,2006-09deaths.pdf,1
+2006-09,2008,station wagon,small,Dodge,Caliber,,Dodge Caliber,2007-08,2007,2008,373770,39,31,47,21,18,14,2006-09deaths.pdf,1
+2006-09,2008,station wagon,small,Toyota,Matrix,,Toyota Matrix,2005-08,2005,2008,471023,54,45,62,33,20,10,2006-09deaths.pdf,1
+2006-09,2008,station wagon,small,Pontiac,Vibe,,Pontiac Vibe,2005-08,2005,2008,464275,61,52,70,48,13,8,2006-09deaths.pdf,1
+2006-09,2008,station wagon,small,Chevrolet,HHR,,Chevrolet HHR,2006-08,2006,2008,547912,73,63,82,41,32,20,2006-09deaths.pdf,1
+2006-09,2008,station wagon,small,Kia,Spectra,,Kia Spectra,2005-08,2005,2008,109620,102,79,125,63,39,24,2006-09deaths.pdf,1
+2006-09,2008,station wagon,midsize,Subaru,Outback,,Subaru Outback,2005-08,2005,2008,591439,40,34,47,17,23,17,2006-09deaths.pdf,1
+2006-09,2008,station wagon,midsize,Mazda,5,,Mazda 5,2006-08,2006,2008,103072,67,44,89,27,40,40,2006-09deaths.pdf,1
+2006-09,2008,station wagon,large,Dodge,Magnum,,Dodge Magnum,2005-08,2005,2008,302443,40,31,48,30,9,0,2006-09deaths.pdf,1
+2006-09,2008,station wagon,large,Dodge,Magnum Hemi,,Dodge Magnum Hemi,2005-08,2005,2008,117156,66,46,87,27,40,20,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Toyota,Sienna,,Toyota Sienna,2008,2008,2008,103030,0,0,36,0,0,0,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Kia,Sedona,,Kia Sedona,2006-08,2006,2008,226792,16,9,22,10,5,0,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Honda,Odyssey,,Honda Odyssey,2005-08,2005,2008,1587331,17,14,20,12,5,3,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Pontiac,Montana SV6,,Pontiac Montana SV6,2005-08,2005,2008,105914,28,14,42,19,9,0,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Chrysler,Town & Country,,Chrysler Town & Country,2008,2008,2008,138882,28,15,41,9,19,0,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Chevrolet,Uplander,,Chevrolet Uplander,2007-08,2007,2008,117755,51,33,68,51,0,0,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Nissan,Quest,,Nissan Quest,2005-08,2005,2008,280057,58,46,70,29,29,10,2006-09deaths.pdf,1
+2006-09,2008,minivan,very large,Dodge,Grand Caravan,,Dodge Grand Caravan,2008,2008,2008,131720,63,42,84,63,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Honda,CR-V,4WD,Honda CR-V,2007-08,2007,2008,381995,7,3,11,4,4,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Jeep,Wrangler 2-door,4WD,Jeep Wrangler 2-door,2007-08,2007,2008,156747,20,12,27,10,10,5,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Toyota,RAV4,4WD,Toyota RAV4,2007-08,2007,2008,274031,33,23,43,14,19,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Kia,Sportage,4WD,Kia Sportage,2005-08,2005,2008,111881,41,24,59,10,31,21,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Subaru,Forester,4WD,Subaru Forester,2005-08,2005,2008,428930,45,37,54,23,23,8,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Hyundai,Tucson,4WD,Hyundai Tucson,2005-08,2005,2008,146206,46,31,62,15,31,15,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Ford,Edge,4WD,Ford Edge,2007-08,2007,2008,137396,0,0,27,0,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Jeep,Grand Cherokee,4WD,Jeep Grand Cherokee,2007-08,2007,2008,220974,11,5,16,0,11,5,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Acura,MDX,4WD,Acura MDX,2007-08,2007,2008,144067,11,3,19,0,11,11,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Lexus,RX 400h,4WD,Lexus RX 400h,2006-08,2006,2008,122154,12,3,21,12,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Mercedes-Benz,M-Class,4WD,Mercedes M-Class,2006-08,2006,2008,209041,14,7,22,14,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Jeep,Wrangler,4WD,Jeep Wrangler,2007-08,2007,2008,110521,17,8,26,0,17,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Honda,Pilot,4WD,Honda Pilot,2006-08,2006,2008,439432,20,14,26,20,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,BMW,X3,4WD,BMW X3,2005-08,2005,2008,255826,24,15,33,12,12,12,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Lexus,RX 350,4WD,Lexus RX 350,2007-08,2007,2008,132859,25,12,38,12,12,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Dodge,Nitro,4WD,Dodge Nitro,2007-08,2007,2008,113586,26,15,38,9,18,18,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Nissan,Xterra,4WD,Nissan Xterra,2006-08,2006,2008,139394,27,17,37,14,14,7,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Volvo,XC90,4WD,Volvo XC90,2005-08,2005,2008,232507,28,18,38,21,7,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Nissan,Pathfinder,4WD,Nissan Pathfinder,2005-08,2005,2008,341596,31,23,39,16,16,8,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Mazda,CX-7,4WD,Mazda CX-7,2007-08,2007,2008,120347,32,18,46,32,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Infiniti,FX35,4WD,Infiniti FX35,2005-08,2005,2008,113394,46,22,70,31,15,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Subaru,B9 Tribeca,4WD,Subaru B9 Tribeca,2006-08,2006,2008,101149,62,39,84,31,31,15,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Cadillac,SRX,4WD,Cadillac SRX,2005-08,2005,2008,196621,63,48,78,19,44,25,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Nissan,Armada,4WD,Nissan Armada,2005-08,2005,2008,107423,0,0,34,0,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Land Rover,LR3,4WD,Land Rover LR3,2005-08,2005,2008,144159,0,0,26,0,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Land Rover,Range Rover Sport,4WD,Land Rover Range Rover Sport,2006-08,2006,2008,112675,0,0,33,0,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Lexus,GX 470,4WD,Lexus GX 470,2005-08,2005,2008,224957,13,7,20,13,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Jeep,Commander,4WD,Jeep Commander,2006-08,2006,2008,318088,22,15,29,7,15,7,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Land Rover,Range Rover,4WD,Land Rover Range Rover,2005-08,2005,2008,111233,22,6,37,0,22,22,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Porsche,Cayenne,4WD,Porsche Cayenne,2005-08,2005,2008,101189,28,13,43,14,14,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Cadillac,Escalade,4WD,Cadillac Escalade,2007-08,2007,2008,102719,33,19,47,11,22,22,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Honda,CR-V,2WD,Honda CR-V,2007-08,2007,2008,229698,22,14,30,22,0,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Toyota,RAV4,2WD,Toyota RAV4,2007-08,2007,2008,191561,34,22,45,20,14,7,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Hyundai,Tucson,2WD,Hyundai Tucson,2005-08,2005,2008,317115,39,31,48,18,21,11,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Ford,Escape,2WD,Ford Escape,2008,2008,2008,107393,42,25,58,31,10,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,small,Kia,Sportage,2WD,Kia Sportage,2005-08,2005,2008,202481,58,45,71,32,27,16,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Honda,Pilot,2WD,Honda Pilot,2006-08,2006,2008,258215,20,13,28,5,15,0,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Ford,Edge,2WD,Ford Edge,2007-08,2007,2008,197524,25,15,34,12,12,6,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Hyundai,Santa Fe,2WD,Hyundai Santa Fe,2007-08,2007,2008,186672,25,16,35,6,19,13,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Nissan,Pathfinder,2WD,Nissan Pathfinder,2005-08,2005,2008,265520,60,48,72,26,34,22,2006-09deaths.pdf,1
+2006-09,2008,SUV,midsize,Nissan,Xterra,2WD,Nissan Xterra,2006-08,2006,2008,130325,72,55,89,29,43,22,2006-09deaths.pdf,1
+2006-09,2008,SUV,large,Nissan,Armada,2WD,Nissan Armada,2005-08,2005,2008,164949,21,12,29,14,7,0,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Dodge,Dakota crew cab,4WD,Dodge Dakota crew cab,2005-08,2005,2008,242096,20,14,26,3,17,9,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Nissan,Frontier crew cab,4WD,Nissan Frontier crew cab,2005-08,2005,2008,132358,22,14,31,11,11,6,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Dodge,Dakota extended cab,4WD,Dodge Dakota extended cab,2005-08,2005,2008,118133,24,14,35,12,12,6,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Toyota,Tacoma extended cab,4WD,Toyota Tacoma extended cab,2005-08,2005,2008,234811,26,20,33,11,16,5,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Toyota,Tacoma crew cab,4WD,Toyota Tacoma crew cab,2005-08,2005,2008,318751,28,22,34,11,17,11,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Chevrolet,Colorado crew cab,4WD,Chevrolet Colorado crew cab,2005-08,2005,2008,202698,73,61,85,17,55,44,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Ford,Ranger extended cab,4WD,Ford Ranger extended cab,2005-08,2005,2008,198988,79,67,91,36,43,27,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Honda,Ridgeline crew cab,4WD,Honda Ridgeline crew cab,2006-08,2006,2008,330716,27,20,33,13,13,3,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Ford,F-150 crew cab,4WD,Ford F-150 crew cab,2005-08,2005,2008,973597,40,36,44,11,29,19,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Dodge,Ram 1500 crew cab,4WD,Dodge Ram 1500 crew cab,2006-08,2006,2008,393302,40,33,47,3,36,26,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Ford,F-150 extended cab,4WD,Ford F-150 extended cab,2005-08,2005,2008,859551,55,50,60,14,42,20,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Ford,F-150,4WD,Ford F-150,2005-08,2005,2008,140226,62,50,74,26,37,18,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Nissan,Titan crew cab,4WD,Nissan Titan crew cab,2008,2008,2008,155863,92,70,114,18,74,68,2006-09deaths.pdf,1
+2006-09,2008,pickup,very large,Dodge,Ram 2500 crew cab,4WD,Dodge Ram 2500 crew cab,2005-08,2005,2008,554865,47,42,53,7,40,33,2006-09deaths.pdf,1
+2006-09,2008,pickup,very large,Dodge,Ram 3500 crew cab,4WD,Dodge Ram 3500 crew cab,2005-08,2005,2008,252509,59,51,68,11,48,39,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Dodge,Dakota extended cab,2WD,Dodge Dakota extended cab,2005-08,2005,2008,166917,41,31,51,28,13,3,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Toyota,Tacoma extended cab,2WD,Toyota Tacoma extended cab,2005-08,2005,2008,304561,42,35,50,16,26,14,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Toyota,Tacoma crew cab,2WD,Toyota Tacoma crew cab,2005-08,2005,2008,384789,51,44,59,18,33,18,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Dodge,Dakota crew cab,2WD,Dodge Dakota crew cab,2005-08,2005,2008,182398,55,44,67,4,51,16,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Chevrolet,Colorado,2WD,Chevrolet Colorado,2005-08,2005,2008,193380,57,47,67,20,37,20,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Chevrolet,Colorado crew cab,2WD,Chevrolet Colorado crew cab,2005-08,2005,2008,219188,60,50,70,15,45,33,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Toyota,Tacoma,2WD,Toyota Tacoma,2005-08,2005,2008,183106,61,50,72,31,31,15,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Nissan,Frontier extended cab,2WD,Nissan Frontier extended cab,2005-08,2005,2008,170058,71,59,84,29,42,21,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Ford,Ranger extended cab,2WD,Ford Ranger extended cab,2005-08,2005,2008,260015,75,65,85,27,48,31,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Nissan,Frontier crew cab,2WD,Nissan Frontier crew cab,2005-08,2005,2008,200768,77,64,90,31,46,27,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Ford,Ranger,2WD,Ford Ranger,2005-08,2005,2008,276227,81,71,91,47,34,17,2006-09deaths.pdf,1
+2006-09,2008,pickup,small,Chevrolet,Colorado extended cab,2WD,Chevrolet Colorado extended cab,2005-08,2005,2008,154104,93,78,108,39,54,31,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Toyota,Tundra crew cab,2WD,Toyota Tundra crew cab,2007-08,2007,2008,169954,23,15,31,9,14,0,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Dodge,Ram 1500,2WD,Dodge Ram 1500,2006-08,2006,2008,126840,36,26,46,9,27,18,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Ford,F-150 crew cab,2WD,Ford F-150 crew cab,2005-08,2005,2008,742974,44,39,50,15,29,14,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Dodge,Ram 1500 crew cab,2WD,Dodge Ram 1500 crew cab,2006-08,2006,2008,370442,49,41,57,9,39,21,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Ford,F-150 extended cab,2WD,Ford F-150 extended cab,2005-08,2005,2008,674825,59,53,65,21,39,19,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Ford,F-150,2WD,Ford F-150,2005-08,2005,2008,700986,65,59,71,24,42,15,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Nissan,Titan extended cab,2WD,Nissan Titan extended cab,2008,2008,2008,138678,111,86,137,35,77,42,2006-09deaths.pdf,1
+2006-09,2008,pickup,large,Nissan,Titan crew cab,2WD,Nissan Titan crew cab,2008,2008,2008,213635,126,102,149,31,94,81,2006-09deaths.pdf,1
+2009-12,2011,4-door car,mini,Chevrolet,Aveo,,Chevrolet Aveo,2008-11,2008,2011,296315,99,55,143,65,31,10,2009-12deaths.pdf,4
+2009-12,2011,4-door car,mini,Hyundai,Accent,,Hyundai Accent,2008-11,2008,2011,273617,120,69,171,65,53,16,2009-12deaths.pdf,4
+2009-12,2011,4-door car,mini,Kia,Rio,,Kia Rio,2008-11,2008,2011,258137,149,94,204,96,54,15,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Toyota,Prius hybrid,,Toyota Prius hybrid,2010-11,2010,2011,622139,16,5,28,9,7,4,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Toyota,Corolla,,Toyota Corolla,2010-11,2010,2011,1114543,32,19,44,18,15,6,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Chevrolet,Cruze,,Chevrolet Cruze,2011,2011,2011,171570,42,4,80,35,4,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Kia,Forte,,Kia Forte,2010-11,2010,2011,190081,46,9,82,31,12,4,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Honda,Civic,,Honda Civic,2008-11,2008,2011,1954222,49,38,61,28,21,8,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Ford,Focus,,Ford Focus,2010-11,2010,2011,410771,70,39,101,55,13,5,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Nissan,Versa hatchback,,Nissan Versa hatchback,2008-11,2008,2011,556730,71,45,96,37,33,20,2009-12deaths.pdf,4
+2009-12,2011,4-door car,small,Nissan,Versa sedan,,Nissan Versa sedan,2008-11,2008,2011,276648,130,75,185,44,87,51,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Subaru,Legacy,4WD,Subaru Legacy 4WD,2010-11,2010,2011,116291,0,0,32,0,0,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Acura,TSX,,Acura TSX,2009-11,2009,2011,216674,7,0,17,7,0,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Volkswagen,CC,,Volkswagen CC,2009-11,2009,2011,101114,8,0,23,0,8,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Honda,Accord,,Honda Accord,2008-11,2008,2011,2758908,19,13,24,12,7,2,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Volkswagen,Jetta,,Volkswagen Jetta,2011,2011,2011,112225,20,0,44,20,0,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Nissan,Maxima,,Nissan Maxima,2009-11,2009,2011,357008,28,12,43,18,10,2,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Toyota,Camry hybrid,,Toyota Camry hybrid,2008-11,2008,2011,294261,29,11,46,19,10,3,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Ford,Fusion,2WD,Ford Fusion 2WD,2010-11,2010,2011,641184,32,17,47,19,14,10,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Hyundai,Sonata,,Hyundai Sonata,2011,2011,2011,280780,34,9,59,11,25,3,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Toyota,Camry,,Toyota Camry,2010-11,2010,2011,1026466,35,23,48,22,12,4,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Chevrolet,Malibu,,Chevrolet Malibu,2009-11,2009,2011,1042795,41,26,56,26,16,6,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Nissan,Altima,,Nissan Altima,2010-11,2010,2011,537497,44,23,66,35,7,3,2009-12deaths.pdf,4
+2009-12,2011,4-door car,midsize,Mazda,6,,Mazda 6,2009-11,2009,2011,222880,54,14,93,34,17,3,2009-12deaths.pdf,4
+2009-12,2011,4-door car,large,Ford,Taurus,2WD,Ford Taurus 2WD,2010-11,2010,2011,154873,20,0,40,10,10,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,large,Chevrolet,Impala,,Chevrolet Impala,2010-11,2010,2011,468830,35,15,56,27,8,2,2009-12deaths.pdf,4
+2009-12,2011,4-door car,large,Toyota,Avalon,,Toyota Avalon,2009-11,2009,2011,145206,37,9,65,22,15,5,2009-12deaths.pdf,4
+2009-12,2011,4-door car,large,Buick,Lacrosse,2WD,Buick Lacrosse 2WD,2010-11,2010,2011,153002,43,7,80,21,25,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,very large,Ford,Crown Victoria,,Ford Crown Victoria,2009-11,2009,2011,193425,4,0,12,4,0,0,2009-12deaths.pdf,4
+2009-12,2011,4-door car,very large,Mercury,Grand Marquis,,Mercury Grand Marquis,2009-11,2009,2011,120360,57,19,95,33,25,0,2009-12deaths.pdf,4
+2009-12,2011,2-door car,mini,Mini,Cooper,,Mini Cooper,2009-11,2009,2011,170586,21,0,48,21,0,0,2009-12deaths.pdf,4
+2009-12,2011,2-door car,mini,Smart,Fortwo coupe,,Smart Fortwo coupe,2008-11,2008,2011,106146,36,4,68,30,7,0,2009-12deaths.pdf,4
+2009-12,2011,2-door car,mini,Hyundai,Accent,,Hyundai Accent,2008-11,2008,2011,227164,86,42,131,43,48,20,2009-12deaths.pdf,4
+2009-12,2011,2-door car,small,Honda,Civic,,Honda Civic,2008-11,2008,2011,535147,76,47,105,46,29,10,2009-12deaths.pdf,4
+2009-12,2011,2-door car,midsize,Honda,Accord,,Honda Accord,2008-11,2008,2011,385871,42,16,68,37,2,0,2009-12deaths.pdf,4
+2009-12,2011,2-door car,large,Dodge,Challenger,,Dodge Challenger,2010-11,2010,2011,104017,29,0,59,0,29,14,2009-12deaths.pdf,4
+2009-12,2011,sports car,large,Chevrolet,Camaro coupe,,Chevrolet Camaro coupe,2010-11,2010,2011,298350,80,48,113,19,60,25,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Audi,A4,4WD,Audi A4 4WD,2009-11,2009,2011,120394,0,0,31,0,0,0,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Acura,TL,2WD,Acura TL 2WD,2009-11,2009,2011,139458,5,0,16,5,0,0,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Mercedes-Benz,C-Class,4WD,Mercedes-Benz C-Class 4WD,2008-11,2008,2011,208643,7,0,18,0,7,0,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,BMW,328i sedan,,BMW 328i sedan,2008-11,2008,2011,322057,7,0,15,5,2,2,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Lexus,ES 350,,Lexus ES 350,2008-11,2008,2011,573619,9,2,16,3,6,1,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,BMW,328xi sedan,,BMW 328xi sedan,2008-11,2008,2011,171409,16,0,42,0,16,0,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Mercedes-Benz,C-Class,2WD,Mercedes-Benz C-Class 2WD,2008-11,2008,2011,368751,10,1,20,4,6,2,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Lexus,IS 250,2WD,Lexus IS 250 2WD,2008-11,2008,2011,220052,16,0,37,7,11,10,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Lexus,IS 250,4WD,Lexus IS 250 4WD,2008-11,2008,2011,120537,30,0,68,0,30,6,2009-12deaths.pdf,4
+2009-12,2011,luxury car,midsize,Infiniti,G37 coupe,2WD,Infiniti G37 coupe 2WD,2008-11,2008,2011,145678,42,12,72,11,31,21,2009-12deaths.pdf,4
+2009-12,2011,luxury car,large,Cadillac,CTS sedan,2WD,Cadillac CTS sedan 2WD,2009-11,2009,2011,143135,21,0,43,6,16,5,2009-12deaths.pdf,4
+2009-12,2011,luxury car,large,Cadillac,DTS,,Cadillac DTS,2008-11,2008,2011,250591,46,22,69,32,15,6,2009-12deaths.pdf,4
+2009-12,2011,luxury car,very large,Lexus,LS 460,2WD,Lexus LS 460 2WD,2008-11,2008,2011,110210,18,0,55,18,0,0,2009-12deaths.pdf,4
+2009-12,2011,station wagon,mini,Chevrolet,Aveo,,Chevrolet Aveo,2009-11,2009,2011,105060,58,17,100,58,0,0,2009-12deaths.pdf,4
+2009-12,2011,station wagon,small,Subaru,Impreza,4WD,Subaru Impreza 4WD,2009-11,2009,2011,111102,25,0,64,25,0,0,2009-12deaths.pdf,5
+2009-12,2011,station wagon,small,Scion,xB,,Scion xB,2008-11,2008,2011,392533,31,16,47,20,11,4,2009-12deaths.pdf,5
+2009-12,2011,station wagon,small,Kia,Soul,,Kia Soul,2010-11,2010,2011,238659,32,12,52,30,3,0,2009-12deaths.pdf,5
+2009-12,2011,station wagon,small,Dodge,Caliber,2WD,Dodge Caliber 2WD,2008-11,2008,2011,574523,39,19,58,19,20,12,2009-12deaths.pdf,5
+2009-12,2011,station wagon,small,Chevrolet,HHR,,Chevrolet HHR,2009-11,2009,2011,397838,61,30,91,34,25,9,2009-12deaths.pdf,5
+2009-12,2011,station wagon,small,Nissan,Cube,,Nissan Cube,2009-11,2009,2011,131761,66,14,118,38,29,6,2009-12deaths.pdf,5
+2009-12,2011,station wagon,midsize,Subaru,Outback,4WD,Subaru Outback 4WD,2010-11,2010,2011,264109,6,0,14,0,6,3,2009-12deaths.pdf,5
+2009-12,2011,station wagon,midsize,Volkswagen,Jetta,,Volkswagen Jetta,2009-11,2009,2011,124544,6,0,18,6,0,0,2009-12deaths.pdf,5
+2009-12,2011,minivan,very large,Honda,Odyssey,,Honda Odyssey,2011,2011,2011,100518,0,0,37,0,0,0,2009-12deaths.pdf,5
+2009-12,2011,minivan,very large,Kia,Sedona,,Kia Sedona,2008-11,2008,2011,221446,16,0,37,16,0,0,2009-12deaths.pdf,5
+2009-12,2011,minivan,very large,Chrysler,Town & Country,,Chrysler Town & Country,2008-11,2008,2011,1109920,25,15,35,16,8,2,2009-12deaths.pdf,5
+2009-12,2011,minivan,very large,Dodge,Grand Caravan,,Dodge Grand Caravan,2008-11,2008,2011,1061095,27,15,39,22,4,1,2009-12deaths.pdf,5
+2009-12,2011,minivan,very large,Toyota,Sienna,2WD,Toyota Sienna 2WD,2011,2011,2011,148898,27,0,66,12,16,15,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Jeep,Compass,2WD,Jeep Compass 2WD,2008-11,2008,2011,114776,7,0,20,7,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Jeep,Patriot,4WD,Jeep Patriot 4WD,2008-11,2008,2011,200988,11,0,25,4,7,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Honda,Element,4WD,Honda Element 4WD,2008-11,2008,2011,123098,12,0,30,7,6,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Honda,CR-V,4WD,Honda CR-V 4WD,2008-11,2008,2011,1249370,17,8,26,9,8,2,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Honda,CR-V,2WD,Honda CR-V 2WD,2008-11,2008,2011,759316,19,8,31,15,3,2,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Toyota,RAV4,4WD,Toyota RAV4 4WD,2008-11,2008,2011,931863,19,8,29,4,16,2,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Subaru,Forester,4WD,Subaru Forester 4WD,2009-11,2009,2011,548808,20,7,33,18,1,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Nissan,Rogue,4WD,Nissan Rogue 4WD,2008-11,2008,2011,513731,25,7,42,12,14,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Ford,Escape,2WD,Ford Escape 2WD,2009-11,2009,2011,541561,27,9,46,16,10,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Jeep,Wrangler 2-door,4WD,Jeep Wrangler 2-door 4WD,2008-11,2008,2011,378918,34,15,52,11,24,12,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Ford,Escape,4WD,Ford Escape 4WD,2009-11,2009,2011,384876,35,16,54,28,8,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Toyota,RAV4,2WD,Toyota RAV4 2WD,2008-11,2008,2011,561569,35,14,55,12,25,10,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Nissan,Rogue,2WD,Nissan Rogue 2WD,2008-11,2008,2011,299848,42,16,67,28,12,5,2009-12deaths.pdf,5
+2009-12,2011,SUV,small,Jeep,Patriot,2WD,Jeep Patriot 2WD,2008-11,2008,2011,248487,57,20,95,44,9,3,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Kia,Sorento,2WD,Kia Sorento 2WD,2011,2011,2011,106363,0,0,35,0,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Toyota,Highlander hybrid,4WD,Toyota Highlander hybrid 4WD,2008-11,2008,2011,141251,0,0,26,0,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Honda,Pilot,4WD,Honda Pilot 4WD,2009-11,2009,2011,344213,2,0,7,0,2,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Chevrolet,Equinox,2WD,Chevrolet Equinox 2WD,2010-11,2010,2011,302463,5,0,12,3,2,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Chevrolet,Equinox,4WD,Chevrolet Equinox 4WD,2010-11,2010,2011,151440,5,0,15,5,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Ford,Flex,2WD,Ford Flex 2WD,2009-11,2009,2011,151479,5,0,15,0,5,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Mazda,CX-9,4WD,Mazda CX-9 4WD,2008-11,2008,2011,143907,5,0,16,0,5,5,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Jeep,Grand Cherokee,4WD,Jeep Grand Cherokee 4WD,2011,2011,2011,108237,7,0,21,7,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Toyota,Highlander,2WD,Toyota Highlander 2WD,2008-11,2008,2011,387923,7,0,18,5,2,2,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Honda,Pilot,2WD,Honda Pilot 2WD,2009-11,2009,2011,180017,11,0,34,0,11,12,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Hyundai,Santa Fe,4WD,Hyundai Santa Fe 4WD,2008-11,2008,2011,259481,12,0,24,0,12,6,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Mazda,CX-9,2WD,Mazda CX-9 2WD,2008-11,2008,2011,126339,12,0,29,0,12,6,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Dodge,Nitro,4WD,Dodge Nitro 4WD,2008-11,2008,2011,170978,13,0,29,5,9,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Toyota,Venza,4WD,Toyota Venza 4WD,2009-11,2009,2011,118931,13,0,31,7,6,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Ford,Edge,2WD,Ford Edge 2WD,2008-11,2008,2011,625197,14,3,25,4,10,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Toyota,Highlander,4WD,Toyota Highlander 4WD,2008-11,2008,2011,530715,14,0,28,14,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Hyundai,Santa Fe,2WD,Hyundai Santa Fe 2WD,2008-11,2008,2011,476958,16,1,32,11,5,5,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Toyota,FJ Cruiser,4WD,Toyota FJ Cruiser 4WD,2008-11,2008,2011,170822,18,0,36,5,13,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Jeep,Liberty,4WD,Jeep Liberty 4WD,2008-11,2008,2011,449619,19,4,35,7,14,2,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Jeep,Wrangler 4-door,4WD,Jeep Wrangler 4-door 4WD,2008-11,2008,2011,517661,21,7,35,11,10,7,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Nissan,Murano,4WD,Nissan Murano 4WD,2009-11,2009,2011,298811,21,0,43,5,18,7,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Toyota,Venza,2WD,Toyota Venza 2WD,2009-11,2009,2011,173444,21,0,47,5,18,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Nissan,Murano,2WD,Nissan Murano 2WD,2009-11,2009,2011,170979,25,0,54,25,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Dodge,Journey,2WD,Dodge Journey 2WD,2009-11,2009,2011,326409,34,8,61,16,19,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Jeep,Liberty,2WD,Jeep Liberty 2WD,2008-11,2008,2011,126600,34,0,73,6,31,23,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,GMC,Terrain,2WD,GMC Terrain 2WD,2010-11,2010,2011,114848,38,0,80,29,6,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Ford,Edge,4WD,Ford Edge 4WD,2008-11,2008,2011,356784,41,12,70,17,24,14,2009-12deaths.pdf,5
+2009-12,2011,SUV,midsize,Dodge,Nitro,2WD,Dodge Nitro 2WD,2008-11,2008,2011,109765,51,0,107,7,50,40,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Toyota,Sequoia,4WD,Toyota Sequoia 4WD,2008-11,2008,2011,110430,0,0,33,0,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,GMC,Yukon,4WD,GMC Yukon 4WD,2008-11,2008,2011,208828,4,0,11,0,4,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Ford,Expedition,4WD,Ford Expedition 4WD,2008-11,2008,2011,153460,5,0,15,5,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,GMC,Yukon,2WD,GMC Yukon 2WD,2008-11,2008,2011,116869,7,0,20,0,7,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Nissan,Armada,2WD,Nissan Armada 2WD,2008-11,2008,2011,111238,7,0,21,0,7,7,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Buick,Enclave,2WD,Buick Enclave 2WD,2008-11,2008,2011,300006,8,0,16,5,2,3,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Chevrolet,Traverse,2WD,Chevrolet Traverse 2WD,2009-11,2009,2011,296227,8,0,17,3,5,3,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,GMC,Acadia,4WD,GMC Acadia 4WD,2008-11,2008,2011,271691,8,0,18,3,5,3,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Buick,Enclave,4WD,Buick Enclave 4WD,2008-11,2008,2011,213503,10,0,29,0,10,10,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Chevrolet,Tahoe,4WD,Chevrolet Tahoe 4WD,2008-11,2008,2011,401018,10,1,18,6,4,2,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Chevrolet,Traverse,4WD,Chevrolet Traverse 4WD,2009-11,2009,2011,206139,11,0,24,4,7,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,GMC,Acadia,2WD,GMC Acadia 2WD,2008-11,2008,2011,391239,15,1,29,11,4,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Chevrolet,Tahoe,2WD,Chevrolet Tahoe 2WD,2008-11,2008,2011,386837,18,6,30,8,10,4,2009-12deaths.pdf,5
+2009-12,2011,SUV,large,Ford,Expedition,2WD,Ford Expedition 2WD,2008-11,2008,2011,165001,36,3,68,30,5,5,2009-12deaths.pdf,5
+2009-12,2011,SUV,very large,GMC,Yukon XL 1500,4WD,GMC Yukon XL 1500 4WD,2008-11,2008,2011,163541,9,0,23,9,0,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,very large,Chevrolet,Avalanche 1500,2WD,Chevrolet Avalanche 1500 2WD,2008-11,2008,2011,101293,15,0,36,8,7,7,2009-12deaths.pdf,5
+2009-12,2011,SUV,very large,Chevrolet,Suburban 1500,4WD,Chevrolet Suburban 1500 4WD,2008-11,2008,2011,299625,17,0,34,14,2,0,2009-12deaths.pdf,5
+2009-12,2011,SUV,very large,Chevrolet,Avalanche 1500,4WD,Chevrolet Avalanche 1500 4WD,2008-11,2008,2011,156690,29,5,53,0,29,19,2009-12deaths.pdf,5
+2009-12,2011,SUV,very large,Chevrolet,Suburban 1500,2WD,Chevrolet Suburban 1500 2WD,2008-11,2008,2011,166891,60,13,107,31,28,9,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Lexus,RX 350,4WD,Lexus RX 350 4WD,2010-11,2010,2011,185441,0,0,20,0,0,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Volvo,XC90,4WD,Volvo XC90 4WD,2008-11,2008,2011,111610,0,0,33,0,0,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Mercedes-Benz,M-Class,4WD,Mercedes-Benz M-Class 4WD,2008-11,2008,2011,236380,3,0,10,3,0,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Lexus,RX 350,2WD,Lexus RX 350 2WD,2010-11,2010,2011,126252,6,0,18,6,0,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Acura,MDX,4WD,Acura MDX 4WD,2008-11,2008,2011,423632,12,0,24,6,5,2,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Acura,RDX,4WD,Acura RDX 4WD,2008-11,2008,2011,130291,12,0,28,0,12,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Lincoln,MKX,4WD,Lincoln MKX 4WD,2008-11,2008,2011,122868,12,0,30,12,0,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,BMW,X5,4WD,BMW X5 4WD,2008-11,2008,2011,262354,14,0,31,6,9,8,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,midsize,Lincoln,MKX,2WD,Lincoln MKX 2WD,2008-11,2008,2011,114683,20,0,43,14,6,7,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,large,Mercedes-Benz,GL-Class,4WD,Mercedes-Benz GL-Class 4WD,2008-11,2008,2011,170820,0,0,22,0,0,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,large,Land Rover,Range Rover Sport,4WD,Land Rover Range Rover Sport 4WD,2008-11,2008,2011,127130,6,0,18,0,6,0,2009-12deaths.pdf,5
+2009-12,2011,luxury SUV,large,Cadillac,Escalade,4WD,Cadillac Escalade 4WD,2008-11,2008,2011,139354,37,0,73,6,33,26,2009-12deaths.pdf,5
+2009-12,2011,pickup,small,Toyota,Tacoma Double short bed,2WD,Toyota Tacoma Double short bed 2WD,2009-11,2009,2011,145733,19,0,49,19,0,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,small,Toyota,Tacoma Double short bed,4WD,Toyota Tacoma Double short bed 4WD,2009-11,2009,2011,150514,20,0,41,11,10,5,2009-12deaths.pdf,5
+2009-12,2011,pickup,small,Toyota,Tacoma Xtra,4WD,Toyota Tacoma Xtra 4WD,2009-11,2009,2011,112892,20,0,44,7,13,7,2009-12deaths.pdf,5
+2009-12,2011,pickup,small,Toyota,Tacoma Xtra,2WD,Toyota Tacoma Xtra 2WD,2009-11,2009,2011,100884,28,0,71,28,0,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Dodge,Ram 1500 Quad,4WD,Dodge Ram 1500 Quad 4WD,2009-11,2009,2011,185420,8,0,20,0,8,4,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Chevrolet,Silverado 1500 Crew,2WD,Chevrolet Silverado 1500 Crew 2WD,2010-11,2010,2011,127150,12,0,29,6,6,6,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Honda,Ridgeline,4WD,Honda Ridgeline 4WD,2008-11,2008,2011,244108,13,0,25,13,0,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Toyota,Tundra Double short bed,4WD,Toyota Tundra Double short bed 4WD,2008-11,2008,2011,352117,15,4,27,7,8,2,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Dodge,Ram 1500 Crew short bed,2WD,Dodge Ram 1500 Crew short bed 2WD,2009-11,2009,2011,125958,18,0,39,6,12,6,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Toyota,Tundra Double short bed,2WD,Toyota Tundra Double short bed 2WD,2008-11,2008,2011,290908,18,4,32,14,5,3,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Ford,F-150 Crew,2WD,Ford F-150 Crew 2WD,2009-11,2009,2011,371109,19,6,31,13,6,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Toyota,Tundra Crew Max,4WD,Toyota Tundra Crew Max 4WD,2008-11,2008,2011,176959,20,0,46,5,18,4,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Ford,F-150 Super,2WD,Ford F-150 Super 2WD,2009-11,2009,2011,191480,24,4,44,17,8,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Ford,F-150 Crew,4WD,Ford F-150 Crew 4WD,2009-11,2009,2011,719382,27,13,40,15,12,6,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Dodge,Ram 1500 Crew short bed,4WD,Dodge Ram 1500 Crew short bed 4WD,2009-11,2009,2011,188367,28,7,50,17,12,4,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Dodge,Ram 1500 Quad,2WD,Dodge Ram 1500 Quad 2WD,2009-11,2009,2011,133799,29,3,54,12,17,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Ford,F-150 Regular,2WD,Ford F-150 Regular 2WD,2009-11,2009,2011,171870,30,0,59,5,27,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Chevrolet,Silverado 1500 Ext,4WD,Chevrolet Silverado 1500 Ext 4WD,2010-11,2010,2011,206052,36,8,64,20,14,4,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Ford,F-150 Super,4WD,Ford F-150 Super 4WD,2009-11,2009,2011,318178,39,19,58,13,26,7,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Toyota,Tundra Crew Max,2WD,Toyota Tundra Crew Max 2WD,2008-11,2008,2011,122927,41,0,83,34,6,0,2009-12deaths.pdf,5
+2009-12,2011,pickup,large,Chevrolet,Silverado 1500 Crew,4WD,Chevrolet Silverado 1500 Crew 4WD,2010-11,2010,2011,227007,79,40,117,40,36,17,2009-12deaths.pdf,5
+2012-15,2014,4-door car,mini,Mazda,2,,Mazda 2,2011-14,2011,2014,151772,40,12,68,20,20,5,2012-15deaths.pdf,4
+2012-15,2014,4-door car,mini,Ford,Fiesta,,Ford Fiesta,2011-14,2011,2014,364429,83,49,118,57,25,4,2012-15deaths.pdf,4
+2012-15,2014,4-door car,mini,Nissan,Versa,,Nissan Versa,2012-14,2012,2014,405264,95,58,132,61,35,14,2012-15deaths.pdf,4
+2012-15,2014,4-door car,mini,Chevrolet,Spark,,Chevrolet Spark,2013-14,2013,2014,119409,96,28,164,69,27,18,2012-15deaths.pdf,4
+2012-15,2014,4-door car,mini,Kia,Rio,,Kia Rio,2012-14,2012,2014,139545,102,36,168,80,16,5,2012-15deaths.pdf,4
+2012-15,2014,4-door car,mini,Hyundai,Accent,,Hyundai Accent,2012-14,2012,2014,264546,104,53,155,71,33,22,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Chevrolet,Volt,,Chevrolet Volt,2011-14,2011,2014,143042,7,0,39,7,0,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Nissan,Leaf,,Nissan Leaf,2011-14,2011,2014,126702,8,0,44,0,8,8,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Nissan,Juke,2WD,Nissan Juke 2WD,2011-14,2011,2014,195060,15,0,31,8,8,8,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Hyundai,Elantra GT,,Hyundai Elantra GT,2013-14,2013,2014,107488,28,6,82,9,19,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Toyota,Prius,,Toyota Prius,2011-14,2011,2014,1290605,31,21,42,23,8,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Dodge,Dart,,Dodge Dart,2013-14,2013,2014,283729,36,14,59,14,25,11,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Nissan,Juke,4WD,Nissan Juke 4WD,2011-14,2011,2014,203122,37,14,61,19,19,7,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Honda,Civic,,Honda Civic,2012-14,2012,2014,1875054,39,28,49,27,11,2,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Chevrolet,Cruze,,Chevrolet Cruze,2011-14,2011,2014,2220302,42,32,52,29,13,4,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Toyota,Corolla,,Toyota Corolla,2014,2014,2014,316941,43,16,70,26,17,2,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Hyundai,Elantra,,Hyundai Elantra,2011-14,2011,2014,1509235,44,32,56,31,13,5,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Toyota,Prius c,,Toyota Prius c,2012-14,2012,2014,250577,44,18,71,32,12,3,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Chevrolet,Sonic,,Chevrolet Sonic,2012-14,2012,2014,314416,48,20,76,34,15,12,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Subaru,Impreza,4WD,Subaru Impreza 4WD,2012-14,2012,2014,117068,54,0,109,13,48,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Mitsubishi,Lancer,2WD,Mitsubishi Lancer 2WD,2011-14,2011,2014,125834,63,9,116,53,6,6,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Volkswagen,Golf,,Volkswagen Golf,2011-14,2011,2014,120918,63,2,125,63,0,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Ford,Focus,,Ford Focus,2012-14,2012,2014,1000942,68,48,88,50,15,5,2012-15deaths.pdf,4
+2012-15,2014,4-door car,small,Nissan,Sentra,,Nissan Sentra,2013-14,2013,2014,494802,72,41,102,45,25,9,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Acura,TSX,,Acura TSX,2011-14,2011,2014,200904,10,1,36,10,0,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Subaru,Legacy,4WD,Subaru Legacy 4WD,2011-14,2011,2014,428322,20,4,36,14,5,4,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Volkswagen,CC,2WD,Volkswagen CC 2WD,2011-14,2011,2014,198345,22,0,46,13,8,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Toyota,Camry hybrid,,Toyota Camry hybrid,2012-14,2012,2014,262129,25,4,46,22,3,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Volkswagen,Jetta,,Volkswagen Jetta,2011-14,2011,2014,1334499,26,17,36,14,12,3,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Ford,Fusion,2WD,Ford Fusion 2WD,2013-14,2013,2014,663035,27,13,42,22,5,1,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Buick,Verano,,Buick Verano,2012-14,2012,2014,237674,33,5,61,22,10,0,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Hyundai,Sonata,,Hyundai Sonata,2011-14,2011,2014,2313273,33,25,42,19,14,4,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Chevrolet,Malibu,,Chevrolet Malibu,2013-14,2013,2014,566300,36,19,53,25,11,3,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Honda,Accord,,Honda Accord,2013-14,2013,2014,1001344,36,22,50,21,16,9,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Toyota,Camry,,Toyota Camry,2012-14,2012,2014,2256106,39,29,49,23,17,6,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Volkswagen,Passat,2WD,Volkswagen Passat 2WD,2012-14,2012,2014,628643,42,23,61,26,16,4,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Kia,Optima,,Kia Optima,2011-14,2011,2014,993563,45,30,60,29,16,7,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Hyundai,Sonata hybrid,,Hyundai Sonata hybrid,2011-14,2011,2014,164396,49,13,85,28,24,13,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Nissan,Altima,,Nissan Altima,2013-14,2013,2014,978651,52,35,68,32,19,2,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Nissan,Maxima,,Nissan Maxima,2011-14,2011,2014,586342,59,37,80,40,17,5,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Dodge,Avenger,2WD,Dodge Avenger 2WD,2011-14,2011,2014,686377,60,38,83,41,20,7,2012-15deaths.pdf,4
+2012-15,2014,4-door car,midsize,Chrysler,200,,Chrysler 200,2011-14,2011,2014,834766,67,46,88,42,24,11,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Toyota,Avalon,,Toyota Avalon,2013-14,2013,2014,162859,18,4,54,12,6,6,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Buick,Lacrosse,2WD,Buick Lacrosse 2WD,2011-14,2011,2014,538306,25,12,38,11,14,3,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Dodge,Charger Hemi,2WD,Dodge Charger Hemi 2WD,2011-14,2011,2014,130623,35,6,63,12,23,12,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Buick,Regal,2WD,Buick Regal 2WD,2011-14,2011,2014,322208,40,21,59,21,19,9,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Dodge,Charger,2WD,Dodge Charger 2WD,2011-14,2011,2014,513315,40,20,59,15,26,4,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Ford,Taurus,2WD,Ford Taurus 2WD,2011-14,2011,2014,547352,42,23,60,22,20,4,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Chrysler,300,2WD,Chrysler 300 2WD,2011-14,2011,2014,306891,45,17,73,27,18,9,2012-15deaths.pdf,4
+2012-15,2014,4-door car,large,Chevrolet,Impala,,Chevrolet Impala,2014,2014,2014,109920,60,10,110,38,21,7,2012-15deaths.pdf,4
+2012-15,2014,2-door car,mini,Fiat,500,,Fiat 500,2012-14,2012,2014,231029,13,0,26,7,7,3,2012-15deaths.pdf,4
+2012-15,2014,2-door car,small,Honda,Civic,,Honda Civic,2012-14,2012,2014,286756,10,2,31,7,3,0,2012-15deaths.pdf,4
+2012-15,2014,2-door car,small,Hyundai,Veloster,,Hyundai Veloster,2012-14,2012,2014,162984,28,5,50,14,14,9,2012-15deaths.pdf,4
+2012-15,2014,2-door car,small,Volkswagen,New Beetle,,Volkswagen New Beetle,2012-14,2012,2014,157088,37,3,71,31,5,5,2012-15deaths.pdf,4
+2012-15,2014,2-door car,small,Scion,tC,,Scion tC,2011-14,2011,2014,188473,101,51,151,46,58,27,2012-15deaths.pdf,4
+2012-15,2014,2-door car,midsize,Honda,Accord,,Honda Accord,2013-14,2013,2014,101516,20,2,71,20,0,0,2012-15deaths.pdf,4
+2012-15,2014,2-door car,midsize,Hyundai,Genesis coupe,,Hyundai Genesis coupe,2011-14,2011,2014,123899,67,27,107,19,49,12,2012-15deaths.pdf,4
+2012-15,2014,2-door car,large,Dodge,Challenger,,Dodge Challenger,2011-14,2011,2014,323863,81,45,116,51,29,7,2012-15deaths.pdf,4
+2012-15,2014,sports car,midsize,Ford,Mustang GT coupe,,Ford Mustang GT coupe,2011-14,2011,2014,201892,49,22,76,19,30,4,2012-15deaths.pdf,4
+2012-15,2014,sports car,midsize,Ford,Mustang coupe,,Ford Mustang coupe,2011-14,2011,2014,315790,58,28,87,19,42,28,2012-15deaths.pdf,4
+2012-15,2014,sports car,midsize,Ford,Mustang convertible,,Ford Mustang convertible,2011-14,2011,2014,118810,60,5,115,50,6,0,2012-15deaths.pdf,4
+2012-15,2014,sports car,large,Chevrolet,Camaro convertible,,Chevrolet Camaro convertible,2011-14,2011,2014,148566,51,19,83,21,31,10,2012-15deaths.pdf,4
+2012-15,2014,sports car,large,Chevrolet,Camaro coupe,,Chevrolet Camaro coupe,2011-14,2011,2014,682257,55,36,74,26,28,11,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,Lexus,CT 200h,,Lexus CT 200h,2011-14,2011,2014,149224,0,0,25,0,0,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,Mercedes-Benz,C-Class sedan,2WD,Mercedes-Benz C-Class sedan 2WD,2011-14,2011,2014,357417,11,1,20,9,2,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,Audi,A4,4WD,Audi A4 4WD,2011-14,2011,2014,202470,15,3,43,10,5,5,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,Volvo,S60,2WD,Volvo S60 2WD,2012-14,2012,2014,128950,16,2,56,0,16,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,BMW,328i,,BMW 328i,2012-14,2012,2014,178276,17,3,49,11,6,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,Acura,TL,2WD,Acura TL 2WD,2011-14,2011,2014,202930,21,0,45,17,4,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,Mercedes-Benz,C-Class sedan,4WD,Mercedes-Benz C-Class sedan 4WD,2011-14,2011,2014,285137,25,2,48,3,25,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,midsize,Lexus,ES 350,,Lexus ES 350,2013-14,2013,2014,188390,31,3,59,18,12,4,2012-15deaths.pdf,4
+2012-15,2014,luxury car,large,Audi,A6,4WD,Audi A6 4WD,2012-14,2012,2014,101164,0,0,36,0,0,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,large,BMW,535i/is,2WD,BMW 535i/is 2WD,2011-14,2011,2014,132902,0,0,28,0,0,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,large,BMW,535xi,4WD,BMW 535xi 4WD,2011-14,2011,2014,123121,0,0,30,0,0,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,large,Mercedes-Benz,E-Class sedan,2WD,Mercedes-Benz E-Class sedan 2WD,2011-14,2011,2014,255357,4,0,22,0,4,4,2012-15deaths.pdf,4
+2012-15,2014,luxury car,large,Mercedes-Benz,E-Class sedan,4WD,Mercedes-Benz E-Class sedan 4WD,2011-14,2011,2014,217563,5,0,26,5,0,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,large,Hyundai,Genesis sedan,,Hyundai Genesis sedan,2011-14,2011,2014,198610,15,3,44,10,5,0,2012-15deaths.pdf,4
+2012-15,2014,luxury car,large,BMW,528i,2WD,BMW 528i 2WD,2011-14,2011,2014,146689,20,4,60,20,0,0,2012-15deaths.pdf,4
+2012-15,2014,station wagon,mini,Ford,Fiesta,,Ford Fiesta,2011-14,2011,2014,289281,63,31,95,36,30,10,2012-15deaths.pdf,4
+2012-15,2014,station wagon,mini,Hyundai,Accent,,Hyundai Accent,2012-14,2012,2014,160157,63,18,108,47,14,14,2012-15deaths.pdf,4
+2012-15,2014,station wagon,small,Mini,Countryman,2WD,Mini Countryman 2WD,2011-14,2011,2014,104350,10,0,53,10,0,0,2012-15deaths.pdf,4
+2012-15,2014,station wagon,small,Subaru,Impreza,4WD,Subaru Impreza 4WD,2012-14,2012,2014,245970,12,3,36,8,4,0,2012-15deaths.pdf,4
+2012-15,2014,station wagon,small,Subaru,XV Crosstrek,4WD,Subaru XV Crosstrek 4WD,2013-14,2013,2014,173380,17,4,51,6,12,0,2012-15deaths.pdf,4
+2012-15,2014,station wagon,small,Ford,Focus,,Ford Focus,2012-14,2012,2014,658354,45,26,64,26,19,3,2012-15deaths.pdf,4
+2012-15,2014,station wagon,small,Scion,xB,,Scion xB,2011-14,2011,2014,217535,51,21,82,37,14,7,2012-15deaths.pdf,4
+2012-15,2014,station wagon,small,Chevrolet,Sonic,,Chevrolet Sonic,2012-14,2012,2014,191015,54,20,88,46,8,4,2012-15deaths.pdf,4
+2012-15,2014,station wagon,small,Kia,Soul,,Kia Soul,2014,2014,2014,123895,82,24,140,58,26,17,2012-15deaths.pdf,4
+2012-15,2014,station wagon,midsize,Subaru,Outback,4WD,Subaru Outback 4WD,2011-14,2011,2014,1116891,12,5,20,8,3,1,2012-15deaths.pdf,5
+2012-15,2014,station wagon,midsize,Volkswagen,Jetta,,Volkswagen Jetta,2011-14,2011,2014,249277,20,0,41,20,0,0,2012-15deaths.pdf,5
+2012-15,2014,station wagon,midsize,Mazda,5,,Mazda 5,2012-14,2012,2014,132386,23,5,66,15,8,8,2012-15deaths.pdf,5
+2012-15,2014,station wagon,midsize,Toyota,Prius v,,Toyota Prius v,2012-14,2012,2014,245905,29,2,56,29,0,0,2012-15deaths.pdf,5
+2012-15,2014,minivan,very large,Honda,Odyssey,,Honda Odyssey,2011-14,2011,2014,1155445,8,1,15,6,2,2,2012-15deaths.pdf,5
+2012-15,2014,minivan,very large,Toyota,Sienna,2WD,Toyota Sienna 2WD,2011-14,2011,2014,1175091,9,2,16,6,3,2,2012-15deaths.pdf,5
+2012-15,2014,minivan,very large,Toyota,Sienna,4WD,Toyota Sienna 4WD,2011-14,2011,2014,194536,10,1,37,10,0,0,2012-15deaths.pdf,5
+2012-15,2014,minivan,very large,Chrysler,Town & Country,,Chrysler Town & Country,2011-14,2011,2014,931363,22,11,33,13,10,2,2012-15deaths.pdf,5
+2012-15,2014,minivan,very large,Dodge,Grand Caravan,,Dodge Grand Caravan,2011-14,2011,2014,1014124,35,21,48,24,10,2,2012-15deaths.pdf,5
+2012-15,2014,minivan,very large,Nissan,Quest,,Nissan Quest,2011-14,2011,2014,134849,53,4,101,44,6,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Volkswagen,Tiguan,2WD,Volkswagen Tiguan 2WD,2011-14,2011,2014,145927,0,0,25,0,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Kia,Sportage,4WD,Kia Sportage 4WD,2011-14,2011,2014,158604,13,2,46,6,6,6,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Toyota,RAV4,2WD,Toyota RAV4 2WD,2013-14,2013,2014,224604,13,3,39,9,4,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Honda,CR-V,4WD,Honda CR-V 4WD,2012-14,2012,2014,1047803,14,6,22,10,4,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Ford,Escape,4WD,Ford Escape 4WD,2013-14,2013,2014,423524,19,3,34,12,5,5,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Honda,CR-V,2WD,Honda CR-V 2WD,2012-14,2012,2014,563737,22,8,36,17,4,1,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Jeep,Compass,4WD,Jeep Compass 4WD,2011-14,2011,2014,234326,22,0,43,18,3,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Toyota,RAV4,4WD,Toyota RAV4 4WD,2013-14,2013,2014,402072,25,7,43,19,6,2,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Hyundai,Tucson,2WD,Hyundai Tucson 2WD,2011-14,2011,2014,309732,26,7,45,21,5,2,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Subaru,Forester,4WD,Subaru Forester 4WD,2014,2014,2014,134402,28,3,53,17,11,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Mazda,CX-5,2WD,Mazda CX-5 2WD,2013-14,2013,2014,104574,29,6,84,19,10,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Mitsubishi,Outlander Sport,2WD,Mitsubishi Outlander Sport 2WD,2011-14,2011,2014,101759,29,6,86,0,29,20,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Ford,Escape,2WD,Ford Escape 2WD,2013-14,2013,2014,545121,30,13,48,19,12,4,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Volkswagen,Tiguan,4WD,Volkswagen Tiguan 4WD,2011-14,2011,2014,127539,30,3,56,24,6,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Jeep,Wrangler 2-door,4WD,Jeep Wrangler 2-door 4WD,2011-14,2011,2014,452036,35,18,51,14,20,13,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Kia,Sportage,2WD,Kia Sportage 2WD,2011-14,2011,2014,246232,37,6,69,24,13,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Jeep,Compass,2WD,Jeep Compass 2WD,2011-14,2011,2014,180908,39,3,75,19,22,16,2012-15deaths.pdf,5
+2012-15,2014,SUV,small,Hyundai,Tucson,4WD,Hyundai Tucson 4WD,2011-14,2011,2014,155813,41,0,82,33,5,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Jeep,Cherokee,4WD,Jeep Cherokee 4WD,2014,2014,2014,101931,0,0,36,0,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Mazda,CX-9,2WD,Mazda CX-9 2WD,2011-14,2011,2014,123616,0,0,30,0,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Ford,Explorer,4WD,Ford Explorer 4WD,2011-14,2011,2014,675504,4,0,9,3,1,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Nissan,Pathfinder,4WD,Nissan Pathfinder 4WD,2013-14,2013,2014,136701,7,0,41,0,7,7,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Toyota,Venza,4WD,Toyota Venza 4WD,2011-14,2011,2014,153115,7,0,36,7,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Toyota,4Runner,4WD,Toyota 4Runner 4WD,2011-14,2011,2014,342568,9,2,26,0,9,3,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Jeep,Grand Cherokee,2WD,Jeep Grand Cherokee 2WD,2011-14,2011,2014,287385,10,2,31,7,3,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Nissan,Murano,4WD,Nissan Murano 4WD,2011-14,2011,2014,300485,10,2,29,7,3,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Toyota,Venza,2WD,Toyota Venza 2WD,2011-14,2011,2014,190237,11,1,38,5,5,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Dodge,Journey,4WD,Dodge Journey 4WD,2011-14,2011,2014,151962,13,2,48,13,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Nissan,Xterra,4WD,Nissan Xterra 4WD,2011-14,2011,2014,144660,14,2,50,14,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Honda,Pilot,4WD,Honda Pilot 4WD,2011-14,2011,2014,893584,15,5,25,8,8,2,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Jeep,Grand Cherokee,4WD,Jeep Grand Cherokee 4WD,2011-14,2011,2014,1120459,16,7,24,5,12,8,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Honda,Pilot,2WD,Honda Pilot 2WD,2011-14,2011,2014,462277,17,3,32,11,7,6,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Toyota,FJ Cruiser,4WD,Toyota FJ Cruiser 4WD,2011-14,2011,2014,115212,17,2,63,0,17,17,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Nissan,Pathfinder,2WD,Nissan Pathfinder 2WD,2013-14,2013,2014,109722,18,2,66,0,18,9,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Toyota,4Runner,2WD,Toyota 4Runner 2WD,2011-14,2011,2014,155946,19,4,56,0,19,6,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Mazda,CX-9,4WD,Mazda CX-9 4WD,2011-14,2011,2014,148505,20,4,59,7,13,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Dodge,Journey,2WD,Dodge Journey 2WD,2011-14,2011,2014,452035,21,7,35,14,7,3,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Chevrolet,Equinox,4WD,Chevrolet Equinox 4WD,2011-14,2011,2014,685118,23,10,35,14,8,3,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Hyundai,Santa Fe Sport,2WD,Hyundai Santa Fe Sport 2WD,2013-14,2013,2014,161600,23,2,44,23,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Ford,Edge,4WD,Ford Edge 4WD,2011-14,2011,2014,460562,24,5,43,14,10,2,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Ford,Edge,2WD,Ford Edge 2WD,2011-14,2011,2014,844465,26,13,39,24,1,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Ford,Explorer,2WD,Ford Explorer 2WD,2011-14,2011,2014,545537,27,9,45,22,4,4,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Jeep,Wrangler 4-door,4WD,Jeep Wrangler 4-door 4WD,2011-14,2011,2014,813929,27,14,41,7,22,17,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,GMC,Terrain,4WD,GMC Terrain 4WD,2011-14,2011,2014,310334,32,7,57,14,18,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Chevrolet,Equinox,2WD,Chevrolet Equinox 2WD,2011-14,2011,2014,1424478,33,22,44,22,10,7,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Chevrolet,Captiva Sport,2WD,Chevrolet Captiva Sport 2WD,2012-14,2012,2014,188622,39,9,69,26,12,8,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Nissan,Murano,2WD,Nissan Murano 2WD,2011-14,2011,2014,191985,43,17,69,28,16,4,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,Ford,Flex,2WD,Ford Flex 2WD,2011-14,2011,2014,200337,45,3,86,37,4,4,2012-15deaths.pdf,5
+2012-15,2014,SUV,midsize,GMC,Terrain,2WD,GMC Terrain 2WD,2011-14,2011,2014,613984,53,31,75,32,20,9,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Ford,Expedition,2WD,Ford Expedition 2WD,2011-14,2011,2014,119233,8,0,47,8,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Chevrolet,Tahoe,2WD,Chevrolet Tahoe 2WD,2011-14,2011,2014,330512,9,2,27,0,9,9,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Buick,Enclave,4WD,Buick Enclave 4WD,2011-14,2011,2014,249114,12,2,35,4,8,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Dodge,Durango,2WD,Dodge Durango 2WD,2011-14,2011,2014,191274,16,3,46,0,16,10,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Dodge,Durango,4WD,Dodge Durango 4WD,2011-14,2011,2014,289996,16,3,28,5,11,8,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,GMC,Acadia,2WD,GMC Acadia 2WD,2011-14,2011,2014,434282,19,2,37,6,15,5,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Chevrolet,Traverse,4WD,Chevrolet Traverse 4WD,2011-14,2011,2014,448853,20,3,38,7,14,2,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,GMC,Acadia,4WD,GMC Acadia 4WD,2011-14,2011,2014,405229,22,2,43,15,6,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Ford,Expedition,4WD,Ford Expedition 4WD,2011-14,2011,2014,132011,23,0,46,12,12,6,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,GMC,Yukon,4WD,GMC Yukon 4WD,2011-14,2011,2014,185222,24,4,44,8,16,4,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Chevrolet,Traverse,2WD,Chevrolet Traverse 2WD,2011-14,2011,2014,620808,25,9,41,11,15,8,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,GMC,Yukon,2WD,GMC Yukon 2WD,2011-14,2011,2014,103804,29,0,58,29,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Buick,Enclave,2WD,Buick Enclave 2WD,2011-14,2011,2014,369165,30,7,54,30,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,large,Chevrolet,Tahoe,4WD,Chevrolet Tahoe 4WD,2011-14,2011,2014,378597,32,10,54,25,6,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,very large,Chevrolet,Suburban 1500,2WD,Chevrolet Suburban 1500 2WD,2011-14,2011,2014,147811,7,0,38,7,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,very large,GMC,Yukon XL 1500,4WD,GMC Yukon XL 1500 4WD,2011-14,2011,2014,174363,11,1,41,11,0,0,2012-15deaths.pdf,5
+2012-15,2014,SUV,very large,Chevrolet,Suburban 1500,4WD,Chevrolet Suburban 1500 4WD,2011-14,2011,2014,293380,39,11,67,23,16,10,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Lexus,RX 350,2WD,Lexus RX 350 2WD,2011-14,2011,2014,303285,0,0,12,0,0,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Mercedes-Benz,M-Class,4WD,Mercedes-Benz M-Class 4WD,2012-14,2012,2014,193245,0,0,19,0,0,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Lexus,RX 350,4WD,Lexus RX 350 4WD,2011-14,2011,2014,403447,2,0,14,2,0,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Audi,Q5,4WD,Audi Q5 4WD,2011-14,2011,2014,276860,7,1,26,4,4,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Mercedes-Benz,GLK-Class,4WD,Mercedes-Benz GLK-Class 4WD,2011-14,2011,2014,146073,7,0,38,7,0,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,BMW,X3,4WD,BMW X3 4WD,2011-14,2011,2014,233924,9,1,31,4,4,4,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Mercedes-Benz,GLK-Class,2WD,Mercedes-Benz GLK-Class 2WD,2011-14,2011,2014,109665,9,0,51,0,9,9,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Volvo,XC60,4WD,Volvo XC60 4WD,2011-14,2011,2014,101896,10,0,55,0,10,10,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Lincoln,MKX,4WD,Lincoln MKX 4WD,2011-14,2011,2014,131103,15,2,55,15,0,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Cadillac,SRX,2WD,Cadillac SRX 2WD,2011-14,2011,2014,390912,20,3,37,15,6,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Cadillac,SRX,4WD,Cadillac SRX 4WD,2011-14,2011,2014,186617,23,0,49,14,8,4,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,midsize,Lincoln,MKX,2WD,Lincoln MKX 2WD,2011-14,2011,2014,118254,49,4,94,35,13,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,large,Audi,Q7,4WD,Audi Q7 4WD,2011-14,2011,2014,102362,0,0,36,0,0,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,large,Lexus,GX 460,4WD,Lexus GX 460 4WD,2011-14,2011,2014,118181,8,0,47,8,0,0,2012-15deaths.pdf,5
+2012-15,2014,luxury SUV,large,Porsche,Cayenne,4WD,Porsche Cayenne 4WD,2011-14,2011,2014,115877,9,0,48,0,9,9,2012-15deaths.pdf,5
+2012-15,2014,pickup,small,Toyota,Tacoma Double Cab long bed,4WD,Toyota Tacoma Double Cab long bed 4WD,2011-14,2011,2014,123290,0,0,30,0,0,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,small,Toyota,Tacoma Double Cab short bed,2WD,Toyota Tacoma Double Cab short bed 2WD,2011-14,2011,2014,297521,13,1,24,5,8,3,2012-15deaths.pdf,5
+2012-15,2014,pickup,small,Nissan,Frontier Crew Cab short bed,4WD,Nissan Frontier Crew Cab short bed 4WD,2011-14,2011,2014,192115,16,0,31,0,16,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,small,Toyota,Tacoma Access Cab,4WD,Toyota Tacoma Access Cab 4WD,2011-14,2011,2014,182034,17,0,33,8,8,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,small,Toyota,Tacoma Double Cab short bed,4WD,Toyota Tacoma Double Cab short bed 4WD,2011-14,2011,2014,344811,29,6,52,12,18,8,2012-15deaths.pdf,5
+2012-15,2014,pickup,small,Toyota,Tacoma Access Cab,2WD,Toyota Tacoma Access Cab 2WD,2011-14,2011,2014,145880,30,0,63,18,10,5,2012-15deaths.pdf,5
+2012-15,2014,pickup,small,Nissan,Frontier Crew Cab short bed,2WD,Nissan Frontier Crew Cab short bed 2WD,2011-14,2011,2014,172697,42,9,76,22,23,4,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Toyota,Tundra Double Cab short bed,4WD,Toyota Tundra Double Cab short bed 4WD,2011-14,2011,2014,309785,17,4,30,10,7,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Toyota,Tundra Double Cab short bed,2WD,Toyota Tundra Double Cab short bed 2WD,2011-14,2011,2014,199742,19,2,36,15,4,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ford,F-150 SuperCab,2WD,Ford F-150 SuperCab 2WD,2011-14,2011,2014,384618,20,7,32,12,8,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ford,F-150 Regular Cab,2WD,Ford F-150 Regular Cab 2WD,2011-14,2011,2014,299709,22,4,40,14,8,3,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ford,F-150 SuperCrew,2WD,Ford F-150 SuperCrew 2WD,2011-14,2011,2014,752314,22,10,34,13,9,5,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ford,F-150 SuperCrew,4WD,Ford F-150 SuperCrew 4WD,2011-14,2011,2014,2062582,24,17,31,14,10,4,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Toyota,Tundra CrewMax,4WD,Toyota Tundra CrewMax 4WD,2011-14,2011,2014,284798,24,8,40,11,13,5,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Honda,Ridgeline,4WD,Honda Ridgeline 4WD,2011-14,2011,2014,145910,26,3,49,16,10,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Chevrolet,Silverado 1500 Double Cab,4WD,Chevrolet Silverado 1500 Double Cab 4WD,2014,2014,2014,110928,27,6,79,27,0,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ford,F-150 SuperCab,4WD,Ford F-150 SuperCab 4WD,2011-14,2011,2014,680506,28,17,39,18,10,3,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Toyota,Tundra CrewMax,2WD,Toyota Tundra CrewMax 2WD,2011-14,2011,2014,135943,28,3,53,17,11,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ram,1500 Quad Cab,2WD,Ram 1500 Quad Cab 2WD,2013-14,2013,2014,105525,29,0,57,7,22,7,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Chevrolet,Silverado 1500 Crew Cab,4WD,Chevrolet Silverado 1500 Crew Cab 4WD,2014,2014,2014,191713,35,12,59,12,24,8,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ram,1500 Quad Cab,4WD,Ram 1500 Quad Cab 4WD,2013-14,2013,2014,168944,39,6,72,20,18,4,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Ram,1500 Crew Cab short bed,4WD,Ram 1500 Crew Cab short bed 4WD,2013-14,2013,2014,223776,55,21,90,18,38,23,2012-15deaths.pdf,5
+2012-15,2014,pickup,large,Nissan,Titan Crew Cab short bed,4WD,Nissan Titan Crew Cab short bed 4WD,2011-14,2011,2014,100450,73,16,130,15,62,30,2012-15deaths.pdf,5
+2012-15,2014,pickup,very large,Ford,F-350 Crew Cab,4WD,Ford F-350 Crew Cab 4WD,2011-14,2011,2014,407086,13,3,23,6,7,6,2012-15deaths.pdf,5
+2012-15,2014,pickup,very large,GMC,Sierra 2500 Crew Cab,4WD,GMC Sierra 2500 Crew Cab 4WD,2011-14,2011,2014,194228,27,7,48,16,12,4,2012-15deaths.pdf,5
+2012-15,2014,pickup,very large,Ford,F-250 SuperCab,4WD,Ford F-250 SuperCab 4WD,2011-14,2011,2014,196337,31,9,53,20,12,0,2012-15deaths.pdf,5
+2012-15,2014,pickup,very large,Chevrolet,Silverado 3500 Crew Cab,4WD,Chevrolet Silverado 3500 Crew Cab 4WD,2011-14,2011,2014,113065,33,4,63,0,33,20,2012-15deaths.pdf,5
+2012-15,2014,pickup,very large,Chevrolet,Silverado 2500 Crew Cab,4WD,Chevrolet Silverado 2500 Crew Cab 4WD,2011-14,2011,2014,394849,34,18,51,14,21,15,2012-15deaths.pdf,5
+2012-15,2014,pickup,very large,Ford,F-250 Crew Cab,4WD,Ford F-250 Crew Cab 4WD,2011-14,2011,2014,633436,35,22,47,12,23,16,2012-15deaths.pdf,5
+2012-15,2014,pickup,very large,Ram,2500 Crew Cab short bed,4WD,Ram 2500 Crew Cab short bed 4WD,2013-14,2013,2014,102118,44,8,81,38,7,7,2012-15deaths.pdf,5
+2015-18,2017,4-door car,mini,Mitsubishi,Mirage hatchback,,Mitsubishi Mirage hatchback,2014-17,2014,2017,171842,72,28,115,52,18,5,2015-18deaths.pdf,4
+2015-18,2017,4-door car,mini,Kia,Rio,,Kia Rio,2014-17,2014,2017,204326,87,40,134,51,38,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,mini,Hyundai,Accent,,Hyundai Accent,2014-17,2014,2017,417171,116,74,158,85,28,9,2015-18deaths.pdf,4
+2015-18,2017,4-door car,mini,Ford,Fiesta,,Ford Fiesta,2014-17,2014,2017,357492,141,94,189,98,46,13,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Volkswagen,Golf,,Volkswagen Golf,2015-17,2015,2017,108084,0,0,34,0,0,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Nissan,Leaf,,Nissan Leaf,2014-17,2014,2017,164259,5,0,14,0,5,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Volkswagen,GTI,,Volkswagen GTI,2015-17,2015,2017,137682,11,0,27,11,0,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Nissan,Juke,2WD,Nissan Juke 2WD,2014-17,2014,2017,126805,12,0,29,6,6,6,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Acura,ILX,,Acura ILX,2014-17,2014,2017,162116,26,0,56,20,5,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Mazda,3 hatchback,,Mazda 3 hatchback,2014-17,2014,2017,348619,27,7,46,12,16,2,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Mitsubishi,Lancer,2WD,Mitsubishi Lancer 2WD,2014-17,2014,2017,124110,31,3,58,25,6,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Mazda,3 sedan,,Mazda 3 sedan,2014-17,2014,2017,602393,39,22,55,27,13,1,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Hyundai,Elantra GT,,Hyundai Elantra GT,2014-17,2014,2017,174343,44,7,82,19,27,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Honda,Civic,,Honda Civic,2016-17,2016,2017,912043,46,29,62,30,15,4,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Chevrolet,Cruze,,Chevrolet Cruze,2016-17,2016,2017,351592,49,24,75,35,13,5,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Toyota,Corolla,,Toyota Corolla,2017,2017,2017,309773,54,27,81,40,15,3,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Subaru,WRX,,Subaru WRX,2015-17,2015,2017,196935,54,25,83,31,24,4,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Nissan,Juke,4WD,Nissan Juke 4WD,2014-17,2014,2017,115704,65,2,127,22,48,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Ford,Focus,,Ford Focus,2014-17,2014,2017,1329370,68,52,84,48,19,9,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Nissan,Sentra,,Nissan Sentra,2014-17,2014,2017,1950927,81,65,96,53,26,11,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Nissan,Versa,,Nissan Versa,2014-17,2014,2017,828218,88,66,111,49,42,14,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Hyundai,Elantra,,Hyundai Elantra,2017,2017,2017,267872,89,44,133,71,15,9,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Kia,Forte,,Kia Forte,2014-17,2014,2017,778579,89,64,114,63,24,2,2015-18deaths.pdf,4
+2015-18,2017,4-door car,small,Chevrolet,Sonic,,Chevrolet Sonic,2014-17,2014,2017,418163,98,64,132,64,34,10,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Subaru,Legacy,,Subaru Legacy,2015-17,2015,2017,329025,14,3,25,9,5,2,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Ford,Fusion plug-in hybrid,,Ford Fusion plug-in hybrid,2014-17,2014,2017,100620,15,0,36,0,15,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Ford,Fusion,4WD,Ford Fusion 4WD,2014-17,2014,2017,135342,22,0,45,11,11,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Ford,Fusion hybrid,2WD,Ford Fusion hybrid 2WD,2014-17,2014,2017,294573,34,10,58,28,5,6,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Toyota,Camry,,Toyota Camry,2014-17,2014,2017,3622339,34,28,41,23,11,4,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Honda,Accord,,Honda Accord,2014-17,2014,2017,3203032,34,26,41,24,9,3,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Kia,Optima,,Kia Optima,2016-17,2016,2017,302125,37,15,58,15,23,10,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Ford,Fusion,2WD,Ford Fusion 2WD,2014-17,2014,2017,2181340,39,30,49,29,10,3,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Toyota,Camry hybrid,,Toyota Camry hybrid,2014-17,2014,2017,298667,41,16,66,35,5,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Mazda,6,2WD,Mazda 6 2WD,2014-17,2014,2017,569238,41,22,61,24,18,4,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Hyundai,Sonata,,Hyundai Sonata,2015-17,2015,2017,1151787,48,34,62,25,23,8,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Chrysler,200,2WD,Chrysler 200 2WD,2015-17,2015,2017,784265,52,34,69,21,32,3,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Volkswagen,Jetta,,Volkswagen Jetta,2014-17,2014,2017,1298283,53,38,67,34,19,4,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Nissan,Altima,,Nissan Altima,2014-17,2014,2017,3228915,59,49,68,37,21,5,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Chevrolet,Malibu,,Chevrolet Malibu,2016-17,2016,2017,479411,61,34,87,36,24,13,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Buick,Verano,,Buick Verano,2014-17,2014,2017,332522,68,34,102,35,33,14,2015-18deaths.pdf,4
+2015-18,2017,4-door car,midsize,Nissan,Maxima,,Nissan Maxima,2016-17,2016,2017,226899,68,27,109,33,38,4,2015-18deaths.pdf,4
+2015-18,2017,4-door car,large,Chrysler,300,4WD,Chrysler 300 4WD,2014-17,2014,2017,158207,14,0,31,10,5,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,large,Dodge,Charger,4WD,Dodge Charger 4WD,2014-17,2014,2017,107515,28,0,56,14,14,0,2015-18deaths.pdf,4
+2015-18,2017,4-door car,large,Chrysler,300,2WD,Chrysler 300 2WD,2014-17,2014,2017,337115,46,24,69,32,14,7,2015-18deaths.pdf,4
+2015-18,2017,4-door car,large,Buick,Regal,2WD,Buick Regal 2WD,2014-17,2014,2017,161880,50,14,86,24,29,24,2015-18deaths.pdf,4
+2015-18,2017,4-door car,large,Chevrolet,Impala,,Chevrolet Impala,2014-17,2014,2017,905014,57,39,75,39,16,9,2015-18deaths.pdf,4
+2015-18,2017,4-door car,large,Dodge,Charger Hemi,2WD,Dodge Charger Hemi 2WD,2014-17,2014,2017,199434,58,21,95,17,43,8,2015-18deaths.pdf,4
+2015-18,2017,4-door car,large,Dodge,Charger,2WD,Dodge Charger 2WD,2014-17,2014,2017,607436,62,41,84,27,39,13,2015-18deaths.pdf,4
+2015-18,2017,2-door car,mini,Mini,Cooper,,MINI Cooper,2014-17,2014,2017,149663,10,0,24,10,0,0,2015-18deaths.pdf,4
+2015-18,2017,2-door car,mini,Fiat,500,,Fiat 500,2014-17,2014,2017,123127,95,25,165,60,38,37,2015-18deaths.pdf,4
+2015-18,2017,2-door car,small,Volkswagen,Beetle,,Volkswagen Beetle,2014-17,2014,2017,132929,11,0,28,6,6,6,2015-18deaths.pdf,4
+2015-18,2017,2-door car,small,Hyundai,Veloster,,Hyundai Veloster,2014-17,2014,2017,123455,63,10,116,39,25,19,2015-18deaths.pdf,4
+2015-18,2017,2-door car,midsize,Honda,Accord,,Honda Accord,2014-17,2014,2017,235384,48,14,82,18,30,0,2015-18deaths.pdf,4
+2015-18,2017,2-door car,large,Dodge,Challenger,2WD,Dodge Challenger 2WD,2014-17,2014,2017,521293,65,42,87,34,30,12,2015-18deaths.pdf,4
+2015-18,2017,sports car,midsize,Ford,Mustang coupe,,Ford Mustang coupe,2015-17,2015,2017,279661,45,20,70,42,3,0,2015-18deaths.pdf,4
+2015-18,2017,sports car,midsize,Chevrolet,Corvette coupe,,Chevrolet Corvette coupe,2014-17,2014,2017,192396,54,20,87,4,53,13,2015-18deaths.pdf,4
+2015-18,2017,sports car,midsize,Ford,Mustang GT coupe,,Ford Mustang GT coupe,2015-17,2015,2017,202978,81,43,119,58,23,12,2015-18deaths.pdf,4
+2015-18,2017,sports car,large,Chevrolet,Camaro coupe,,Chevrolet Camaro coupe,2016-17,2016,2017,134504,39,10,69,6,35,18,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Mercedes-Benz,C-Class sedan,4WD,Mercedes-Benz C-Class sedan 4WD,2015-17,2015,2017,254085,0,0,15,0,0,0,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Lexus,CT 200h,,Lexus CT 200h,2014-17,2014,2017,118081,6,0,19,6,0,0,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Acura,TLX,2WD,Acura TLX 2WD,2015-17,2015,2017,240896,21,0,42,13,10,0,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Mercedes-Benz,C-Class sedan,2WD,Mercedes-Benz C-Class sedan 2WD,2015-17,2015,2017,179762,28,0,56,10,17,9,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Cadillac,ATS,2WD,Cadillac ATS 2WD,2014-17,2014,2017,146586,31,6,56,21,11,6,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Infiniti,Q50,4WD,Infiniti Q50 4WD,2014-17,2014,2017,218675,39,8,70,0,39,11,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,BMW,320i,2WD,BMW 320i 2WD,2014-17,2014,2017,137322,42,4,80,17,29,0,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Lincoln,MKZ,2WD,Lincoln MKZ 2WD,2014-17,2014,2017,126721,55,5,106,32,25,6,2015-18deaths.pdf,4
+2015-18,2017,luxury car,midsize,Infiniti,Q50,2WD,Infiniti Q50 2WD,2014-17,2014,2017,213505,60,31,90,18,44,19,2015-18deaths.pdf,4
+2015-18,2017,luxury car,large,Audi,A6,4WD,Audi A6 4WD,2014-17,2014,2017,184986,16,0,33,4,13,9,2015-18deaths.pdf,4
+2015-18,2017,luxury car,very large,Cadillac,XTS,2WD,Cadillac XTS 2WD,2014-17,2014,2017,147596,21,0,41,21,0,0,2015-18deaths.pdf,4
+2015-18,2017,station wagon,mini,Honda,Fit,,Honda Fit,2015-17,2015,2017,412993,48,23,73,31,17,4,2015-18deaths.pdf,4
+2015-18,2017,station wagon,mini,Ford,Fiesta,,Ford Fiesta,2014-17,2014,2017,289093,65,33,97,58,5,0,2015-18deaths.pdf,4
+2015-18,2017,station wagon,mini,Hyundai,Accent,,Hyundai Accent,2014-17,2014,2017,184081,81,41,121,64,17,9,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Subaru,XV Crosstrek,,Subaru XV Crosstrek,2014-17,2014,2017,769213,18,7,28,10,8,2,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Toyota,Prius v,,Toyota Prius v,2014-17,2014,2017,244190,19,3,34,19,0,0,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Fiat,500L,,Fiat 500L,2014-17,2014,2017,112469,24,0,62,24,0,0,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Ford,C-Max hybrid,,Ford C-Max hybrid,2014-17,2014,2017,115963,37,0,78,37,0,0,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Ford,Focus,,Ford Focus,2014-17,2014,2017,841734,60,42,78,34,26,6,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Kia,Soul,,Kia Soul,2014-17,2014,2017,1346860,70,52,87,50,19,10,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Chevrolet,Sonic,,Chevrolet Sonic,2014-17,2014,2017,244549,74,36,111,59,13,13,2015-18deaths.pdf,4
+2015-18,2017,station wagon,small,Nissan,Versa Note,,Nissan Versa Note,2014-17,2014,2017,600256,96,65,127,80,12,7,2015-18deaths.pdf,4
+2015-18,2017,station wagon,midsize,Subaru,Outback,,Subaru Outback,2015-17,2015,2017,769921,3,0,6,2,1,0,2015-18deaths.pdf,4
+2015-18,2017,minivan,very large,Toyota,Sienna,4WD,Toyota Sienna 4WD,2014-17,2014,2017,206725,7,0,18,4,4,0,2015-18deaths.pdf,4
+2015-18,2017,minivan,very large,Honda,Odyssey,,Honda Odyssey,2014-17,2014,2017,1289578,8,2,14,4,5,2,2015-18deaths.pdf,4
+2015-18,2017,minivan,very large,Toyota,Sienna,2WD,Toyota Sienna 2WD,2014-17,2014,2017,1067897,20,10,31,16,4,2,2015-18deaths.pdf,4
+2015-18,2017,minivan,very large,Kia,Sedona,,Kia Sedona,2015-17,2015,2017,215030,21,4,38,7,14,11,2015-18deaths.pdf,4
+2015-18,2017,minivan,very large,Chrysler,Pacifica,,Chrysler Pacifica,2017,2017,2017,156682,27,0,58,21,5,0,2015-18deaths.pdf,4
+2015-18,2017,minivan,very large,Dodge,Grand Caravan,,Dodge Grand Caravan,2014-17,2014,2017,1226909,41,28,54,26,15,5,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Mitsubishi,Outlander,4WD,Mitsubishi Outlander 4WD,2014-17,2014,2017,101350,7,0,22,7,0,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Honda,HR-V,4WD,Honda HR-V 4WD,2016-17,2016,2017,177447,9,0,21,0,9,5,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Toyota,RAV4,4WD,Toyota RAV4 4WD,2017,2017,2017,197926,10,0,30,10,0,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Nissan,Rogue,4WD,Nissan Rogue 4WD,2014-17,2014,2017,1202111,13,7,20,9,5,3,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Jeep,Renegade,2WD,Jeep Renegade 2WD,2015-17,2015,2017,180718,13,0,27,8,4,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Subaru,Forester,,Subaru Forester,2014-17,2014,2017,1477741,17,10,24,9,9,2,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Hyundai,Tucson,4WD,Hyundai Tucson 4WD,2016-17,2016,2017,148722,18,0,47,12,5,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Honda,CR-V,2WD,Honda CR-V 2WD,2017,2017,2017,110439,18,0,54,18,0,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Ford,Escape,4WD,Ford Escape 4WD,2014-17,2014,2017,1351272,24,15,33,16,7,4,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Volkswagen,Tiguan,2WD,Volkswagen Tiguan 2WD,2014-17,2014,2017,156404,24,3,46,10,15,5,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Honda,CR-V,4WD,Honda CR-V 4WD,2017,2017,2017,202094,25,0,50,20,4,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Jeep,Renegade,4WD,Jeep Renegade 4WD,2015-17,2015,2017,341425,26,4,48,22,2,2,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Toyota,RAV4,2WD,Toyota RAV4 2WD,2017,2017,2017,153216,28,0,59,28,0,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Volkswagen,Tiguan,4WD,Volkswagen Tiguan 4WD,2014-17,2014,2017,145607,29,0,62,16,16,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Ford,Escape,2WD,Ford Escape 2WD,2014-17,2014,2017,1768510,29,20,38,22,6,2,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Jeep,Patriot,4WD,Jeep Patriot 4WD,2014-17,2014,2017,503880,36,18,54,24,12,2,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Jeep,Compass,4WD,Jeep Compass 4WD,2014-17,2014,2017,401789,40,15,64,21,20,8,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Mitsubishi,Outlander Sport,2WD,Mitsubishi Outlander Sport 2WD,2014-17,2014,2017,197002,43,9,77,32,12,12,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Chevrolet,Trax,4WD,Chevrolet Trax 4WD,2015-17,2015,2017,166173,45,2,88,15,33,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Jeep,Wrangler 2-door,4WD,Jeep Wrangler 2-door 4WD,2014-17,2014,2017,438061,46,25,68,23,23,20,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Honda,HR-V,2WD,Honda HR-V 2WD,2016-17,2016,2017,140934,50,4,95,36,11,6,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Nissan,Rogue,2WD,Nissan Rogue 2WD,2014-17,2014,2017,891138,51,32,70,38,11,1,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Jeep,Compass,2WD,Jeep Compass 2WD,2014-17,2014,2017,321269,55,25,85,40,15,0,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Mitsubishi,Outlander,2WD,Mitsubishi Outlander 2WD,2014-17,2014,2017,105863,55,5,104,31,22,15,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Jeep,Patriot,2WD,Jeep Patriot 2WD,2014-17,2014,2017,618728,60,35,85,49,8,5,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Hyundai,Tucson,2WD,Hyundai Tucson 2WD,2016-17,2016,2017,185863,61,18,103,37,21,9,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Mitsubishi,Outlander Sport,4WD,Mitsubishi Outlander Sport 4WD,2014-17,2014,2017,152405,67,12,122,45,21,5,2015-18deaths.pdf,4
+2015-18,2017,SUV,small,Chevrolet,Trax,2WD,Chevrolet Trax 2WD,2015-17,2015,2017,233527,73,32,114,40,37,20,2015-18deaths.pdf,4
+2015-18,2017,SUV,midsize,Honda,Pilot,4WD,Honda Pilot 4WD,2016-17,2016,2017,354126,11,0,27,11,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Kia,Sorento,4WD,Kia Sorento 4WD,2016-17,2016,2017,192211,12,0,25,4,8,8,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Toyota,4Runner,4WD,Toyota 4Runner 4WD,2014-17,2014,2017,667774,13,1,25,4,11,7,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Toyota,Highlander,4WD,Toyota Highlander 4WD,2017,2017,2017,120591,13,0,30,0,13,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Ford,Explorer,4WD,Ford Explorer 4WD,2016-17,2016,2017,604755,13,2,24,10,3,1,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Hyundai,Santa Fe,4WD,Hyundai Santa Fe 4WD,2014-17,2014,2017,116678,13,0,31,0,13,7,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Jeep,Grand Cherokee,4WD,Jeep Grand Cherokee 4WD,2014-17,2014,2017,1901695,16,10,23,11,6,3,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Hyundai,Santa Fe,2WD,Hyundai Santa Fe 2WD,2014-17,2014,2017,126743,16,0,47,0,16,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Honda,Pilot,2WD,Honda Pilot 2WD,2016-17,2016,2017,161750,17,0,43,5,15,14,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Jeep,Grand Cherokee,2WD,Jeep Grand Cherokee 2WD,2014-17,2014,2017,465291,17,3,31,11,5,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,GMC,Terrain,4WD,GMC Terrain 4WD,2014-17,2014,2017,369005,18,6,31,12,6,4,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Nissan,Murano,4WD,Nissan Murano 4WD,2015-17,2015,2017,251049,19,0,42,19,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Nissan,Murano,2WD,Nissan Murano 2WD,2015-17,2015,2017,184170,19,0,43,19,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Nissan,Pathfinder,4WD,Nissan Pathfinder 4WD,2014-17,2014,2017,450004,20,3,37,7,14,12,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Ford,Edge,4WD,Ford Edge 4WD,2015-17,2015,2017,445718,20,6,33,10,11,5,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Jeep,Cherokee,4WD,Jeep Cherokee 4WD,2014-17,2014,2017,1233091,20,10,30,12,7,2,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Ford,Edge,2WD,Ford Edge 2WD,2015-17,2015,2017,269325,21,2,41,11,12,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Dodge,Journey,4WD,Dodge Journey 4WD,2014-17,2014,2017,247043,23,2,44,20,3,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Nissan,Pathfinder,2WD,Nissan Pathfinder 2WD,2014-17,2014,2017,386988,25,5,45,20,4,2,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Jeep,Cherokee,2WD,Jeep Cherokee 2WD,2014-17,2014,2017,601120,26,12,41,19,8,1,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Chevrolet,Equinox,4WD,Chevrolet Equinox 4WD,2014-17,2014,2017,795787,29,15,43,20,9,2,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Jeep,Wrangler 4-door,4WD,Jeep Wrangler 4-door 4WD,2014-17,2014,2017,1480243,31,21,41,15,17,10,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Kia,Sorento,2WD,Kia Sorento 2WD,2016-17,2016,2017,244783,32,5,58,12,22,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,GMC,Terrain,2WD,GMC Terrain 2WD,2014-17,2014,2017,595721,33,16,51,22,10,1,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Ford,Explorer,2WD,Ford Explorer 2WD,2016-17,2016,2017,279681,33,8,58,21,11,6,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Toyota,4Runner,2WD,Toyota 4Runner 2WD,2014-17,2014,2017,235145,34,0,67,23,10,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Ford,Flex,2WD,Ford Flex 2WD,2014-17,2014,2017,166244,38,0,75,38,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Hyundai,Santa Fe Sport,4WD,Hyundai Santa Fe Sport 4WD,2014-17,2014,2017,296306,39,8,69,9,35,15,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Chevrolet,Equinox,2WD,Chevrolet Equinox 2WD,2014-17,2014,2017,1523947,45,33,57,32,12,6,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Dodge,Journey,2WD,Dodge Journey 2WD,2014-17,2014,2017,728704,45,25,65,26,19,12,2015-18deaths.pdf,5
+2015-18,2017,SUV,midsize,Hyundai,Santa Fe Sport,2WD,Hyundai Santa Fe Sport 2WD,2014-17,2014,2017,421969,51,24,78,26,26,15,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Dodge,Durango,2WD,Dodge Durango 2WD,2014-17,2014,2017,248854,11,0,28,7,3,3,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Dodge,Durango,4WD,Dodge Durango 4WD,2014-17,2014,2017,414697,15,0,30,2,15,9,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Ford,Expedition,4WD,Ford Expedition 4WD,2014-17,2014,2017,137374,17,0,36,6,11,6,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Chevrolet,Tahoe,4WD,Chevrolet Tahoe 4WD,2015-17,2015,2017,412450,19,3,35,12,6,4,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Buick,Enclave,2WD,Buick Enclave 2WD,2014-17,2014,2017,349535,20,2,38,15,4,2,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Buick,Enclave,4WD,Buick Enclave 4WD,2014-17,2014,2017,254700,24,0,49,24,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,GMC,Yukon,4WD,GMC Yukon 4WD,2015-17,2015,2017,232618,27,0,53,14,14,13,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Chevrolet,Traverse,2WD,Chevrolet Traverse 2WD,2014-17,2014,2017,636416,27,11,44,16,11,3,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Chevrolet,Tahoe,2WD,Chevrolet Tahoe 2WD,2015-17,2015,2017,322663,28,5,51,13,17,7,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Chevrolet,Traverse,4WD,Chevrolet Traverse 4WD,2014-17,2014,2017,435946,29,9,49,19,9,2,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,GMC,Yukon,2WD,GMC Yukon 2WD,2015-17,2015,2017,119156,40,0,88,0,40,26,2015-18deaths.pdf,5
+2015-18,2017,SUV,large,Ford,Expedition,2WD,Ford Expedition 2WD,2014-17,2014,2017,105353,55,5,104,24,29,15,2015-18deaths.pdf,5
+2015-18,2017,SUV,very large,GMC,Yukon XL 1500,4WD,GMC Yukon XL 1500 4WD,2015-17,2015,2017,186403,0,0,20,0,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,very large,Chevrolet,Suburban 1500,4WD,Chevrolet Suburban 1500 4WD,2015-17,2015,2017,278088,8,0,18,8,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,very large,Ford,Expedition EL,4WD,Ford Expedition EL 4WD,2014-17,2014,2017,126577,16,0,47,16,0,0,2015-18deaths.pdf,5
+2015-18,2017,SUV,very large,Chevrolet,Suburban 1500,2WD,Chevrolet Suburban 1500 2WD,2015-17,2015,2017,141444,25,0,57,0,25,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,small,Land Rover,Range Rover Evoque,4WD,Land Rover Range Rover Evoque 4WD,2014-17,2014,2017,104037,0,0,35,0,0,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,small,Buick,Encore,4WD,Buick Encore 4WD,2014-17,2014,2017,221553,44,9,79,10,39,24,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,small,Buick,Encore,2WD,Buick Encore 2WD,2014-17,2014,2017,423729,46,20,72,34,11,7,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Lexus,NX 200t,4WD,Lexus NX 200t 4WD,2015-17,2015,2017,133129,0,0,28,0,0,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Infiniti,QX60,2WD,Infiniti QX60 2WD,2014-17,2014,2017,144301,0,0,26,0,0,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,BMW,X5,4WD,BMW X5 4WD,2014-17,2014,2017,348071,4,0,11,2,2,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Acura,RDX,2WD,Acura RDX 2WD,2014-17,2014,2017,189668,4,0,12,4,0,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,BMW,X3,4WD,BMW X3 4WD,2014-17,2014,2017,334302,5,0,11,0,5,5,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Infiniti,QX60,4WD,Infiniti QX60 4WD,2014-17,2014,2017,243080,9,0,20,0,9,3,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Audi,Q5,4WD,Audi Q5 4WD,2014-17,2014,2017,412963,12,0,24,4,8,4,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Acura,RDX,4WD,Acura RDX 4WD,2014-17,2014,2017,293285,12,0,27,12,0,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Lexus,NX 200t,2WD,Lexus NX 200t 2WD,2015-17,2015,2017,130217,15,0,46,0,15,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,midsize,Volvo,XC60,4WD,Volvo XC60 4WD,2014-17,2014,2017,122100,29,0,66,0,29,25,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,large,Porsche,Cayenne,4WD,Porsche Cayenne 4WD,2014-17,2014,2017,140637,0,0,26,0,0,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,large,Lexus,GX 460,4WD,Lexus GX 460 4WD,2014-17,2014,2017,226966,3,0,10,0,3,4,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,large,Cadillac,Escalade,4WD,Cadillac Escalade 4WD,2015-17,2015,2017,120388,6,0,19,0,6,0,2015-18deaths.pdf,5
+2015-18,2017,luxury SUV,large,Land Rover,Range Rover,4WD,Land Rover Range Rover 4WD,2014-17,2014,2017,130863,15,0,45,0,15,18,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,GMC,Canyon Crew Cab,4WD,GMC Canyon Crew Cab 4WD,2015-17,2015,2017,102690,15,0,36,7,8,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Chevrolet,Colorado Ext. Cab,2WD,Chevrolet Colorado Ext. Cab 2WD,2015-17,2015,2017,101049,15,0,36,0,15,8,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Chevrolet,Colorado Crew Cab,2WD,Chevrolet Colorado Crew Cab 2WD,2015-17,2015,2017,141790,16,0,35,5,11,6,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Nissan,Frontier Crew Cab short bed,4WD,Nissan Frontier Crew Cab short bed 4WD,2014-17,2014,2017,212739,21,4,39,7,15,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Toyota,Tacoma Double Cab short bed,4WD,Toyota Tacoma Double Cab short bed 4WD,2016-17,2016,2017,255258,21,5,36,12,9,3,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Toyota,Tacoma Double Cab short bed,2WD,Toyota Tacoma Double Cab short bed 2WD,2016-17,2016,2017,147758,29,0,61,17,11,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Chevrolet,Colorado Crew Cab,4WD,Chevrolet Colorado Crew Cab 4WD,2015-17,2015,2017,240560,32,5,59,21,10,7,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Nissan,Frontier King Cab,2WD,Nissan Frontier King Cab 2WD,2014-17,2014,2017,172775,42,10,75,37,4,5,2015-18deaths.pdf,5
+2015-18,2017,pickup,small,Nissan,Frontier Crew Cab short bed,2WD,Nissan Frontier Crew Cab short bed 2WD,2014-17,2014,2017,220126,58,30,87,49,11,7,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Toyota,Tundra Crew Max,4WD,Toyota Tundra Crew Max 4WD,2014-17,2014,2017,510093,7,1,14,0,7,2,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ford,F-150 Supercab,4WD,Ford F-150 Supercab 4WD,2015-17,2015,2017,395598,11,2,21,2,10,2,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Toyota,Tundra Double Cab short bed,4WD,Toyota Tundra Double Cab short bed 4WD,2014-17,2014,2017,287843,13,1,25,5,8,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ram,1500 Crew Cab long bed,4WD,Ram 1500 Crew Cab long bed 4WD,2014-17,2014,2017,188357,16,0,32,8,8,9,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Toyota,Tundra Double Cab short bed,2WD,Toyota Tundra Double Cab short bed 2WD,2014-17,2014,2017,174791,17,0,35,13,4,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,GMC,Sierra 1500 Ext. Cab,4WD,GMC Sierra 1500 Ext. Cab 4WD,2014-17,2014,2017,343354,20,7,33,13,7,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ford,F-150 Supercab,2WD,Ford F-150 Supercab 2WD,2015-17,2015,2017,193828,23,4,43,12,12,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Chevrolet,Silverado 1500 Ext. Cab,4WD,Chevrolet Silverado 1500 Ext. Cab 4WD,2014-17,2014,2017,1152425,24,16,32,13,11,3,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ford,F-150 Crew Cab,4WD,Ford F-150 Crew Cab 4WD,2015-17,2015,2017,1552783,25,17,34,11,15,7,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Chevrolet,Silverado 1500 Crew Cab,4WD,Chevrolet Silverado 1500 Crew Cab 4WD,2014-17,2014,2017,1769896,26,19,33,15,11,4,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,GMC,Sierra 1500 Ext. Cab,2WD,GMC Sierra 1500 Ext. Cab 2WD,2014-17,2014,2017,112477,27,0,54,27,0,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,GMC,Sierra 1500 Crew Cab,4WD,GMC Sierra 1500 Crew Cab 4WD,2014-17,2014,2017,871192,29,18,40,14,15,5,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ram,1500 Quad Cab,4WD,Ram 1500 Quad Cab 4WD,2014-17,2014,2017,605424,30,15,45,24,6,5,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ford,F-150 Crew Cab,2WD,Ford F-150 Crew Cab 2WD,2015-17,2015,2017,498303,30,15,45,20,9,3,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Chevrolet,Silverado 1500,2WD,Chevrolet Silverado 1500 2WD,2014-17,2014,2017,236798,32,12,52,19,13,3,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Toyota,Tundra Crew Max,2WD,Toyota Tundra Crew Max 2WD,2014-17,2014,2017,176345,34,10,59,22,13,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Chevrolet,Silverado 1500 Ext. Cab,2WD,Chevrolet Silverado 1500 Ext. Cab 2WD,2014-17,2014,2017,432361,37,18,56,24,13,6,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ram,1500 Crew Cab short bed,2WD,Ram 1500 Crew Cab short bed 2WD,2014-17,2014,2017,416552,37,19,56,21,17,10,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ram,1500 Crew Cab short bed,4WD,Ram 1500 Crew Cab short bed 4WD,2014-17,2014,2017,1209652,39,28,50,17,22,10,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ram,1500 Quad Cab,2WD,Ram 1500 Quad Cab 2WD,2014-17,2014,2017,346230,41,20,62,16,25,5,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ford,F-150,2WD,Ford F-150 2WD,2015-17,2015,2017,107246,42,8,77,36,7,8,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Ram,1500 short bed,2WD,Ram 1500 short bed 2WD,2014-17,2014,2017,103962,44,8,79,22,22,16,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,GMC,Sierra 1500 Crew Cab,2WD,GMC Sierra 1500 Crew Cab 2WD,2014-17,2014,2017,264813,48,21,74,33,15,6,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Chevrolet,Silverado 1500,4WD,Chevrolet Silverado 1500 4WD,2014-17,2014,2017,119212,51,15,87,26,26,14,2015-18deaths.pdf,5
+2015-18,2017,pickup,large,Chevrolet,Silverado 1500 Crew Cab,2WD,Chevrolet Silverado 1500 Crew Cab 2WD,2014-17,2014,2017,713318,54,35,74,30,25,3,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Chevrolet,Silverado 2500 Ext. Cab,4WD,Chevrolet Silverado 2500 Ext. Cab 4WD,2015-17,2015,2017,150684,15,0,32,10,5,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Chevrolet,Silverado 3500 Crew Cab,4WD,Chevrolet Silverado 3500 Crew Cab 4WD,2015-17,2015,2017,151813,15,0,32,0,15,5,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Chevrolet,Silverado 2500 Crew Cab,4WD,Chevrolet Silverado 2500 Crew Cab 4WD,2015-17,2015,2017,526309,17,7,27,13,4,2,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,GMC,Sierra 2500 Crew Cab,4WD,GMC Sierra 2500 Crew Cab 4WD,2015-17,2015,2017,274346,22,6,38,11,11,3,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Ford,F250 Crew Cab,4WD,Ford F250 Crew Cab 4WD,2017,2017,2017,150292,30,6,55,15,15,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Ram,2500 Crew Cab short bed,4WD,Ram 2500 Crew Cab short bed 4WD,2014-17,2014,2017,580038,30,18,43,13,17,6,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Ram,3500 Crew Cab long bed,4WD,Ram 3500 Crew Cab long bed 4WD,2014-17,2014,2017,239085,32,12,52,19,13,3,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Ram,2500 Mega Cab,4WD,Ram 2500 Mega Cab 4WD,2014-17,2014,2017,100187,47,0,105,18,31,0,2015-18deaths.pdf,5
+2015-18,2017,pickup,very large,Ram,2500 Crew Cab long bed,4WD,Ram 2500 Crew Cab long bed 4WD,2014-17,2014,2017,144323,63,27,99,26,38,11,2015-18deaths.pdf,5
