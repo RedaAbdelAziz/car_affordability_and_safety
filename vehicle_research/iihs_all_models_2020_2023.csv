@@ -1,0 +1,370 @@
+model_year,vehicle,make,model_and_variant,drive,size,vehicle_type,driver_rate,driver_ci_low,driver_ci_high,other_driver_rate,other_ci_low,other_ci_high,span_start,span_end,class_driver_rate,class_other_driver_rate
+2020,Kia Rio sedan,Kia,Rio sedan,Not specified,Mini,Cars,122,48,197,133,59,207,2018,2020,153,55
+2020,Chevrolet Spark,Chevrolet,Spark,Not specified,Mini,Cars,151,90,212,36,8,64,2017,2020,153,55
+2020,Hyundai Accent,Hyundai,Accent,Not specified,Mini,Cars,152,61,242,64,14,114,2018,2020,153,55
+2020,Mitsubishi Mirage hatchback,Mitsubishi,Mirage hatchback,Not specified,Mini,Cars,183,93,273,30,0,62,2017,2020,153,55
+2020,Mitsubishi Mirage G4,Mitsubishi,Mirage G4,Not specified,Mini,Cars,205,107,303,54,12,97,2017,2020,153,55
+2020,Kia Niro hybrid,Kia,Niro hybrid,Not specified,Mini,Station wagons/minivans,43,15,71,28,4,51,2017,2020,49,28
+2020,Honda Fit,Honda,Fit,Not specified,Mini,Station wagons/minivans,53,25,81,28,10,47,2017,2020,49,28
+2020,Chevrolet Bolt,Chevrolet,Bolt,Not specified,Small,Cars,8,0,19,19,0,41,2017,2020,54,50
+2020,Chevrolet Sonic,Chevrolet,Sonic,Not specified,Small,Cars,107,50,164,82,38,127,2017,2020,54,50
+2020,Honda Civic,Honda,Civic,Not specified,Small,Cars,49,29,69,47,28,65,2019,2020,54,50
+2020,Honda Civic hatchback,Honda,Civic hatchback,Not specified,Small,Cars,78,26,130,20,0,44,2019,2020,54,50
+2020,Hyundai Elantra,Hyundai,Elantra,Not specified,Small,Cars,103,48,157,47,10,84,2020,2020,54,50
+2020,Kia Forte,Kia,Forte,Not specified,Small,Cars,111,62,160,96,55,138,2019,2020,54,50
+2020,Subaru Impreza sedan,Subaru,Impreza sedan,Not specified,Small,Cars,46,18,74,37,10,64,2017,2020,54,50
+2020,Subaru WRX,Subaru,WRX,Not specified,Small,Cars,38,19,58,27,10,45,2017,2020,54,50
+2020,Toyota Corolla,Toyota,Corolla,Not specified,Small,Cars,58,31,86,60,30,90,2020,2020,54,50
+2020,Toyota Prius,Toyota,Prius,Not specified,Small,Cars,45,23,67,51,30,72,2017,2020,54,50
+2020,Toyota Prius Prime,Toyota,Prius Prime,Not specified,Small,Cars,23,0,45,50,20,80,2017,2020,54,50
+2020,Kia Soul,Kia,Soul,Not specified,Small,Station wagons/minivans,63,6,120,68,11,125,2020,2020,29,31
+2020,Subaru Impreza wagon,Subaru,Impreza wagon,Not specified,Small,Station wagons/minivans,23,8,39,31,13,49,2017,2020,29,31
+2020,Subaru XV Crosstrek,Subaru,XV Crosstrek,Not specified,Small,Station wagons/minivans,24,11,37,28,15,40,2018,2020,29,31
+2020,Chevrolet Colorado Crew Cab 2WD,Chevrolet,Colorado Crew Cab 2WD,2WD,Small,Pickups,36,10,62,63,30,96,2017,2020,30,46
+2020,Chevrolet Colorado Crew Cab 4WD,Chevrolet,Colorado Crew Cab 4WD,4WD,Small,Pickups,21,10,32,41,23,58,2017,2020,30,46
+2020,Chevrolet Colorado Extended Cab 2WD,Chevrolet,Colorado Extended Cab 2WD,2WD,Small,Pickups,34,8,59,45,12,77,2017,2020,30,46
+2020,Ford Ranger Crew Cab 4WD,Ford,Ranger Crew Cab 4WD,4WD,Small,Pickups,14,0,31,43,9,77,2019,2020,30,46
+2020,GMC Canyon Crew Cab 4WD,GMC,Canyon Crew Cab 4WD,4WD,Small,Pickups,5,0,14,34,5,62,2017,2020,30,46
+2020,Jeep Gladiator 4WD,Jeep,Gladiator 4WD,4WD,Small,Pickups,15,0,37,93,32,154,2020,2020,30,46
+2020,Nissan Frontier Crew Cab short bed 2WD,Nissan,Frontier Crew Cab short bed 2WD,2WD,Small,Pickups,58,27,88,65,34,97,2017,2020,30,46
+2020,Nissan Frontier Crew Cab short bed 4WD,Nissan,Frontier Crew Cab short bed 4WD,4WD,Small,Pickups,56,28,85,51,24,78,2017,2020,30,46
+2020,Nissan Frontier King Cab 2WD,Nissan,Frontier King Cab 2WD,2WD,Small,Pickups,40,12,68,50,13,87,2017,2020,30,46
+2020,Toyota Tacoma Double Cab long bed 4WD,Toyota,Tacoma Double Cab long bed 4WD,4WD,Small,Pickups,6,0,18,45,11,78,2018,2020,30,46
+2020,Toyota Tacoma Double Cab short bed 2WD,Toyota,Tacoma Double Cab short bed 2WD,2WD,Small,Pickups,27,8,46,64,37,91,2018,2020,30,46
+2020,Toyota Tacoma Double Cab short bed 4WD,Toyota,Tacoma Double Cab short bed 4WD,4WD,Small,Pickups,24,13,35,24,11,36,2018,2020,30,46
+2020,Chevrolet Equinox 2WD,Chevrolet,Equinox 2WD,2WD,Small,SUVs,49,17,80,77,34,120,2020,2020,42,43
+2020,Chevrolet Equinox 4WD,Chevrolet,Equinox 4WD,4WD,Small,SUVs,30,0,62,39,6,72,2020,2020,42,43
+2020,Chevrolet Trax 2WD,Chevrolet,Trax 2WD,2WD,Small,SUVs,89,57,121,63,39,86,2017,2020,42,43
+2020,Chevrolet Trax 4WD,Chevrolet,Trax 4WD,4WD,Small,SUVs,59,28,91,19,4,35,2017,2020,42,43
+2020,Ford EcoSport 2WD,Ford,EcoSport 2WD,2WD,Small,SUVs,84,35,132,30,2,58,2018,2020,42,43
+2020,Ford EcoSport 4WD,Ford,EcoSport 4WD,4WD,Small,SUVs,67,29,104,45,14,76,2018,2020,42,43
+2020,Ford Escape 4WD,Ford,Escape 4WD,4WD,Small,SUVs,43,1,85,54,12,97,2020,2020,42,43
+2020,Honda CR-V 4WD,Honda,CR-V 4WD,4WD,Small,SUVs,14,0,36,27,0,55,2020,2020,42,43
+2020,Honda HR-V 2WD,Honda,HR-V 2WD,2WD,Small,SUVs,63,29,96,37,15,59,2017,2020,42,43
+2020,Honda HR-V 4WD,Honda,HR-V 4WD,4WD,Small,SUVs,31,14,48,19,6,33,2017,2020,42,43
+2020,Hyundai Santa Fe 2WD,Hyundai,Santa Fe 2WD,2WD,Small,SUVs,17,0,39,76,31,121,2019,2020,42,43
+2020,Hyundai Santa Fe 4WD,Hyundai,Santa Fe 4WD,4WD,Small,SUVs,19,0,37,22,0,49,2019,2020,42,43
+2020,Hyundai Tucson 2WD,Hyundai,Tucson 2WD,2WD,Small,SUVs,60,16,105,23,0,46,2019,2020,42,43
+2020,Hyundai Tucson 4WD,Hyundai,Tucson 4WD,4WD,Small,SUVs,40,7,73,36,8,64,2019,2020,42,43
+2020,Jeep Compass 2WD,Jeep,Compass 2WD,2WD,Small,SUVs,27,6,48,35,11,58,2017,2020,42,43
+2020,Jeep Compass 4WD,Jeep,Compass 4WD,4WD,Small,SUVs,41,24,58,49,32,66,2017,2020,42,43
+2020,Jeep Renegade 2WD,Jeep,Renegade 2WD,2WD,Small,SUVs,50,21,78,90,53,128,2017,2020,42,43
+2020,Jeep Renegade 4WD,Jeep,Renegade 4WD,4WD,Small,SUVs,49,25,72,46,27,66,2017,2020,42,43
+2020,Mitsubishi Outlander 2WD,Mitsubishi,Outlander 2WD,2WD,Small,SUVs,36,11,61,60,22,97,2017,2020,42,43
+2020,Mitsubishi Outlander 4WD,Mitsubishi,Outlander 4WD,4WD,Small,SUVs,53,12,95,73,27,118,2017,2020,42,43
+2020,Mitsubishi Outlander Sport 2WD,Mitsubishi,Outlander Sport 2WD,2WD,Small,SUVs,39,13,64,50,13,87,2017,2020,42,43
+2020,Mitsubishi Outlander Sport 4WD,Mitsubishi,Outlander Sport 4WD,4WD,Small,SUVs,28,3,53,66,17,114,2017,2020,42,43
+2020,Nissan Rogue 2WD,Nissan,Rogue 2WD,2WD,Small,SUVs,52,23,82,71,39,103,2019,2020,42,43
+2020,Nissan Rogue 4WD,Nissan,Rogue 4WD,4WD,Small,SUVs,53,23,82,40,15,65,2019,2020,42,43
+2020,Subaru Forester,Subaru,Forester,Not specified,Small,SUVs,30,13,48,21,8,33,2019,2020,42,43
+2020,Toyota C-HR,Toyota,C-HR,Not specified,Small,SUVs,2,0,7,19,4,34,2018,2020,42,43
+2020,Toyota RAV4 2WD,Toyota,RAV4 2WD,2WD,Small,SUVs,35,13,56,30,11,48,2019,2020,42,43
+2020,Toyota RAV4 4WD,Toyota,RAV4 4WD,4WD,Small,SUVs,56,30,83,50,28,73,2019,2020,42,43
+2020,Toyota RAV4 hybrid 4WD,Toyota,RAV4 hybrid 4WD,4WD,Small,SUVs,20,0,40,16,0,32,2019,2020,42,43
+2020,Buick Encore 2WD,Buick,Encore 2WD,2WD,Small,Luxury SUVs,64,38,90,42,23,61,2017,2020,47,32
+2020,Buick Encore 4WD,Buick,Encore 4WD,4WD,Small,Luxury SUVs,45,12,77,6,0,19,2017,2020,47,32
+2020,Mercedes-Benz GLA Class 4WD,Mercedes-Benz,GLA Class 4WD,4WD,Small,Luxury SUVs,20,0,42,26,0,58,2017,2020,47,32
+2020,Chevrolet Malibu,Chevrolet,Malibu,Not specified,Midsize,Cars,91,73,108,66,52,80,2017,2020,60,57
+2020,Ford Fusion,Ford,Fusion,Not specified,Midsize,Cars,67,30,104,28,6,49,2019,2020,60,57
+2020,Ford Fusion hybrid,Ford,Fusion hybrid,Not specified,Midsize,Cars,25,0,56,54,12,97,2019,2020,60,57
+2020,Honda Accord,Honda,Accord,Not specified,Midsize,Cars,46,34,57,44,32,55,2018,2020,60,57
+2020,Honda Accord hybrid,Honda,Accord hybrid,Not specified,Midsize,Cars,45,1,90,54,4,104,2018,2020,60,57
+2020,Kia Optima,Kia,Optima,Not specified,Midsize,Cars,80,45,115,134,86,182,2019,2020,60,57
+2020,Nissan Altima,Nissan,Altima,Not specified,Midsize,Cars,113,75,151,94,62,126,2019,2020,60,57
+2020,Toyota Camry,Toyota,Camry,Not specified,Midsize,Cars,48,38,59,50,40,61,2018,2020,60,57
+2020,Toyota Camry hybrid,Toyota,Camry hybrid,Not specified,Midsize,Cars,19,0,38,66,22,109,2018,2020,60,57
+2020,Volkswagen Jetta,Volkswagen,Jetta,Not specified,Midsize,Cars,47,24,69,45,24,66,2019,2020,60,57
+2020,Acura TLX 2WD,Acura,TLX 2WD,2WD,Midsize,Luxury cars,31,0,64,57,15,98,2018,2020,23,34
+2020,Audi A4 2WD,Audi,A4 2WD,2WD,Midsize,Luxury cars,7,0,21,22,0,48,2017,2020,23,34
+2020,Audi A4 4WD,Audi,A4 4WD,4WD,Midsize,Luxury cars,17,0,36,21,1,41,2017,2020,23,34
+2020,Lexus ES 350,Lexus,ES 350,Not specified,Midsize,Luxury cars,0,0,29,37,3,72,2019,2020,23,34
+2020,Mercedes-Benz C-Class sedan 2WD,Mercedes-Benz,C-Class sedan 2WD,2WD,Midsize,Luxury cars,28,5,51,57,22,92,2017,2020,23,34
+2020,Mercedes-Benz C-Class sedan 4WD,Mercedes-Benz,C-Class sedan 4WD,4WD,Midsize,Luxury cars,9,0,21,26,0,53,2017,2020,23,34
+2020,Mercedes-Benz CLA-Class 2WD,Mercedes-Benz,CLA-Class 2WD,2WD,Midsize,Luxury cars,64,11,117,46,3,89,2017,2020,23,34
+2020,Tesla Model 3 2WD,Tesla,Model 3 2WD,2WD,Midsize,Luxury cars,15,0,33,21,0,43,2019,2020,23,34
+2020,Tesla Model 3 4WD,Tesla,Model 3 4WD,4WD,Midsize,Luxury cars,52,9,96,47,10,85,2019,2020,23,34
+2020,Ford Mustang convertible,Ford,Mustang convertible,Not specified,Midsize,Sports cars,97,41,153,46,7,84,2017,2020,76,55
+2020,Ford Mustang coupe,Ford,Mustang coupe,Not specified,Midsize,Sports cars,59,31,86,66,35,98,2017,2020,76,55
+2020,Ford Mustang GT coupe,Ford,Mustang GT coupe,Not specified,Midsize,Sports cars,77,45,109,59,32,86,2017,2020,76,55
+2020,Subaru Outback,Subaru,Outback,Not specified,Midsize,Station wagons/minivans,5,0,15,24,0,53,2020,2020,5,23
+2020,Buick Enclave 2WD,Buick,Enclave 2WD,2WD,Midsize,SUVs,38,1,75,73,20,126,2018,2020,27,49
+2020,Buick Enclave 4WD,Buick,Enclave 4WD,4WD,Midsize,SUVs,23,0,47,37,7,68,2018,2020,27,49
+2020,Chevrolet Blazer 2WD,Chevrolet,Blazer 2WD,2WD,Midsize,SUVs,23,0,49,93,32,154,2019,2020,27,49
+2020,Chevrolet Traverse 2WD,Chevrolet,Traverse 2WD,2WD,Midsize,SUVs,30,9,50,27,10,44,2018,2020,27,49
+2020,Chevrolet Traverse 4WD,Chevrolet,Traverse 4WD,4WD,Midsize,SUVs,6,0,13,21,5,38,2018,2020,27,49
+2020,Dodge Journey 2WD,Dodge,Journey 2WD,2WD,Midsize,SUVs,62,40,83,90,66,114,2017,2020,27,49
+2020,Ford Edge 2WD,Ford,Edge 2WD,2WD,Midsize,SUVs,49,2,96,33,6,60,2019,2020,27,49
+2020,Ford Edge 4WD,Ford,Edge 4WD,4WD,Midsize,SUVs,6,0,15,22,3,40,2019,2020,27,49
+2020,Ford Explorer 4WD,Ford,Explorer 4WD,4WD,Midsize,SUVs,22,0,47,38,10,66,2020,2020,27,49
+2020,GMC Acadia 2WD,GMC,Acadia 2WD,2WD,Midsize,SUVs,10,2,19,41,19,63,2017,2020,27,49
+2020,GMC Acadia 4WD,GMC,Acadia 4WD,4WD,Midsize,SUVs,11,3,20,52,29,74,2017,2020,27,49
+2020,Honda Pilot 2WD,Honda,Pilot 2WD,2WD,Midsize,SUVs,7,0,20,33,0,67,2019,2020,27,49
+2020,Honda Pilot 4WD,Honda,Pilot 4WD,4WD,Midsize,SUVs,13,0,30,20,1,39,2019,2020,27,49
+2020,Jeep Cherokee 2WD,Jeep,Cherokee 2WD,2WD,Midsize,SUVs,55,34,77,59,38,79,2017,2020,27,49
+2020,Jeep Cherokee 4WD,Jeep,Cherokee 4WD,4WD,Midsize,SUVs,34,22,46,37,25,49,2017,2020,27,49
+2020,Jeep Grand Cherokee 2WD,Jeep,Grand Cherokee 2WD,2WD,Midsize,SUVs,40,18,62,103,68,138,2017,2020,27,49
+2020,Jeep Grand Cherokee 4WD,Jeep,Grand Cherokee 4WD,4WD,Midsize,SUVs,12,6,17,44,33,54,2017,2020,27,49
+2020,Jeep Wrangler 2-door 4WD,Jeep,Wrangler 2-door 4WD,4WD,Midsize,SUVs,54,6,102,89,21,157,2018,2020,27,49
+2020,Jeep Wrangler 4-door 4WD,Jeep,Wrangler 4-door 4WD,4WD,Midsize,SUVs,39,25,54,56,39,73,2018,2020,27,49
+2020,Kia Sorento 2WD,Kia,Sorento 2WD,2WD,Midsize,SUVs,35,17,53,67,44,91,2017,2020,27,49
+2020,Kia Sorento 4WD,Kia,Sorento 4WD,4WD,Midsize,SUVs,26,9,43,40,19,61,2017,2020,27,49
+2020,Nissan Murano 2WD,Nissan,Murano 2WD,2WD,Midsize,SUVs,4,0,12,42,11,74,2018,2020,27,49
+2020,Nissan Murano 4WD,Nissan,Murano 4WD,4WD,Midsize,SUVs,22,0,43,38,9,68,2018,2020,27,49
+2020,Nissan Pathfinder 2WD,Nissan,Pathfinder 2WD,2WD,Midsize,SUVs,0,0,22,72,25,119,2018,2020,27,49
+2020,Nissan Pathfinder 4WD,Nissan,Pathfinder 4WD,4WD,Midsize,SUVs,25,0,53,40,11,69,2018,2020,27,49
+2020,Subaru Ascent,Subaru,Ascent,Not specified,Midsize,SUVs,6,0,16,16,0,33,2019,2020,27,49
+2020,Volkswagen Atlas 4WD,Volkswagen,Atlas 4WD,4WD,Midsize,SUVs,20,0,52,19,0,40,2019,2020,27,49
+2020,Acura MDX 2WD,Acura,MDX 2WD,2WD,Midsize,Luxury SUVs,11,0,27,60,13,108,2017,2020,11,30
+2020,Acura MDX 4WD,Acura,MDX 4WD,4WD,Midsize,Luxury SUVs,6,0,16,14,1,28,2017,2020,11,30
+2020,Acura RDX 4WD,Acura,RDX 4WD,4WD,Midsize,Luxury SUVs,6,0,18,40,0,82,2019,2020,11,30
+2020,Audi Q5 4WD,Audi,Q5 4WD,4WD,Midsize,Luxury SUVs,2,0,6,21,7,35,2018,2020,11,30
+2020,BMW X3 4WD,BMW,X3 4WD,4WD,Midsize,Luxury SUVs,0,0,29,44,7,81,2019,2020,11,30
+2020,BMW X5 4WD,BMW,X5 4WD,4WD,Midsize,Luxury SUVs,6,0,19,40,3,76,2019,2020,11,30
+2020,Buick Envision 2WD,Buick,Envision 2WD,2WD,Midsize,Luxury SUVs,51,13,88,39,11,68,2017,2020,11,30
+2020,Buick Envision 4WD,Buick,Envision 4WD,4WD,Midsize,Luxury SUVs,36,10,61,35,5,66,2017,2020,11,30
+2020,Lexus NX 300 2WD,Lexus,NX 300 2WD,2WD,Midsize,Luxury SUVs,6,0,17,27,0,59,2018,2020,11,30
+2020,Lexus NX 300 4WD,Lexus,NX 300 4WD,4WD,Midsize,Luxury SUVs,13,0,32,19,0,48,2018,2020,11,30
+2020,Lexus RX 350 2WD,Lexus,RX 350 2WD,2WD,Midsize,Luxury SUVs,10,1,19,27,8,46,2017,2020,11,30
+2020,Lexus RX 350 4WD,Lexus,RX 350 4WD,4WD,Midsize,Luxury SUVs,5,0,10,20,6,33,2017,2020,11,30
+2020,Lexus RX 450h 4WD,Lexus,RX 450h 4WD,4WD,Midsize,Luxury SUVs,7,0,22,22,0,53,2017,2020,11,30
+2020,Porsche Macan,Porsche,Macan,Not specified,Midsize,Luxury SUVs,6,0,14,18,1,35,2017,2020,11,30
+2020,Volvo XC60 4WD,Volvo,XC60 4WD,4WD,Midsize,Luxury SUVs,5,0,16,16,0,39,2018,2020,11,30
+2020,Volvo XC90 4WD,Volvo,XC90 4WD,4WD,Midsize,Luxury SUVs,4,0,13,49,11,87,2018,2020,11,30
+2020,Chevrolet Impala,Chevrolet,Impala,Not specified,Large,Cars,80,55,105,77,55,100,2017,2020,93,88
+2020,Chrysler 300 2WD,Chrysler,300 2WD,2WD,Large,Cars,61,30,92,78,39,117,2017,2020,93,88
+2020,Chrysler 300 4WD,Chrysler,300 4WD,4WD,Large,Cars,100,37,164,82,28,136,2017,2020,93,88
+2020,Dodge Challenger 2WD,Dodge,Challenger 2WD,2WD,Large,Cars,154,116,192,91,65,118,2017,2020,93,88
+2020,Dodge Charger 2WD,Dodge,Charger 2WD,2WD,Large,Cars,91,56,126,105,72,137,2017,2020,93,88
+2020,Dodge Charger 4WD,Dodge,Charger 4WD,4WD,Large,Cars,32,0,67,52,11,94,2017,2020,93,88
+2020,Dodge Charger HEMI 2WD,Dodge,Charger HEMI 2WD,2WD,Large,Cars,118,72,164,164,115,213,2017,2020,93,88
+2020,Genesis G80,Genesis,G80,Not specified,Large,Luxury cars,30,0,69,49,8,90,2017,2020,21,34
+2020,Mercedes-Benz E-Class sedan 2WD,Mercedes-Benz,E-Class sedan 2WD,2WD,Large,Luxury cars,27,5,48,22,0,46,2017,2020,21,34
+2020,Mercedes-Benz E-Class sedan 4WD,Mercedes-Benz,E-Class sedan 4WD,4WD,Large,Luxury cars,0,0,22,10,0,24,2017,2020,21,34
+2020,Tesla Model S 4WD,Tesla,Model S 4WD,4WD,Large,Luxury cars,17,0,33,38,8,67,2017,2020,21,34
+2020,Chevrolet Camaro convertible,Chevrolet,Camaro convertible,Not specified,Large,Sports cars,113,34,191,69,10,127,2017,2020,102,77
+2020,Chevrolet Camaro coupe,Chevrolet,Camaro coupe,Not specified,Large,Sports cars,110,76,145,88,58,117,2017,2020,102,77
+2020,Chevrolet Silverado 1500 Crew Cab 2WD,Chevrolet,Silverado 1500 Crew Cab 2WD,2WD,Large,Pickups,33,8,58,35,9,62,2019,2020,31,61
+2020,Chevrolet Silverado 1500 Crew Cab 4WD,Chevrolet,Silverado 1500 Crew Cab 4WD,4WD,Large,Pickups,25,14,37,56,38,73,2019,2020,31,61
+2020,Chevrolet Silverado 1500 Extended Cab 4WD,Chevrolet,Silverado 1500 Extended Cab 4WD,4WD,Large,Pickups,14,0,31,41,12,70,2019,2020,31,61
+2020,Ford F-150 SuperCab 4WD,Ford,F-150 SuperCab 4WD,4WD,Large,Pickups,29,3,55,37,7,66,2019,2020,31,61
+2020,Ford F-150 SuperCrew 2WD,Ford,F-150 SuperCrew 2WD,2WD,Large,Pickups,30,5,55,56,25,86,2019,2020,31,61
+2020,Ford F-150 SuperCrew 4WD,Ford,F-150 SuperCrew 4WD,4WD,Large,Pickups,30,20,41,71,55,87,2019,2020,31,61
+2020,GMC Sierra 1500 Crew Cab 4WD,GMC,Sierra 1500 Crew Cab 4WD,4WD,Large,Pickups,24,9,38,54,29,78,2019,2020,31,61
+2020,Ram 1500 Classic Crew Cab short bed 4WD,Ram,1500 Classic Crew Cab short bed 4WD,4WD,Large,Pickups,51,1,100,83,30,135,2019,2020,31,61
+2020,Ram 1500 Classic Quad Cab 4WD,Ram,1500 Classic Quad Cab 4WD,4WD,Large,Pickups,23,0,49,49,9,88,2019,2020,31,61
+2020,Ram 1500 Crew Cab short bed 2WD,Ram,1500 Crew Cab short bed 2WD,2WD,Large,Pickups,28,0,63,104,49,159,2019,2020,31,61
+2020,Ram 1500 Crew Cab short bed 4WD,Ram,1500 Crew Cab short bed 4WD,4WD,Large,Pickups,35,20,51,54,37,71,2019,2020,31,61
+2020,Ram 1500 Quad Cab 4WD,Ram,1500 Quad Cab 4WD,4WD,Large,Pickups,31,0,62,73,24,122,2019,2020,31,61
+2020,Toyota Tundra Crew Max 4WD,Toyota,Tundra Crew Max 4WD,4WD,Large,Pickups,34,15,52,50,29,71,2018,2020,31,61
+2020,Toyota Tundra Double Cab short bed 4WD,Toyota,Tundra Double Cab short bed 4WD,4WD,Large,Pickups,12,0,28,25,0,50,2018,2020,31,61
+2020,Chevrolet Tahoe 2WD,Chevrolet,Tahoe 2WD,2WD,Large,SUVs,9,0,17,50,24,76,2017,2020,20,54
+2020,Chevrolet Tahoe 4WD,Chevrolet,Tahoe 4WD,4WD,Large,SUVs,16,3,28,42,22,61,2017,2020,20,54
+2020,Dodge Durango 2WD,Dodge,Durango 2WD,2WD,Large,SUVs,40,5,76,88,44,132,2017,2020,20,54
+2020,Dodge Durango 4WD,Dodge,Durango 4WD,4WD,Large,SUVs,24,8,39,63,38,87,2017,2020,20,54
+2020,GMC Yukon 2WD,GMC,Yukon 2WD,2WD,Large,SUVs,24,0,55,58,13,104,2017,2020,20,54
+2020,GMC Yukon 4WD,GMC,Yukon 4WD,4WD,Large,SUVs,22,4,40,50,22,77,2017,2020,20,54
+2020,Cadillac Escalade 4WD,Cadillac,Escalade 4WD,4WD,Large,Luxury SUVs,26,3,48,49,8,90,2017,2020,17,35
+2020,Chrysler Pacifica 2WD,Chrysler,Pacifica 2WD,2WD,Very large,Station wagons/minivans,20,10,29,41,28,55,2017,2020,27,49
+2020,Dodge Grand Caravan,Dodge,Grand Caravan,Not specified,Very large,Station wagons/minivans,48,34,62,52,38,66,2017,2020,27,49
+2020,Honda Odyssey,Honda,Odyssey,Not specified,Very large,Station wagons/minivans,6,0,13,38,22,54,2018,2020,27,49
+2020,Kia Sedona,Kia,Sedona,Not specified,Very large,Station wagons/minivans,53,20,87,88,42,135,2017,2020,27,49
+2020,Toyota Sienna 2WD,Toyota,Sienna 2WD,2WD,Very large,Station wagons/minivans,5,0,13,53,24,81,2018,2020,27,49
+2020,Ford F-250 Crew Cab 4WD,Ford,F-250 Crew Cab 4WD,4WD,Very large,Pickups,32,22,42,120,102,139,2017,2020,31,121
+2020,Ford F-250 SuperCab 4WD,Ford,F-250 SuperCab 4WD,4WD,Very large,Pickups,22,2,41,95,52,139,2017,2020,31,121
+2020,Ford F-350 Crew Cab 4WD,Ford,F-350 Crew Cab 4WD,4WD,Very large,Pickups,29,16,42,147,118,176,2017,2020,31,121
+2020,Ram 2500 Crew Cab long bed 4WD,Ram,2500 Crew Cab long bed 4WD,4WD,Very large,Pickups,42,7,76,83,42,125,2017,2020,31,121
+2020,Ram 2500 Crew Cab short bed 4WD,Ram,2500 Crew Cab short bed 4WD,4WD,Very large,Pickups,33,21,46,122,99,146,2017,2020,31,121
+2020,Ram 2500 Mega Cab 4WD,Ram,2500 Mega Cab 4WD,4WD,Very large,Pickups,65,22,108,145,70,220,2017,2020,31,121
+2020,Ram 3500 Crew Cab long bed 4WD,Ram,3500 Crew Cab long bed 4WD,4WD,Very large,Pickups,37,16,57,189,140,239,2017,2020,31,121
+2020,Chevrolet Suburban 1500 2WD,Chevrolet,Suburban 1500 2WD,2WD,Very large,SUVs,54,9,99,48,13,83,2017,2020,24,52
+2020,Chevrolet Suburban 1500 4WD,Chevrolet,Suburban 1500 4WD,4WD,Very large,SUVs,21,5,37,49,23,74,2017,2020,24,52
+2020,GMC Yukon XL 1500 4WD,GMC,Yukon XL 1500 4WD,4WD,Very large,SUVs,11,0,28,53,20,87,2017,2020,24,52
+2020,Cadillac Escalade ESV 4WD,Cadillac,Escalade ESV 4WD,4WD,Very large,Luxury SUVs,27,0,67,69,15,123,2017,2020,18,67
+2023,Kia Rio,Kia,Rio,Not specified,Mini,Cars,170,104,236,54,20,87,2020,2023,158,55
+2023,Honda Civic,Honda,Civic,Not specified,Small,Cars,58,33,83,49,26,71,2022,2023,79,56
+2023,Honda Civic hatchback,Honda,Civic hatchback,Not specified,Small,Cars,28,3,52,57,15,98,2022,2023,79,56
+2023,Hyundai Elantra,Hyundai,Elantra,Not specified,Small,Cars,80,52,107,54,32,75,2021,2023,79,56
+2023,Kia Forte,Kia,Forte,Not specified,Small,Cars,120,95,146,60,44,77,2020,2023,79,56
+2023,Mazda 3 2WD,Mazda,3 2WD,2WD,Small,Cars,46,5,87,52,12,92,2020,2023,79,56
+2023,Nissan Kicks,Nissan,Kicks,Not specified,Small,Cars,86,57,114,42,24,61,2020,2023,79,56
+2023,Nissan Sentra,Nissan,Sentra,Not specified,Small,Cars,81,60,103,74,55,92,2020,2023,79,56
+2023,Nissan Versa,Nissan,Versa,Not specified,Small,Cars,164,118,211,80,51,109,2020,2023,79,56
+2023,Subaru Impreza,Subaru,Impreza,Not specified,Small,Cars,83,18,149,39,0,79,2020,2023,79,56
+2023,Subaru WRX,Subaru,WRX,Not specified,Small,Cars,51,25,76,42,18,66,2022,2023,79,56
+2023,Toyota Corolla,Toyota,Corolla,Not specified,Small,Cars,71,59,84,56,46,66,2020,2023,79,56
+2023,Toyota Corolla hatchback,Toyota,Corolla hatchback,Not specified,Small,Cars,51,9,93,46,13,79,2020,2023,79,56
+2023,Toyota Corolla hybrid 2WD,Toyota,Corolla hybrid 2WD,2WD,Small,Cars,51,24,79,54,24,84,2020,2023,79,56
+2023,Subaru Impreza wagon,Subaru,Impreza wagon,Not specified,Small,Station wagons/minivans,14,0,33,39,12,65,2020,2023,25,35
+2023,Subaru XV Crosstrek,Subaru,XV Crosstrek,Not specified,Small,Station wagons/minivans,27,16,37,34,23,46,2020,2023,25,35
+2023,Ford Maverick hybrid SuperCrew 2WD,Ford,Maverick hybrid SuperCrew 2WD,2WD,Small,Pickups,27,0,54,27,0,60,2022,2023,31,55
+2023,Ford Ranger SuperCrew 2WD,Ford,Ranger SuperCrew 2WD,2WD,Small,Pickups,44,10,77,41,12,70,2020,2023,31,55
+2023,Ford Ranger SuperCrew 4WD,Ford,Ranger SuperCrew 4WD,4WD,Small,Pickups,23,10,36,64,39,90,2020,2023,31,55
+2023,Honda Ridgeline crew cab 4WD,Honda,Ridgeline crew cab 4WD,4WD,Small,Pickups,15,4,27,43,21,65,2020,2023,31,55
+2023,Jeep Gladiator crew cab 4WD,Jeep,Gladiator crew cab 4WD,4WD,Small,Pickups,26,15,38,72,55,90,2020,2023,31,55
+2023,Nissan Frontier crew cab short bed 4WD,Nissan,Frontier crew cab short bed 4WD,4WD,Small,Pickups,32,3,61,43,8,77,2022,2023,31,55
+2023,Toyota Tacoma Double long bed 4WD,Toyota,Tacoma Double long bed 4WD,4WD,Small,Pickups,9,0,20,45,20,69,2020,2023,31,55
+2023,Toyota Tacoma Double short bed 2WD,Toyota,Tacoma Double short bed 2WD,2WD,Small,Pickups,41,23,60,75,52,99,2020,2023,31,55
+2023,Toyota Tacoma Double short bed 4WD,Toyota,Tacoma Double short bed 4WD,4WD,Small,Pickups,37,25,50,44,32,56,2020,2023,31,55
+2023,Toyota Tacoma XtraCab 2WD,Toyota,Tacoma XtraCab 2WD,2WD,Small,Pickups,28,5,50,66,29,103,2020,2023,31,55
+2023,Toyota Tacoma XtraCab 4WD,Toyota,Tacoma XtraCab 4WD,4WD,Small,Pickups,24,3,46,27,3,51,2020,2023,31,55
+2023,Chevrolet Equinox 2WD,Chevrolet,Equinox 2WD,2WD,Small,SUVs,67,51,83,58,44,72,2020,2023,38,46
+2023,Chevrolet Equinox 4WD,Chevrolet,Equinox 4WD,4WD,Small,SUVs,41,27,54,35,23,46,2020,2023,38,46
+2023,Chevrolet Trailblazer 2WD,Chevrolet,Trailblazer 2WD,2WD,Small,SUVs,55,23,87,64,34,93,2021,2023,38,46
+2023,Chevrolet Trailblazer 4WD,Chevrolet,Trailblazer 4WD,4WD,Small,SUVs,25,6,45,33,7,59,2021,2023,38,46
+2023,Ford Bronco Sport 4WD,Ford,Bronco Sport 4WD,4WD,Small,SUVs,36,17,54,38,23,53,2021,2023,38,46
+2023,Ford Escape 2WD,Ford,Escape 2WD,2WD,Small,SUVs,70,46,94,68,45,92,2020,2023,38,46
+2023,Ford Escape 4WD,Ford,Escape 4WD,4WD,Small,SUVs,47,30,64,46,31,61,2020,2023,38,46
+2023,Ford Escape hybrid 2WD,Ford,Escape hybrid 2WD,2WD,Small,SUVs,26,0,66,49,0,99,2020,2023,38,46
+2023,Ford Escape hybrid 4WD,Ford,Escape hybrid 4WD,4WD,Small,SUVs,6,0,17,35,3,68,2020,2023,38,46
+2023,GMC Terrain 2WD,GMC,Terrain 2WD,2WD,Small,SUVs,55,26,83,53,26,79,2020,2023,38,46
+2023,GMC Terrain 4WD,GMC,Terrain 4WD,4WD,Small,SUVs,43,21,66,39,18,60,2020,2023,38,46
+2023,Hyundai Kona 2WD,Hyundai,Kona 2WD,2WD,Small,SUVs,95,53,137,59,30,89,2020,2023,38,46
+2023,Hyundai Kona 4WD,Hyundai,Kona 4WD,4WD,Small,SUVs,47,19,75,37,15,59,2020,2023,38,46
+2023,Hyundai Santa Fe 2WD,Hyundai,Santa Fe 2WD,2WD,Small,SUVs,32,15,48,59,37,81,2020,2023,38,46
+2023,Hyundai Santa Fe 4WD,Hyundai,Santa Fe 4WD,4WD,Small,SUVs,17,4,29,28,13,44,2020,2023,38,46
+2023,Hyundai Tucson 2WD,Hyundai,Tucson 2WD,2WD,Small,SUVs,21,0,45,31,5,58,2022,2023,38,46
+2023,Hyundai Tucson 4WD,Hyundai,Tucson 4WD,4WD,Small,SUVs,20,2,38,28,8,48,2022,2023,38,46
+2023,Hyundai Tucson hybrid 4WD,Hyundai,Tucson hybrid 4WD,4WD,Small,SUVs,7,0,22,45,4,86,2022,2023,38,46
+2023,Hyundai Venue 2WD,Hyundai,Venue 2WD,2WD,Small,SUVs,113,57,168,43,13,72,2020,2023,38,46
+2023,Jeep Compass 4WD,Jeep,Compass 4WD,4WD,Small,SUVs,46,18,73,61,27,94,2022,2023,38,46
+2023,Mazda CX-30 4WD,Mazda,CX-30 4WD,4WD,Small,SUVs,28,7,50,18,3,33,2020,2023,38,46
+2023,Mazda CX-5 4WD,Mazda,CX-5 4WD,4WD,Small,SUVs,17,8,27,30,19,42,2020,2023,38,46
+2023,Mitsubishi Outlander 4WD,Mitsubishi,Outlander 4WD,4WD,Small,SUVs,34,0,77,34,0,67,2022,2023,38,46
+2023,Nissan Rogue 2WD,Nissan,Rogue 2WD,2WD,Small,SUVs,59,34,84,77,52,103,2021,2023,38,46
+2023,Nissan Rogue 4WD,Nissan,Rogue 4WD,4WD,Small,SUVs,33,17,49,46,28,63,2021,2023,38,46
+2023,Subaru Forester,Subaru,Forester,Not specified,Small,SUVs,29,20,39,38,28,48,2020,2023,38,46
+2023,Toyota RAV4 2WD,Toyota,RAV4 2WD,2WD,Small,SUVs,39,27,52,49,36,63,2020,2023,38,46
+2023,Toyota RAV4 4WD,Toyota,RAV4 4WD,4WD,Small,SUVs,31,21,42,44,32,56,2020,2023,38,46
+2023,Toyota RAV4 hybrid 4WD,Toyota,RAV4 hybrid 4WD,4WD,Small,SUVs,15,7,23,48,35,61,2020,2023,38,46
+2023,Toyota RAV4 Prime Plug-in hybrid 4WD,Toyota,RAV4 Prime Plug-in hybrid 4WD,4WD,Small,SUVs,5,0,15,58,18,98,2021,2023,38,46
+2023,Toyota Venza hybrid 4WD,Toyota,Venza hybrid 4WD,4WD,Small,SUVs,33,9,57,53,25,81,2021,2023,38,46
+2023,Audi Q3 4WD,Audi,Q3 4WD,4WD,Small,Luxury SUVs,24,0,51,36,6,65,2021,2023,28,33
+2023,Buick Encore GX 2WD,Buick,Encore GX 2WD,2WD,Small,Luxury SUVs,76,38,113,42,17,67,2020,2023,28,33
+2023,Buick Encore GX 4WD,Buick,Encore GX 4WD,4WD,Small,Luxury SUVs,26,5,48,46,10,82,2020,2023,28,33
+2023,Lincoln Corsair 2WD,Lincoln,Corsair 2WD,2WD,Small,Luxury SUVs,14,0,34,62,10,115,2020,2023,28,33
+2023,Lincoln Corsair 4WD,Lincoln,Corsair 4WD,4WD,Small,Luxury SUVs,23,0,53,23,0,46,2020,2023,28,33
+2023,Mercedes-Benz GLB-Class 4WD,Mercedes-Benz,GLB-Class 4WD,4WD,Small,Luxury SUVs,0,0,29,28,0,62,2020,2023,28,33
+2023,Volvo XC40 4WD,Volvo,XC40 4WD,4WD,Small,Luxury SUVs,11,0,33,8,0,24,2020,2023,28,33
+2023,Chevrolet Malibu,Chevrolet,Malibu,Not specified,Midsize,Cars,116,39,194,91,32,150,2023,2023,67,65
+2023,Hyundai Sonata,Hyundai,Sonata,Not specified,Midsize,Cars,83,58,108,50,31,69,2020,2023,67,65
+2023,Kia K5,Kia,K5,Not specified,Midsize,Cars,94,61,127,83,54,111,2021,2023,67,65
+2023,Nissan Altima,Nissan,Altima,Not specified,Midsize,Cars,105,72,138,64,41,87,2021,2023,67,65
+2023,Nissan Maxima,Nissan,Maxima,Not specified,Midsize,Cars,105,47,163,53,14,91,2020,2023,67,65
+2023,Subaru Legacy,Subaru,Legacy,Not specified,Midsize,Cars,37,12,61,26,4,47,2020,2023,67,65
+2023,Toyota Camry 2WD,Toyota,Camry 2WD,2WD,Midsize,Cars,61,50,73,75,63,87,2020,2023,67,65
+2023,Toyota Camry 4WD,Toyota,Camry 4WD,4WD,Midsize,Cars,15,0,35,35,10,61,2020,2023,67,65
+2023,Toyota Camry hybrid,Toyota,Camry hybrid,Not specified,Midsize,Cars,51,26,75,67,38,96,2020,2023,67,65
+2023,Lexus ES 350,Lexus,ES 350,Not specified,Midsize,Luxury cars,18,0,37,41,15,66,2020,2023,29,47
+2023,Tesla Model 3 electric 2WD,Tesla,Model 3 electric 2WD,2WD,Midsize,Luxury cars,15,6,24,43,27,59,2020,2023,29,47
+2023,Tesla Model 3 electric 4WD,Tesla,Model 3 electric 4WD,4WD,Midsize,Luxury cars,39,23,55,54,37,71,2020,2023,29,47
+2023,Chevrolet Corvette,Chevrolet,Corvette,Not specified,Midsize,Sports cars,82,40,124,30,3,57,2020,2023,73,41
+2023,Subaru Outback,Subaru,Outback,Not specified,Midsize,Station wagons/minivans,27,18,36,25,17,34,2020,2023,27,27
+2023,Chevrolet Traverse 2WD,Chevrolet,Traverse 2WD,2WD,Midsize,SUVs,16,0,34,69,19,119,2022,2023,24,46
+2023,Chevrolet Traverse 4WD,Chevrolet,Traverse 4WD,4WD,Midsize,SUVs,10,0,23,35,0,71,2022,2023,24,46
+2023,Ford Bronco 4WD,Ford,Bronco 4WD,4WD,Midsize,SUVs,10,1,19,59,33,86,2021,2023,24,46
+2023,Ford Edge 4WD,Ford,Edge 4WD,4WD,Midsize,SUVs,27,13,41,44,28,61,2020,2023,24,46
+2023,Ford Explorer 2WD,Ford,Explorer 2WD,2WD,Midsize,SUVs,34,16,53,64,41,88,2020,2023,24,46
+2023,Ford Explorer 4WD,Ford,Explorer 4WD,4WD,Midsize,SUVs,24,16,33,37,27,46,2020,2023,24,46
+2023,Ford Mustang Mach-E electric 4WD,Ford,Mustang Mach-E electric 4WD,4WD,Midsize,SUVs,11,0,26,31,0,64,2021,2023,24,46
+2023,GMC Acadia 4WD,GMC,Acadia 4WD,4WD,Midsize,SUVs,54,0,116,64,10,117,2022,2023,24,46
+2023,Honda Passport 4WD,Honda,Passport 4WD,4WD,Midsize,SUVs,27,9,46,42,19,65,2020,2023,24,46
+2023,Hyundai Palisade 2WD,Hyundai,Palisade 2WD,2WD,Midsize,SUVs,61,25,96,59,29,89,2020,2023,24,46
+2023,Hyundai Palisade 4WD,Hyundai,Palisade 4WD,4WD,Midsize,SUVs,18,4,32,25,9,42,2020,2023,24,46
+2023,Jeep Cherokee 4WD,Jeep,Cherokee 4WD,4WD,Midsize,SUVs,28,8,47,22,6,38,2021,2023,24,46
+2023,Jeep Grand Cherokee 4WD,Jeep,Grand Cherokee 4WD,4WD,Midsize,SUVs,39,7,71,56,18,94,2022,2023,24,46
+2023,Jeep Grand Cherokee L 4WD,Jeep,Grand Cherokee L 4WD,4WD,Midsize,SUVs,11,0,25,31,5,56,2022,2023,24,46
+2023,Jeep Wrangler 4-door 4WD,Jeep,Wrangler 4-door 4WD,4WD,Midsize,SUVs,35,24,46,53,40,66,2020,2023,24,46
+2023,Jeep Wrangler Plug-in hybrid 4WD,Jeep,Wrangler Plug-in hybrid 4WD,4WD,Midsize,SUVs,36,4,68,52,9,96,2022,2023,24,46
+2023,Kia Sorento 2WD,Kia,Sorento 2WD,2WD,Midsize,SUVs,12,0,26,78,35,121,2021,2023,24,46
+2023,Kia Sorento 4WD,Kia,Sorento 4WD,4WD,Midsize,SUVs,23,0,45,44,15,72,2021,2023,24,46
+2023,Kia Telluride 2WD,Kia,Telluride 2WD,2WD,Midsize,SUVs,8,0,22,57,28,86,2020,2023,24,46
+2023,Kia Telluride 4WD,Kia,Telluride 4WD,4WD,Midsize,SUVs,23,9,38,38,21,56,2020,2023,24,46
+2023,Mazda CX-9 4WD,Mazda,CX-9 4WD,4WD,Midsize,SUVs,16,0,36,45,14,77,2020,2023,24,46
+2023,Nissan Murano 4WD,Nissan,Murano 4WD,4WD,Midsize,SUVs,24,0,61,84,26,142,2021,2023,24,46
+2023,Nissan Pathfinder 4WD,Nissan,Pathfinder 4WD,4WD,Midsize,SUVs,24,0,49,49,8,91,2022,2023,24,46
+2023,Subaru Ascent,Subaru,Ascent,Not specified,Midsize,SUVs,15,4,25,38,22,54,2020,2023,24,46
+2023,Toyota 4Runner 2WD,Toyota,4Runner 2WD,2WD,Midsize,SUVs,55,13,97,58,20,96,2020,2023,24,46
+2023,Toyota 4Runner 4WD,Toyota,4Runner 4WD,4WD,Midsize,SUVs,33,19,47,53,37,69,2020,2023,24,46
+2023,Toyota Highlander 2WD,Toyota,Highlander 2WD,2WD,Midsize,SUVs,30,14,47,68,45,90,2020,2023,24,46
+2023,Toyota Highlander 4WD,Toyota,Highlander 4WD,4WD,Midsize,SUVs,7,1,13,39,25,53,2020,2023,24,46
+2023,Toyota Highlander hybrid 4WD,Toyota,Highlander hybrid 4WD,4WD,Midsize,SUVs,11,1,20,28,10,46,2020,2023,24,46
+2023,Volkswagen Atlas 2WD,Volkswagen,Atlas 2WD,2WD,Midsize,SUVs,5,0,16,94,36,151,2020,2023,24,46
+2023,Volkswagen Atlas 4WD,Volkswagen,Atlas 4WD,4WD,Midsize,SUVs,7,0,16,13,0,26,2020,2023,24,46
+2023,Volkswagen Atlas Cross Sport 4WD,Volkswagen,Atlas Cross Sport 4WD,4WD,Midsize,SUVs,26,0,54,48,15,80,2020,2023,24,46
+2023,Volkswagen Tiguan 2WD,Volkswagen,Tiguan 2WD,2WD,Midsize,SUVs,34,15,53,76,47,106,2020,2023,24,46
+2023,Volkswagen Tiguan 4WD,Volkswagen,Tiguan 4WD,4WD,Midsize,SUVs,17,6,29,38,19,57,2020,2023,24,46
+2023,Acura MDX 4WD,Acura,MDX 4WD,4WD,Midsize,Luxury SUVs,21,0,48,22,0,49,2022,2023,17,37
+2023,Acura RDX 2WD,Acura,RDX 2WD,2WD,Midsize,Luxury SUVs,41,2,79,33,3,63,2020,2023,17,37
+2023,Acura RDX 4WD,Acura,RDX 4WD,4WD,Midsize,Luxury SUVs,23,4,43,34,13,54,2020,2023,17,37
+2023,Audi Q5 4WD,Audi,Q5 4WD,4WD,Midsize,Luxury SUVs,24,4,44,43,16,69,2021,2023,17,37
+2023,BMW X3 2WD,BMW,X3 2WD,2WD,Midsize,Luxury SUVs,34,0,71,7,0,21,2021,2023,17,37
+2023,BMW X3 4WD,BMW,X3 4WD,4WD,Midsize,Luxury SUVs,11,0,23,48,19,76,2021,2023,17,37
+2023,BMW X5 2WD,BMW,X5 2WD,2WD,Midsize,Luxury SUVs,6,0,17,42,7,78,2020,2023,17,37
+2023,BMW X5 4WD,BMW,X5 4WD,4WD,Midsize,Luxury SUVs,5,0,11,27,10,45,2020,2023,17,37
+2023,Buick Envision 2WD,Buick,Envision 2WD,2WD,Midsize,Luxury SUVs,26,0,51,56,9,103,2021,2023,17,37
+2023,Buick Envision 4WD,Buick,Envision 4WD,4WD,Midsize,Luxury SUVs,38,0,81,33,0,73,2021,2023,17,37
+2023,Cadillac XT5 2WD,Cadillac,XT5 2WD,2WD,Midsize,Luxury SUVs,16,0,35,100,41,159,2020,2023,17,37
+2023,Cadillac XT5 4WD,Cadillac,XT5 4WD,4WD,Midsize,Luxury SUVs,15,0,32,31,3,59,2020,2023,17,37
+2023,Cadillac XT6 4WD,Cadillac,XT6 4WD,4WD,Midsize,Luxury SUVs,23,0,53,48,11,85,2020,2023,17,37
+2023,Land Rover Range Rover Velar,Land Rover,Range Rover Velar,Not specified,Midsize,Luxury SUVs,43,1,84,22,0,47,2020,2023,17,37
+2023,Lincoln Aviator 4WD,Lincoln,Aviator 4WD,4WD,Midsize,Luxury SUVs,32,0,67,39,9,69,2020,2023,17,37
+2023,Lincoln Nautilus 4WD,Lincoln,Nautilus 4WD,4WD,Midsize,Luxury SUVs,17,0,43,29,0,58,2020,2023,17,37
+2023,Mercedes-Benz GLE-Class 2WD,Mercedes-Benz,GLE-Class 2WD,2WD,Midsize,Luxury SUVs,0,0,25,46,7,85,2020,2023,17,37
+2023,Mercedes-Benz GLE-Class 4WD,Mercedes-Benz,GLE-Class 4WD,4WD,Midsize,Luxury SUVs,13,0,25,44,21,67,2020,2023,17,37
+2023,Porsche Macan 4WD,Porsche,Macan 4WD,4WD,Midsize,Luxury SUVs,4,0,11,52,18,85,2020,2023,17,37
+2023,Tesla Model Y electric 4WD,Tesla,Model Y electric 4WD,4WD,Midsize,Luxury SUVs,18,10,25,35,25,44,2020,2023,17,37
+2023,Volvo XC60 4WD,Volvo,XC60 4WD,4WD,Midsize,Luxury SUVs,7,0,17,25,4,47,2020,2023,17,37
+2023,Volvo XC90 4WD,Volvo,XC90 4WD,4WD,Midsize,Luxury SUVs,7,0,22,24,4,44,2020,2023,17,37
+2023,Chrysler 300 2WD,Chrysler,300 2WD,2WD,Large,Cars,132,58,205,46,4,88,2020,2023,104,107
+2023,Dodge Challenger 2WD,Dodge,Challenger 2WD,2WD,Large,Cars,125,89,160,75,49,101,2020,2023,104,107
+2023,Dodge Charger 2WD,Dodge,Charger 2WD,2WD,Large,Cars,90,54,125,136,96,176,2020,2023,104,107
+2023,Dodge Charger Hemi 2WD,Dodge,Charger Hemi 2WD,2WD,Large,Cars,127,81,173,161,113,210,2020,2023,104,107
+2023,Tesla Model S electric 4WD,Tesla,Model S electric 4WD,4WD,Large,Luxury cars,35,6,64,53,17,89,2020,2023,26,50
+2023,Chevrolet Camaro,Chevrolet,Camaro,Not specified,Large,Sports cars,88,45,131,87,44,130,2020,2023,75,61
+2023,Chevrolet Silverado 1500 crew cab 4WD,Chevrolet,Silverado 1500 crew cab 4WD,4WD,Large,Pickups,21,4,39,30,7,53,2023,2023,29,67
+2023,Ford F-150 SuperCrew 2WD,Ford,F-150 SuperCrew 2WD,2WD,Large,Pickups,7,0,21,99,41,156,2022,2023,29,67
+2023,Ford F-150 SuperCrew 4WD,Ford,F-150 SuperCrew 4WD,4WD,Large,Pickups,33,20,46,67,49,86,2022,2023,29,67
+2023,Ford F150 hybrid SuperCrew 4WD,Ford,F150 hybrid SuperCrew 4WD,4WD,Large,Pickups,13,0,31,40,3,76,2022,2023,29,67
+2023,GMC Sierra 1500 crew cab 4WD,GMC,Sierra 1500 crew cab 4WD,4WD,Large,Pickups,18,0,38,48,8,88,2023,2023,29,67
+2023,Nissan Titan crew cab short bed 4WD,Nissan,Titan crew cab short bed 4WD,4WD,Large,Pickups,49,1,97,48,12,84,2020,2023,29,67
+2023,Ram 1500 Classic crew cab short bed 4WD,Ram,1500 Classic crew cab short bed 4WD,4WD,Large,Pickups,61,24,97,124,66,181,2020,2023,29,67
+2023,Ram 1500 Classic Quad 4WD,Ram,1500 Classic Quad 4WD,4WD,Large,Pickups,24,3,45,26,3,50,2020,2023,29,67
+2023,Ram 1500 crew cab long bed 4WD,Ram,1500 crew cab long bed 4WD,4WD,Large,Pickups,25,3,47,57,18,96,2020,2023,29,67
+2023,Ram 1500 crew cab short bed 2WD,Ram,1500 crew cab short bed 2WD,2WD,Large,Pickups,31,8,53,100,65,136,2020,2023,29,67
+2023,Ram 1500 crew cab short bed 4WD,Ram,1500 crew cab short bed 4WD,4WD,Large,Pickups,28,21,35,70,58,82,2020,2023,29,67
+2023,Ram 1500 Quad 2WD,Ram,1500 Quad 2WD,2WD,Large,Pickups,27,0,54,113,55,171,2020,2023,29,67
+2023,Ram 1500 Quad 4WD,Ram,1500 Quad 4WD,4WD,Large,Pickups,37,15,59,54,29,78,2020,2023,29,67
+2023,Toyota Tundra CrewMax 4WD,Toyota,Tundra CrewMax 4WD,4WD,Large,Pickups,0,0,27,62,23,101,2022,2023,29,67
+2023,Chevrolet Tahoe 4WD,Chevrolet,Tahoe 4WD,4WD,Large,SUVs,0,0,16,43,14,73,2022,2023,26,67
+2023,Dodge Durango 2WD,Dodge,Durango 2WD,2WD,Large,SUVs,83,30,136,73,28,118,2020,2023,26,67
+2023,Dodge Durango 4WD,Dodge,Durango 4WD,4WD,Large,SUVs,14,4,24,75,49,101,2020,2023,26,67
+2023,Ford Expedition 2WD,Ford,Expedition 2WD,2WD,Large,SUVs,22,0,54,88,38,138,2020,2023,26,67
+2023,Ford Expedition 4WD,Ford,Expedition 4WD,4WD,Large,SUVs,12,0,30,50,19,82,2020,2023,26,67
+2023,GMC Yukon 4WD,GMC,Yukon 4WD,4WD,Large,SUVs,23,0,59,74,20,127,2022,2023,26,67
+2023,Audi Q7 4WD,Audi,Q7 4WD,4WD,Large,Luxury SUVs,0,0,20,35,3,66,2020,2023,10,26
+2023,BMW X7 4WD,BMW,X7 4WD,4WD,Large,Luxury SUVs,0,0,17,11,0,26,2020,2023,10,26
+2023,Lexus GX 460 4WD,Lexus,GX 460 4WD,4WD,Large,Luxury SUVs,12,0,27,42,16,67,2020,2023,10,26
+2023,Mercedes-Benz GLS-Class 4WD,Mercedes-Benz,GLS-Class 4WD,4WD,Large,Luxury SUVs,8,0,19,9,0,21,2020,2023,10,26
+2023,Porsche Cayenne 4WD,Porsche,Cayenne 4WD,4WD,Large,Luxury SUVs,7,0,21,15,0,37,2020,2023,10,26
+2023,Tesla Model X electric 4WD,Tesla,Model X electric 4WD,4WD,Large,Luxury SUVs,44,5,82,40,11,69,2020,2023,10,26
+2023,Chevrolet Express 2500 cargo 2WD,Chevrolet,Express 2500 cargo 2WD,2WD,Very large,Large vans,47,18,76,68,35,102,2020,2023,30,70
+2023,Ford T-150 Transit cargo,Ford,T-150 Transit cargo,Not specified,Very large,Large vans,31,0,61,59,14,104,2020,2023,30,70
+2023,Ford T-250 Transit cargo,Ford,T-250 Transit cargo,Not specified,Very large,Large vans,16,4,28,64,43,86,2020,2023,30,70
+2023,Ford T-350 Transit,Ford,T-350 Transit,Not specified,Very large,Large vans,25,0,57,64,20,108,2020,2023,30,70
+2023,Ford T-350 Transit cargo,Ford,T-350 Transit cargo,Not specified,Very large,Large vans,37,0,77,64,18,110,2020,2023,30,70
+2023,Ford Transit Connect cargo long wheelbase,Ford,Transit Connect cargo long wheelbase,Not specified,Very large,Large vans,25,6,45,39,12,65,2020,2023,30,70
+2023,Chrysler Pacifica 2WD,Chrysler,Pacifica 2WD,2WD,Very large,Station wagons/minivans,51,22,80,84,48,120,2021,2023,25,48
+2023,Chrysler Pacifica Plug-In hybrid,Chrysler,Pacifica Plug-In hybrid,Not specified,Very large,Station wagons/minivans,35,4,66,33,0,73,2021,2023,25,48
+2023,Honda Odyssey,Honda,Odyssey,Not specified,Very large,Station wagons/minivans,11,0,23,31,5,57,2022,2023,25,48
+2023,Toyota Sienna hybrid 2WD,Toyota,Sienna hybrid 2WD,2WD,Very large,Station wagons/minivans,10,0,20,37,15,59,2021,2023,25,48
+2023,Toyota Sienna hybrid 4WD,Toyota,Sienna hybrid 4WD,4WD,Very large,Station wagons/minivans,23,0,48,41,9,73,2021,2023,25,48
+2023,Chevrolet Silverado 2500 crew cab 4WD,Chevrolet,Silverado 2500 crew cab 4WD,4WD,Very large,Pickups,21,11,31,111,88,134,2020,2023,24,110
+2023,Chevrolet Silverado 3500 crew cab 4WD,Chevrolet,Silverado 3500 crew cab 4WD,4WD,Very large,Pickups,10,0,22,126,81,171,2020,2023,24,110
+2023,GMC Sierra 2500 crew cab 4WD,GMC,Sierra 2500 crew cab 4WD,4WD,Very large,Pickups,21,9,33,98,70,126,2020,2023,24,110
+2023,GMC Sierra 3500 crew cab 4WD,GMC,Sierra 3500 crew cab 4WD,4WD,Very large,Pickups,14,0,36,67,31,103,2020,2023,24,110
+2023,Ram 2500 crew cab long bed 4WD,Ram,2500 crew cab long bed 4WD,4WD,Very large,Pickups,43,1,85,102,48,157,2020,2023,24,110
+2023,Ram 2500 crew cab short bed 4WD,Ram,2500 crew cab short bed 4WD,4WD,Very large,Pickups,20,11,29,113,90,136,2020,2023,24,110
+2023,Ram 3500 crew cab long bed 4WD,Ram,3500 crew cab long bed 4WD,4WD,Very large,Pickups,37,13,61,204,151,257,2020,2023,24,110
+2023,Chevrolet Suburban 1500 4WD,Chevrolet,Suburban 1500 4WD,4WD,Very large,SUVs,6,0,16,64,29,100,2021,2023,20,70
+2023,Ford Expedition Max 2WD,Ford,Expedition Max 2WD,2WD,Very large,SUVs,28,0,56,46,0,93,2020,2023,20,70
+2023,Ford Expedition Max 4WD,Ford,Expedition Max 4WD,4WD,Very large,SUVs,35,8,63,77,38,117,2020,2023,20,70

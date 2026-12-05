@@ -1,4 +1,3 @@
-
 import argparse
 import re
 from pathlib import Path
@@ -88,7 +87,7 @@ def nbody(style,model,vehicle_type):
 def ibody(category,model):
     if category in {'SUV','luxury SUV'}: return 'SUV'
     if category=='pickup': return cab(model) or 'pickup'
-    if category=='minivan': return 'van'
+    if category in {'minivan','large van'}: return 'van'
     return named_body(model) or {'4-door car':'sedan','2-door car':'coupe','station wagon':'wagon'}.get(category)
 
 
@@ -210,7 +209,9 @@ def select_n(g,wanted,body,category,explicit):
         if not explicit and body in {'sedan','wagon'} and set(g.body_style.dropna())=={'hatchback'}:
             return g[g.body_style.eq('hatchback')]
         return g.iloc[:0]
-    g=g[g.body_style.isin(['sedan','coupe','hatchback','wagon','convertible'])]
+    allowed=['sedan','coupe','hatchback','wagon','convertible']
+    if category=='wagon/minivan': allowed+=['van','SUV']
+    g=g[g.body_style.isin(allowed)]
     return g if g.body_style.nunique()<=1 else g.iloc[:0]
 
 def select_e(g,wanted,body,known_bodies):
@@ -237,8 +238,56 @@ def select_e(g,wanted,body,known_bodies):
     if body=='hatchback': exact=g[g.body_style.isin(['hatchback','wagon'])]
     return pd.concat([exact,unknown]).drop_duplicates(), 'body-compatible'
 
+def iihs_class(category):
+    value=norm(category)
+    return {'4 door car':'car','2 door car':'car','cars':'car',
+            'luxury cars':'luxury car','sports cars':'sports car',
+            'suvs':'suv','luxury suvs':'luxury suv','pickups':'pickup',
+            'station wagon':'wagon/minivan','minivan':'wagon/minivan',
+            'station wagons minivans':'wagon/minivan','wagon minivan':'wagon/minivan','large vans':'large van'}.get(value,value)
+
+
+def prepare_iihs(input_dir):
+    old_path=input_dir/'iihs_driver_death_rates_2006-2018.csv'
+    new_path=input_dir/'iihs_all_models_2020_2023.csv'
+    old=pd.read_csv(old_path)
+    new=pd.read_csv(new_path)
+    old['iihs_input_file']=old_path.name
+    old['driver_death_rate_ci_low']=old['ci_low']
+    old['driver_death_rate_ci_high']=old['ci_high']
+    recent=new.rename(columns={'model_year':'rated_model_year',
+                               'model_and_variant':'model',
+                               'vehicle_type':'vehicle_category',
+                               'size':'size_class',
+                               'driver_rate':'overall_death_rate',
+                               'span_start':'model_year_start',
+                               'span_end':'model_year_end',
+                               'driver_ci_low':'driver_death_rate_ci_low',
+                               'driver_ci_high':'driver_death_rate_ci_high',
+                               'other_driver_rate':'other_driver_death_rate',
+                               'other_ci_low':'other_driver_death_rate_ci_low',
+                               'other_ci_high':'other_driver_death_rate_ci_high',
+                               'class_driver_rate':'class_driver_death_rate',
+                               'class_other_driver_rate':'class_other_driver_death_rate'}).copy()
+    recent['vehicle_category']=recent.vehicle_category.map({
+        'Cars':'car','SUVs':'SUV','Luxury SUVs':'luxury SUV','Pickups':'pickup',
+        'Luxury cars':'luxury car','Sports cars':'sports car',
+        'Station wagons/minivans':'wagon/minivan','Large vans':'large van'})
+    if recent.vehicle_category.isna().any():
+        raise ValueError('Unexpected vehicle_type in recent IIHS dataset')
+    recent['study_period']=recent.rated_model_year.map({2020:'2018-21',2023:'2021-24'})
+    recent['source_file']=new_path.name
+    recent['iihs_input_file']=new_path.name
+    recent['source_page']=None
+    recent['iihs_original_category']=new.vehicle_type
+    old['iihs_original_category']=old.vehicle_category
+    for src in IMAP.values():
+        if src not in recent: recent[src]=float('nan')
+    return pd.concat([old,recent],ignore_index=True,sort=False)
+
+
 def build(input_dir,output_dir):
-    i=pd.read_csv(input_dir/'iihs_driver_death_rates_2006-2018.csv')
+    i=prepare_iihs(input_dir)
     n=prepare_nhtsa(input_dir/'Safercar_data.csv')
     e=prepare_epa(input_dir/'vehicles.csv.zip')
     ng,eg=groups(n),groups(e)
@@ -256,8 +305,9 @@ def build(input_dir,output_dir):
         esel,rule=select_e(ec,final_drive,final_body,kb)
 
         if not final_drive and not esel.empty: final_drive=consensus(esel.drivetrain)
+        if not final_body and not esel.empty: final_body=consensus(esel.body_style)
         row={'make':mk,'model':txt(r.model),'model_year':r.rated_model_year,
-             'vehicle_class':r.vehicle_category.lower(),'vehicle_size':r.size_class.lower(),
+             'vehicle_class':iihs_class(r.vehicle_category),'vehicle_size':r.size_class.lower(),
              'body_style':final_body,'drivetrain':final_drive}
         row.update({c:numeric(getattr(r,src),1 if c=='registered_vehicle_years' else 0) for c,src in IMAP.items()})
         row.update(aggregate_n(nsel)); row.update(aggregate_e(esel)); rows.append(row)
@@ -267,7 +317,15 @@ def build(input_dir,output_dir):
                       'nhtsa_candidates':len(nsel),'nhtsa_models':' | '.join(sorted(nsel.model.unique())) if not nsel.empty else '',
                       'nhtsa_bodies':' | '.join(sorted(nsel.body_style.dropna().unique())) if not nsel.empty else '',
                       'epa_candidates':len(esel),'epa_models':' | '.join(sorted(esel.model.unique())) if not esel.empty else '',
-                      'epa_match_rule':rule,'source_file':r.source_file,'source_page':r.source_page})
+                      'epa_match_rule':rule,'source_file':r.source_file,'source_page':r.source_page,
+                      'iihs_input_file':r.iihs_input_file,'iihs_original_category':r.iihs_original_category,
+                      'driver_death_rate_ci_low':r.driver_death_rate_ci_low,
+                      'driver_death_rate_ci_high':r.driver_death_rate_ci_high,
+                      'other_driver_death_rate':r.other_driver_death_rate,
+                      'other_driver_death_rate_ci_low':r.other_driver_death_rate_ci_low,
+                      'other_driver_death_rate_ci_high':r.other_driver_death_rate_ci_high,
+                      'class_driver_death_rate':r.class_driver_death_rate,
+                      'class_other_driver_death_rate':r.class_other_driver_death_rate})
     master=pd.DataFrame(rows).reindex(columns=COLUMNS)
 
     ratings=[]
@@ -279,6 +337,9 @@ def build(input_dir,output_dir):
     ratings=ratings[ratings.overall_stars.notna()].copy()
 
     assert len(master)==len(i)
+    recent=i.iihs_input_file.eq('iihs_all_models_2020_2023.csv')
+    assert master.loc[recent,COLUMNS[20:24]].isna().all().all()
+    assert not master.duplicated(['make','model','model_year','vehicle_class','vehicle_size','body_style','drivetrain']).any()
     assert list(master.columns)==COLUMNS and list(ratings.columns)==COLUMNS
     for c,src in IMAP.items():
         pd.testing.assert_series_equal(master[c].astype(float),pd.to_numeric(i[src]).astype(float),check_names=False)
@@ -300,7 +361,7 @@ def build(input_dir,output_dir):
         print(question,len(master.dropna(subset=cols)))
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
+    parser=argparse.ArgumentParser(description='Build vehicle safety and fuel economy datasets from IIHS, NHTSA and EPA.')
     parser.add_argument('--input-dir',type=Path,default=Path(__file__).resolve().parent)
     parser.add_argument('--output-dir',type=Path,default=Path(__file__).resolve().parent)
     args=parser.parse_args(); build(args.input_dir,args.output_dir)
