@@ -1,0 +1,757 @@
+output_row,study_period,model_year_start,model_year_end,iihs_vehicle,make,model,model_year,vehicle_class,iihs_drive,nhtsa_candidates,nhtsa_models,nhtsa_bodies,epa_candidates,epa_models,epa_match_rule,source_file,source_page
+1,2006-09,2007,2008,Toyota Yaris,toyota,yaris,2008,4-door car,,1,yaris,sedan,2,yaris,body-compatible,2006-09deaths.pdf,1
+2,2006-09,2006,2008,Hyundai Accent,hyundai,accent,2008,4-door car,,1,accent,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+3,2006-09,2006,2008,Kia Rio,kia,rio,2008,4-door car,,1,rio,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+4,2006-09,2007,2008,Chevrolet Aveo,chevrolet,aveo,2008,4-door car,,1,aveo,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+5,2006-09,2007,2008,Toyota Prius,toyota,prius,2008,4-door car,,1,prius,sedan,1,prius,body-compatible,2006-09deaths.pdf,1
+6,2006-09,2005,2008,Mazda 3,mazda,3,2008,4-door car,,1,mazda3,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+7,2006-09,2006,2008,Honda Civic Hybrid,honda,civic hybrid,2008,4-door car,,1,civic hybrid,sedan,1,civic hybrid,body-compatible,2006-09deaths.pdf,1
+8,2006-09,2006,2008,Honda Civic,honda,civic,2008,4-door car,,2,civic,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+9,2006-09,2008,2008,Ford Focus,ford,focus,2008,4-door car,,1,focus,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+10,2006-09,2005,2008,Suzuki Forenza,suzuki,forenza,2008,4-door car,,1,forenza,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+11,2006-09,2007,2008,Nissan Sentra,nissan,sentra,2008,4-door car,,1,sentra,sedan,4,sentra,body-compatible,2006-09deaths.pdf,1
+12,2006-09,2005,2008,Toyota Corolla,toyota,corolla,2008,4-door car,,1,corolla,sedan,2,corolla,body-compatible,2006-09deaths.pdf,1
+13,2006-09,2007,2008,Hyundai Elantra,hyundai,elantra,2008,4-door car,,1,elantra,sedan,2,elantra,body-compatible,2006-09deaths.pdf,1
+14,2006-09,2005,2008,Kia Spectra,kia,spectra,2008,4-door car,,1,spectra,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+15,2006-09,2007,2008,Nissan Versa,nissan,versa,2008,4-door car,,2,versa | versa hatchback,sedan,3,versa,body-compatible,2006-09deaths.pdf,1
+16,2006-09,2005,2008,Chevrolet Cobalt,chevrolet,cobalt,2008,4-door car,,1,cobalt,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+17,2006-09,2008,2008,Honda Accord,honda,accord,2008,4-door car,,1,accord,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+18,2006-09,2008,2008,Ford Fusion,ford,fusion,2008,4-door car,,1,fusion,sedan,4,fusion | fusion awd,body-compatible,2006-09deaths.pdf,1
+19,2006-09,2005,2008,Acura TSX,acura,tsx,2008,4-door car,,1,tsx,sedan,2,tsx,body-compatible,2006-09deaths.pdf,1
+20,2006-09,2005,2008,Volkswagen Jetta,volkswagen,jetta,2008,4-door car,,2,jetta,sedan,3,jetta,body-compatible,2006-09deaths.pdf,1
+21,2006-09,2006,2008,Hyundai Sonata,hyundai,sonata,2008,4-door car,,1,sonata,sedan,3,sonata,body-compatible,2006-09deaths.pdf,1
+22,2006-09,2007,2008,Toyota Camry Hybrid,toyota,camry hybrid,2008,4-door car,,1,camry hybrid,sedan,1,camry hybrid,body-compatible,2006-09deaths.pdf,1
+23,2006-09,2008,2008,Dodge Avenger,dodge,avenger,2008,4-door car,,1,avenger,sedan,4,avenger,body-compatible,2006-09deaths.pdf,1
+24,2006-09,2007,2008,Toyota Camry,toyota,camry,2008,4-door car,,1,camry,sedan,2,camry,body-compatible,2006-09deaths.pdf,1
+25,2006-09,2007,2008,Saturn Aura,saturn,aura,2008,4-door car,,1,aura,sedan,3,aura,body-compatible,2006-09deaths.pdf,1
+26,2006-09,2007,2008,Mazda 6,mazda,6,2008,4-door car,,1,mazda6,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+27,2006-09,2006,2008,Kia Optima,kia,optima,2008,4-door car,,1,optima,sedan,2,optima,body-compatible,2006-09deaths.pdf,1
+28,2006-09,2007,2008,Pontiac G6,pontiac,g6,2008,4-door car,,1,g6,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+29,2006-09,2008,2008,Chevrolet Malibu,chevrolet,malibu,2008,4-door car,,1,malibu,sedan,4,malibu,body-compatible,2006-09deaths.pdf,1
+30,2006-09,2007,2008,Nissan Altima,nissan,altima,2008,4-door car,,1,altima,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+31,2006-09,2007,2008,Chrysler Sebring,chrysler,sebring,2008,4-door car,,1,sebring,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+32,2006-09,2005,2008,Nissan Maxima,nissan,maxima,2008,4-door car,,1,maxima,sedan,1,maxima,body-compatible,2006-09deaths.pdf,1
+33,2006-09,2005,2008,Mitsubishi Galant,mitsubishi,galant,2008,4-door car,,1,galant,sedan,2,galant,body-compatible,2006-09deaths.pdf,1
+34,2006-09,2005,2008,Subaru Legacy,subaru,legacy,2008,4-door car,,1,legacy,sedan,4,legacy awd,body-compatible,2006-09deaths.pdf,1
+35,2006-09,2007,2008,Chevrolet Malibu/Malibu Classic,chevrolet,malibu/malibu classic,2008,4-door car,,0,,,0,,unmatched,2006-09deaths.pdf,1
+36,2006-09,2005,2008,Chrysler 300 Hemi,chrysler,300 hemi,2008,4-door car,,0,,,0,,unmatched,2006-09deaths.pdf,1
+37,2006-09,2006,2008,Hyundai Azera,hyundai,azera,2008,4-door car,,1,azera,sedan,2,azera,body-compatible,2006-09deaths.pdf,1
+38,2006-09,2005,2008,Chrysler 300,chrysler,300,2008,4-door car,,1,300,sedan,1,300 awd,body-compatible,2006-09deaths.pdf,1
+39,2006-09,2005,2008,Toyota Avalon,toyota,avalon,2008,4-door car,,1,avalon,sedan,1,avalon,body-compatible,2006-09deaths.pdf,1
+40,2006-09,2006,2008,Dodge Charger,dodge,charger,2008,4-door car,,1,charger,sedan,5,charger | charger awd,body-compatible,2006-09deaths.pdf,1
+41,2006-09,2005,2008,Pontiac Grand Prix,pontiac,grand prix,2008,4-door car,,1,grand prix,sedan,2,grand prix,body-compatible,2006-09deaths.pdf,1
+42,2006-09,2006,2008,Dodge Charger Hemi,dodge,charger hemi,2008,4-door car,,0,,,0,,unmatched,2006-09deaths.pdf,1
+43,2006-09,2006,2008,Chevrolet Impala,chevrolet,impala,2008,4-door car,,1,impala,sedan,4,impala,body-compatible,2006-09deaths.pdf,1
+44,2006-09,2006,2008,Buick LaCrosse,buick,lacrosse,2008,4-door car,,1,lacrosse,sedan,0,,unmatched,2006-09deaths.pdf,1
+45,2006-09,2006,2008,Buick Lucerne,buick,lucerne,2008,4-door car,,1,lucerne,sedan,3,lucerne,body-compatible,2006-09deaths.pdf,1
+46,2006-09,2005,2008,Ford Crown Victoria,ford,crown victoria,2008,4-door car,,1,crown victoria,sedan,0,,unmatched,2006-09deaths.pdf,1
+47,2006-09,2005,2008,Mercury Grand Marquis,mercury,grand marquis,2008,4-door car,,1,grand marquis,sedan,0,,unmatched,2006-09deaths.pdf,1
+48,2006-09,2007,2008,Toyota Yaris,toyota,yaris,2008,2-door car,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+49,2006-09,2006,2008,Honda Civic,honda,civic,2008,2-door car,,1,civic,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+50,2006-09,2005,2008,Hyundai Tiburon,hyundai,tiburon,2008,2-door car,,1,tiburon,coupe,4,tiburon,body-compatible,2006-09deaths.pdf,1
+51,2006-09,2005,2008,Toyota Camry Solara convertible,toyota,camry solara convertible,2008,2-door car,,0,,,4,camry solara | camry solara convertible,body-compatible,2006-09deaths.pdf,1
+52,2006-09,2006,2008,Mitsubishi Eclipse,mitsubishi,eclipse,2008,2-door car,,1,eclipse,coupe,4,eclipse,body-compatible,2006-09deaths.pdf,1
+53,2006-09,2006,2008,Mazda Miata MX-5,mazda,miata mx-5,2008,sports car,,0,,,0,,unmatched,2006-09deaths.pdf,1
+54,2006-09,2005,2008,Mercedes-Benz SLK-Class,mercedesbenz,slk-class,2008,sports car,,1,slk-class,convertible,0,,unmatched,2006-09deaths.pdf,1
+55,2006-09,2006,2008,Pontiac Solstice convertible,pontiac,solstice convertible,2008,sports car,,1,solstice,convertible,4,solstice,body-compatible,2006-09deaths.pdf,1
+56,2006-09,2005,2008,Chevrolet Corvette 2-door,chevrolet,corvette 2-door,2008,sports car,,1,corvette,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+57,2006-09,2005,2008,Nissan 350Z 2-door,nissan,350z 2-door,2008,sports car,,1,350z,coupe,2,350z,body-compatible,2006-09deaths.pdf,1
+58,2006-09,2005,2008,Saab 9-3 4-door,saab,9-3 4-door,2008,luxury car,,1,9-3,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+59,2006-09,2005,2008,Acura 3.2 TL,acura,3.2 tl,2008,luxury car,,0,,,0,,unmatched,2006-09deaths.pdf,1
+60,2006-09,2005,2008,Audi A4 4-door 4WD,audi,a4 4-door,2008,luxury car,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+61,2006-09,2007,2008,Lexus ES 350,lexus,es 350,2008,luxury car,,1,es350,sedan,1,es 350,body-compatible,2006-09deaths.pdf,1
+62,2006-09,2005,2008,Mercedes CLK-Class convertible,mercedesbenz,clk-class convertible,2008,luxury car,,1,clk-class,convertible,0,,unmatched,2006-09deaths.pdf,1
+63,2006-09,2006,2008,Lexus IS 250 4-door,lexus,is 250 4-door,2008,luxury car,,0,,,3,is 250 | is 250 awd,body-compatible,2006-09deaths.pdf,1
+64,2006-09,2007,2008,BMW 3 series 4-door,bmw,3 series 4-door,2008,luxury car,,1,3 series,sedan,0,,unmatched,2006-09deaths.pdf,1
+65,2006-09,2006,2008,Lincoln Zephyr/MKZ,lincoln,zephyr/mkz,2008,luxury car,,0,,,0,,unmatched,2006-09deaths.pdf,1
+66,2006-09,2005,2008,Audi A6 4-door 4WD,audi,a6 4-door,2008,luxury car,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+67,2006-09,2005,2008,Mercedes E-Class 4-door 4WD,mercedesbenz,e-class 4-door,2008,luxury car,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+68,2006-09,2005,2008,Mercedes E-Class 4-door,mercedesbenz,e-class 4-door,2008,luxury car,,1,e-class,sedan,0,,unmatched,2006-09deaths.pdf,1
+69,2006-09,2005,2008,Acura RL,acura,rl,2008,luxury car,,1,rl,sedan,1,rl,body-compatible,2006-09deaths.pdf,1
+70,2006-09,2005,2008,Cadillac STS V6,cadillac,sts v6,2008,luxury car,,0,,,0,,unmatched,2006-09deaths.pdf,1
+71,2006-09,2006,2008,BMW 7 series,bmw,7 series,2008,luxury car,,1,7 series,sedan,0,,unmatched,2006-09deaths.pdf,1
+72,2006-09,2005,2008,Lincoln Town Car,lincoln,town car,2008,luxury car,,1,town car,sedan,2,town car,body-compatible,2006-09deaths.pdf,1
+73,2006-09,2006,2008,Chevrolet Aveo,chevrolet,aveo,2008,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+74,2006-09,2007,2008,Honda Fit,honda,fit,2008,station wagon,,0,,,3,fit,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+75,2006-09,2007,2008,Dodge Caliber,dodge,caliber,2008,station wagon,,0,,,6,caliber | caliber awd,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+76,2006-09,2005,2008,Toyota Matrix,toyota,matrix,2008,station wagon,,0,,,2,matrix,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+77,2006-09,2005,2008,Pontiac Vibe,pontiac,vibe,2008,station wagon,,0,,,2,vibe,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+78,2006-09,2006,2008,Chevrolet HHR,chevrolet,hhr,2008,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+79,2006-09,2005,2008,Kia Spectra,kia,spectra,2008,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+80,2006-09,2005,2008,Subaru Outback,subaru,outback,2008,station wagon,,0,,,0,,unmatched,2006-09deaths.pdf,1
+81,2006-09,2006,2008,Mazda 5,mazda,5,2008,station wagon,,0,,,0,,body-compatible,2006-09deaths.pdf,1
+82,2006-09,2005,2008,Dodge Magnum,dodge,magnum,2008,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2006-09deaths.pdf,1
+83,2006-09,2005,2008,Dodge Magnum Hemi,dodge,magnum hemi,2008,station wagon,,0,,,0,,unmatched,2006-09deaths.pdf,1
+84,2006-09,2008,2008,Toyota Sienna,toyota,sienna,2008,minivan,,0,,,2,sienna 2wd | sienna 4wd,body-specific,2006-09deaths.pdf,1
+85,2006-09,2006,2008,Kia Sedona,kia,sedona,2008,minivan,,1,sedona,van,1,sedona,body-specific,2006-09deaths.pdf,1
+86,2006-09,2005,2008,Honda Odyssey,honda,odyssey,2008,minivan,,0,,,2,odyssey,body-specific,2006-09deaths.pdf,1
+87,2006-09,2005,2008,Pontiac Montana SV6,pontiac,montana sv6,2008,minivan,,0,,,0,,unmatched,2006-09deaths.pdf,1
+88,2006-09,2008,2008,Chrysler Town & Country,chrysler,town & country,2008,minivan,,0,,,0,,unmatched,2006-09deaths.pdf,1
+89,2006-09,2007,2008,Chevrolet Uplander,chevrolet,uplander,2008,minivan,,0,,,2,uplander fwd,body-specific,2006-09deaths.pdf,1
+90,2006-09,2005,2008,Nissan Quest,nissan,quest,2008,minivan,,0,,,1,quest,body-specific,2006-09deaths.pdf,1
+91,2006-09,2008,2008,Dodge Grand Caravan,dodge,grand caravan,2008,minivan,,0,,,0,,unmatched,2006-09deaths.pdf,1
+92,2006-09,2007,2008,Honda CR-V,honda,cr-v,2008,suv,4WD,0,,,1,cr-v 4wd,model/drive,2006-09deaths.pdf,1
+93,2006-09,2007,2008,Jeep Wrangler 2-door,jeep,wrangler 2-door,2008,suv,4WD,0,,,2,wrangler 4wd,model/drive,2006-09deaths.pdf,1
+94,2006-09,2007,2008,Toyota RAV4,toyota,rav4,2008,suv,4WD,0,,,2,rav4 4wd,model/drive,2006-09deaths.pdf,1
+95,2006-09,2005,2008,Kia Sportage,kia,sportage,2008,suv,4WD,0,,,2,sportage 4wd,model/drive,2006-09deaths.pdf,1
+96,2006-09,2005,2008,Subaru Forester,subaru,forester,2008,suv,4WD,0,,,4,forester awd,model/drive,2006-09deaths.pdf,1
+97,2006-09,2005,2008,Hyundai Tucson,hyundai,tucson,2008,suv,4WD,0,,,2,tucson 4wd,model/drive,2006-09deaths.pdf,1
+98,2006-09,2007,2008,Ford Edge,ford,edge,2008,suv,4WD,0,,,1,edge awd,model/drive,2006-09deaths.pdf,1
+99,2006-09,2007,2008,Jeep Grand Cherokee,jeep,grand cherokee,2008,suv,4WD,0,,,5,grand cherokee 4wd,model/drive,2006-09deaths.pdf,1
+100,2006-09,2007,2008,Acura MDX,acura,mdx,2008,suv,4WD,1,mdx,SUV,1,mdx 4wd,model/drive,2006-09deaths.pdf,1
+101,2006-09,2006,2008,Lexus RX 400h,lexus,rx 400h,2008,suv,4WD,0,,,1,rx 400h 4wd,model/drive,2006-09deaths.pdf,1
+102,2006-09,2006,2008,Mercedes M-Class,mercedesbenz,m-class,2008,suv,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+103,2006-09,2007,2008,Jeep Wrangler,jeep,wrangler,2008,suv,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+104,2006-09,2006,2008,Honda Pilot,honda,pilot,2008,suv,4WD,0,,,1,pilot 4wd,model/drive,2006-09deaths.pdf,1
+105,2006-09,2005,2008,BMW X3,bmw,x3,2008,suv,4WD,1,x3,SUV,0,,unmatched,2006-09deaths.pdf,1
+106,2006-09,2007,2008,Lexus RX 350,lexus,rx 350,2008,suv,4WD,0,,,1,rx 350 4wd,model/drive,2006-09deaths.pdf,1
+107,2006-09,2007,2008,Dodge Nitro,dodge,nitro,2008,suv,4WD,0,,,3,nitro 4wd,model/drive,2006-09deaths.pdf,1
+108,2006-09,2006,2008,Nissan Xterra,nissan,xterra,2008,suv,4WD,0,,,2,xterra 4wd,model/drive,2006-09deaths.pdf,1
+109,2006-09,2005,2008,Volvo XC90,volvo,xc90,2008,suv,4WD,0,,,2,xc90 awd,model/drive,2006-09deaths.pdf,1
+110,2006-09,2005,2008,Nissan Pathfinder,nissan,pathfinder,2008,suv,4WD,0,,,2,pathfinder 4wd,model/drive,2006-09deaths.pdf,1
+111,2006-09,2007,2008,Mazda CX-7,mazda,cx-7,2008,suv,4WD,0,,,1,cx-7 4wd,model/drive,2006-09deaths.pdf,1
+112,2006-09,2005,2008,Infiniti FX35,infiniti,fx35,2008,suv,4WD,0,,,1,fx35 awd,model/drive,2006-09deaths.pdf,1
+113,2006-09,2006,2008,Subaru B9 Tribeca,subaru,b9 tribeca,2008,suv,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+114,2006-09,2005,2008,Cadillac SRX,cadillac,srx,2008,suv,4WD,0,,,2,srx awd,model/drive,2006-09deaths.pdf,1
+115,2006-09,2005,2008,Nissan Armada,nissan,armada,2008,suv,4WD,0,,,2,armada 4wd,model/drive,2006-09deaths.pdf,1
+116,2006-09,2005,2008,Land Rover LR3,landrover,lr3,2008,suv,4WD,1,lr3,SUV,1,lr3,model/drive,2006-09deaths.pdf,1
+117,2006-09,2006,2008,Land Rover Range Rover Sport,landrover,range rover sport,2008,suv,4WD,1,range rover sport,SUV,2,range rover sport,model/drive,2006-09deaths.pdf,1
+118,2006-09,2005,2008,Lexus GX 470,lexus,gx 470,2008,suv,4WD,1,gx470,SUV,1,gx 470,model/drive,2006-09deaths.pdf,1
+119,2006-09,2006,2008,Jeep Commander,jeep,commander,2008,suv,4WD,0,,,3,commander 4wd,model/drive,2006-09deaths.pdf,1
+120,2006-09,2005,2008,Land Rover Range Rover,landrover,range rover,2008,suv,4WD,1,range rover,SUV,1,range rover,model/drive,2006-09deaths.pdf,1
+121,2006-09,2005,2008,Porsche Cayenne,porsche,cayenne,2008,suv,4WD,1,cayenne,SUV,1,cayenne,model/drive,2006-09deaths.pdf,1
+122,2006-09,2007,2008,Cadillac Escalade,cadillac,escalade,2008,suv,4WD,1,escalade,SUV,1,escalade awd,model/drive,2006-09deaths.pdf,1
+123,2006-09,2007,2008,Honda CR-V,honda,cr-v,2008,suv,2WD,0,,,1,cr-v 2wd,model/drive,2006-09deaths.pdf,1
+124,2006-09,2007,2008,Toyota RAV4,toyota,rav4,2008,suv,2WD,0,,,2,rav4 2wd,model/drive,2006-09deaths.pdf,1
+125,2006-09,2005,2008,Hyundai Tucson,hyundai,tucson,2008,suv,2WD,0,,,3,tucson 2wd,model/drive,2006-09deaths.pdf,1
+126,2006-09,2008,2008,Ford Escape,ford,escape,2008,suv,2WD,0,,,3,escape fwd,model/drive,2006-09deaths.pdf,1
+127,2006-09,2005,2008,Kia Sportage,kia,sportage,2008,suv,2WD,0,,,3,sportage 2wd,model/drive,2006-09deaths.pdf,1
+128,2006-09,2006,2008,Honda Pilot,honda,pilot,2008,suv,2WD,0,,,1,pilot 2wd,model/drive,2006-09deaths.pdf,1
+129,2006-09,2007,2008,Ford Edge,ford,edge,2008,suv,2WD,0,,,1,edge fwd,model/drive,2006-09deaths.pdf,1
+130,2006-09,2007,2008,Hyundai Santa Fe,hyundai,santa fe,2008,suv,2WD,0,,,2,santa fe 2wd,model/drive,2006-09deaths.pdf,1
+131,2006-09,2005,2008,Nissan Pathfinder,nissan,pathfinder,2008,suv,2WD,0,,,2,pathfinder 2wd,model/drive,2006-09deaths.pdf,1
+132,2006-09,2006,2008,Nissan Xterra,nissan,xterra,2008,suv,2WD,0,,,2,xterra 2wd,model/drive,2006-09deaths.pdf,1
+133,2006-09,2005,2008,Nissan Armada,nissan,armada,2008,suv,2WD,0,,,2,armada 2wd,model/drive,2006-09deaths.pdf,1
+134,2006-09,2005,2008,Dodge Dakota crew cab,dodge,dakota crew cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+135,2006-09,2005,2008,Nissan Frontier crew cab,nissan,frontier crew cab,2008,pickup,4WD,0,,,2,frontier 4wd,pickup cab proxy,2006-09deaths.pdf,1
+136,2006-09,2005,2008,Dodge Dakota extended cab,dodge,dakota extended cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+137,2006-09,2005,2008,Toyota Tacoma extended cab,toyota,tacoma extended cab,2008,pickup,4WD,0,,,3,tacoma 4wd,pickup cab proxy,2006-09deaths.pdf,1
+138,2006-09,2005,2008,Toyota Tacoma crew cab,toyota,tacoma crew cab,2008,pickup,4WD,0,,,3,tacoma 4wd,pickup cab proxy,2006-09deaths.pdf,1
+139,2006-09,2005,2008,Chevrolet Colorado crew cab,chevrolet,colorado crew cab,2008,pickup,4WD,0,,,1,colorado crew cab 4wd,body-specific,2006-09deaths.pdf,1
+140,2006-09,2005,2008,Ford Ranger extended cab,ford,ranger extended cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+141,2006-09,2006,2008,Honda Ridgeline crew cab,honda,ridgeline crew cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+142,2006-09,2005,2008,Ford F-150 crew cab,ford,f-150 crew cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+143,2006-09,2006,2008,Dodge Ram 1500 crew cab,dodge,ram 1500 crew cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+144,2006-09,2005,2008,Ford F-150 extended cab,ford,f-150 extended cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+145,2006-09,2005,2008,Ford F-150,ford,f-150,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+146,2006-09,2008,2008,Nissan Titan crew cab,nissan,titan crew cab,2008,pickup,4WD,0,,,2,titan 4wd,pickup cab proxy,2006-09deaths.pdf,1
+147,2006-09,2005,2008,Dodge Ram 2500 crew cab,dodge,ram 2500 crew cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+148,2006-09,2005,2008,Dodge Ram 3500 crew cab,dodge,ram 3500 crew cab,2008,pickup,4WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+149,2006-09,2005,2008,Dodge Dakota extended cab,dodge,dakota extended cab,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+150,2006-09,2005,2008,Toyota Tacoma extended cab,toyota,tacoma extended cab,2008,pickup,2WD,0,,,4,tacoma 2wd,pickup cab proxy,2006-09deaths.pdf,1
+151,2006-09,2005,2008,Toyota Tacoma crew cab,toyota,tacoma crew cab,2008,pickup,2WD,0,,,4,tacoma 2wd,pickup cab proxy,2006-09deaths.pdf,1
+152,2006-09,2005,2008,Dodge Dakota crew cab,dodge,dakota crew cab,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+153,2006-09,2005,2008,Chevrolet Colorado,chevrolet,colorado,2008,pickup,2WD,0,,,4,colorado 2wd | colorado crew cab 2wd,model-level pickup,2006-09deaths.pdf,1
+154,2006-09,2005,2008,Chevrolet Colorado crew cab,chevrolet,colorado crew cab,2008,pickup,2WD,0,,,2,colorado crew cab 2wd,body-specific,2006-09deaths.pdf,1
+155,2006-09,2005,2008,Toyota Tacoma,toyota,tacoma,2008,pickup,2WD,0,,,4,tacoma 2wd,model-level pickup,2006-09deaths.pdf,1
+156,2006-09,2005,2008,Nissan Frontier extended cab,nissan,frontier extended cab,2008,pickup,2WD,0,,,4,frontier 2wd,pickup cab proxy,2006-09deaths.pdf,1
+157,2006-09,2005,2008,Ford Ranger extended cab,ford,ranger extended cab,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+158,2006-09,2005,2008,Nissan Frontier crew cab,nissan,frontier crew cab,2008,pickup,2WD,0,,,4,frontier 2wd,pickup cab proxy,2006-09deaths.pdf,1
+159,2006-09,2005,2008,Ford Ranger,ford,ranger,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+160,2006-09,2005,2008,Chevrolet Colorado extended cab,chevrolet,colorado extended cab,2008,pickup,2WD,0,,,2,colorado 2wd,pickup cab proxy,2006-09deaths.pdf,1
+161,2006-09,2007,2008,Toyota Tundra crew cab,toyota,tundra crew cab,2008,pickup,2WD,0,,,3,tundra 2wd,pickup cab proxy,2006-09deaths.pdf,1
+162,2006-09,2006,2008,Dodge Ram 1500,dodge,ram 1500,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+163,2006-09,2005,2008,Ford F-150 crew cab,ford,f-150 crew cab,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+164,2006-09,2006,2008,Dodge Ram 1500 crew cab,dodge,ram 1500 crew cab,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+165,2006-09,2005,2008,Ford F-150 extended cab,ford,f-150 extended cab,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+166,2006-09,2005,2008,Ford F-150,ford,f-150,2008,pickup,2WD,0,,,0,,unmatched,2006-09deaths.pdf,1
+167,2006-09,2008,2008,Nissan Titan extended cab,nissan,titan extended cab,2008,pickup,2WD,0,,,2,titan 2wd,pickup cab proxy,2006-09deaths.pdf,1
+168,2006-09,2008,2008,Nissan Titan crew cab,nissan,titan crew cab,2008,pickup,2WD,0,,,2,titan 2wd,pickup cab proxy,2006-09deaths.pdf,1
+169,2009-12,2008,2011,Chevrolet Aveo,chevrolet,aveo,2011,4-door car,,1,aveo,sedan,2,aveo,body-compatible,2009-12deaths.pdf,4
+170,2009-12,2008,2011,Hyundai Accent,hyundai,accent,2011,4-door car,,1,accent,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+171,2009-12,2008,2011,Kia Rio,kia,rio,2011,4-door car,,1,rio,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+172,2009-12,2010,2011,Toyota Prius hybrid,toyota,prius hybrid,2011,4-door car,,0,,,0,,unmatched,2009-12deaths.pdf,4
+173,2009-12,2010,2011,Toyota Corolla,toyota,corolla,2011,4-door car,,1,corolla,sedan,4,corolla,body-compatible,2009-12deaths.pdf,4
+174,2009-12,2011,2011,Chevrolet Cruze,chevrolet,cruze,2011,4-door car,,1,cruze,sedan,3,cruze,body-compatible,2009-12deaths.pdf,4
+175,2009-12,2010,2011,Kia Forte,kia,forte,2011,4-door car,,1,forte,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+176,2009-12,2008,2011,Honda Civic,honda,civic,2011,4-door car,,1,civic,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+177,2009-12,2010,2011,Ford Focus,ford,focus,2011,4-door car,,1,focus,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+178,2009-12,2008,2011,Nissan Versa hatchback,nissan,versa hatchback,2011,4-door car,,1,versa,hatchback,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+179,2009-12,2008,2011,Nissan Versa sedan,nissan,versa sedan,2011,4-door car,,1,versa,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+180,2009-12,2010,2011,Subaru Legacy 4WD,subaru,legacy,2011,4-door car,4WD,1,legacy,sedan,4,legacy awd,body-compatible,2009-12deaths.pdf,4
+181,2009-12,2009,2011,Acura TSX,acura,tsx,2011,4-door car,,1,tsx,sedan,3,tsx,body-compatible,2009-12deaths.pdf,4
+182,2009-12,2009,2011,Volkswagen CC,volkswagen,cc,2011,4-door car,,2,cc,sedan,2,cc,body-compatible,2009-12deaths.pdf,4
+183,2009-12,2008,2011,Honda Accord,honda,accord,2011,4-door car,,1,accord,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+184,2009-12,2011,2011,Volkswagen Jetta,volkswagen,jetta,2011,4-door car,,1,jetta,sedan,6,jetta,body-compatible,2009-12deaths.pdf,4
+185,2009-12,2009,2011,Nissan Maxima,nissan,maxima,2011,4-door car,,1,maxima,sedan,1,maxima,body-compatible,2009-12deaths.pdf,4
+186,2009-12,2008,2011,Toyota Camry hybrid,toyota,camry hybrid,2011,4-door car,,0,,,1,camry hybrid,body-compatible,2009-12deaths.pdf,4
+187,2009-12,2010,2011,Ford Fusion 2WD,ford,fusion,2011,4-door car,2WD,1,fusion,sedan,4,fusion fwd,body-compatible,2009-12deaths.pdf,4
+188,2009-12,2011,2011,Hyundai Sonata,hyundai,sonata,2011,4-door car,,3,sonata,sedan,3,sonata,body-compatible,2009-12deaths.pdf,4
+189,2009-12,2010,2011,Toyota Camry,toyota,camry,2011,4-door car,,2,camry,sedan,3,camry,body-compatible,2009-12deaths.pdf,4
+190,2009-12,2009,2011,Chevrolet Malibu,chevrolet,malibu,2011,4-door car,,1,malibu,sedan,3,malibu,body-compatible,2009-12deaths.pdf,4
+191,2009-12,2010,2011,Nissan Altima,nissan,altima,2011,4-door car,,1,altima,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+192,2009-12,2009,2011,Mazda 6,mazda,6,2011,4-door car,,1,mazda6,sedan,3,6,body-compatible,2009-12deaths.pdf,4
+193,2009-12,2010,2011,Ford Taurus 2WD,ford,taurus,2011,4-door car,2WD,1,taurus,sedan,2,taurus fwd,body-compatible,2009-12deaths.pdf,4
+194,2009-12,2010,2011,Chevrolet Impala,chevrolet,impala,2011,4-door car,,1,impala,sedan,2,impala,body-compatible,2009-12deaths.pdf,4
+195,2009-12,2009,2011,Toyota Avalon,toyota,avalon,2011,4-door car,,1,avalon,sedan,1,avalon,body-compatible,2009-12deaths.pdf,4
+196,2009-12,2010,2011,Buick Lacrosse 2WD,buick,lacrosse,2011,4-door car,2WD,1,lacrosse,sedan,2,lacrosse,body-compatible,2009-12deaths.pdf,4
+197,2009-12,2009,2011,Ford Crown Victoria,ford,crown victoria,2011,4-door car,,1,crown victoria,sedan,0,,unmatched,2009-12deaths.pdf,4
+198,2009-12,2009,2011,Mercury Grand Marquis,mercury,grand marquis,2011,4-door car,,1,grand marquis,sedan,0,,unmatched,2009-12deaths.pdf,4
+199,2009-12,2009,2011,Mini Cooper,mini,cooper,2011,2-door car,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+200,2009-12,2008,2011,Smart Fortwo coupe,smart,fortwo coupe,2011,2-door car,,1,fortwo,coupe,1,fortwo coupe,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+201,2009-12,2008,2011,Hyundai Accent,hyundai,accent,2011,2-door car,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+202,2009-12,2008,2011,Honda Civic,honda,civic,2011,2-door car,,1,civic,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+203,2009-12,2008,2011,Honda Accord,honda,accord,2011,2-door car,,1,accord,coupe,4,accord coupe,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+204,2009-12,2010,2011,Dodge Challenger,dodge,challenger,2011,2-door car,,1,challenger,coupe,3,challenger,body-compatible,2009-12deaths.pdf,4
+205,2009-12,2010,2011,Chevrolet Camaro coupe,chevrolet,camaro coupe,2011,sports car,,1,camaro,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+206,2009-12,2009,2011,Audi A4 4WD,audi,a4,2011,luxury car,4WD,1,a4,sedan,0,,unmatched,2009-12deaths.pdf,4
+207,2009-12,2009,2011,Acura TL 2WD,acura,tl,2011,luxury car,2WD,1,tl,sedan,1,tl 2wd,body-compatible,2009-12deaths.pdf,4
+208,2009-12,2008,2011,Mercedes-Benz C-Class 4WD,mercedesbenz,c-class,2011,luxury car,4WD,1,c-class,sedan,0,,unmatched,2009-12deaths.pdf,4
+209,2009-12,2008,2011,BMW 328i sedan,bmw,328i sedan,2011,luxury car,,2,328i,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+210,2009-12,2008,2011,Lexus ES 350,lexus,es 350,2011,luxury car,,1,es350,sedan,1,es 350,body-compatible,2009-12deaths.pdf,4
+211,2009-12,2008,2011,BMW 328xi sedan,bmw,328xi sedan,2011,luxury car,,0,,,0,,unmatched,2009-12deaths.pdf,4
+212,2009-12,2008,2011,Mercedes-Benz C-Class 2WD,mercedesbenz,c-class,2011,luxury car,2WD,1,c-class,sedan,0,,unmatched,2009-12deaths.pdf,4
+213,2009-12,2008,2011,Lexus IS 250 2WD,lexus,is 250,2011,luxury car,2WD,1,is250,sedan,0,,unmatched,2009-12deaths.pdf,4
+214,2009-12,2008,2011,Lexus IS 250 4WD,lexus,is 250,2011,luxury car,4WD,1,is250,sedan,1,is 250 awd,body-compatible,2009-12deaths.pdf,4
+215,2009-12,2008,2011,Infiniti G37 coupe 2WD,infiniti,g37 coupe,2011,luxury car,2WD,1,g37,coupe,2,g37 coupe,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+216,2009-12,2009,2011,Cadillac CTS sedan 2WD,cadillac,cts sedan,2011,luxury car,2WD,1,cts,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+217,2009-12,2008,2011,Cadillac DTS,cadillac,dts,2011,luxury car,,1,dts,sedan,1,dts,body-compatible,2009-12deaths.pdf,4
+218,2009-12,2008,2011,Lexus LS 460 2WD,lexus,ls 460,2011,luxury car,2WD,1,ls460,sedan,1,ls 460,body-compatible,2009-12deaths.pdf,4
+219,2009-12,2009,2011,Chevrolet Aveo,chevrolet,aveo,2011,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,4
+220,2009-12,2009,2011,Subaru Impreza 4WD,subaru,impreza,2011,station wagon,4WD,1,impreza,wagon,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,5
+221,2009-12,2008,2011,Scion xB,scion,xb,2011,station wagon,,0,,,1,xb,body-compatible,2009-12deaths.pdf,5
+222,2009-12,2010,2011,Kia Soul,kia,soul,2011,station wagon,,0,,,4,soul,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,5
+223,2009-12,2008,2011,Dodge Caliber 2WD,dodge,caliber,2011,station wagon,2WD,1,caliber,hatchback,4,caliber,body-compatible,2009-12deaths.pdf,5
+224,2009-12,2009,2011,Chevrolet HHR,chevrolet,hhr,2011,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,5
+225,2009-12,2009,2011,Nissan Cube,nissan,cube,2011,station wagon,,0,,,2,cube,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,5
+226,2009-12,2010,2011,Subaru Outback 4WD,subaru,outback,2011,station wagon,4WD,0,,,0,,unmatched,2009-12deaths.pdf,5
+227,2009-12,2009,2011,Volkswagen Jetta,volkswagen,jetta,2011,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2009-12deaths.pdf,5
+228,2009-12,2011,2011,Honda Odyssey,honda,odyssey,2011,minivan,,1,odyssey,van,2,odyssey,body-specific,2009-12deaths.pdf,5
+229,2009-12,2008,2011,Kia Sedona,kia,sedona,2011,minivan,,1,sedona,van,1,sedona,body-specific,2009-12deaths.pdf,5
+230,2009-12,2008,2011,Chrysler Town & Country,chrysler,town & country,2011,minivan,,0,,,0,,unmatched,2009-12deaths.pdf,5
+231,2009-12,2008,2011,Dodge Grand Caravan,dodge,grand caravan,2011,minivan,,1,grand caravan,van,1,grand caravan,body-specific,2009-12deaths.pdf,5
+232,2009-12,2011,2011,Toyota Sienna 2WD,toyota,sienna,2011,minivan,2WD,1,sienna,van,2,sienna 2wd,body-specific,2009-12deaths.pdf,5
+233,2009-12,2008,2011,Jeep Compass 2WD,jeep,compass,2011,suv,2WD,1,compass,SUV,4,compass 2wd,model/drive,2009-12deaths.pdf,5
+234,2009-12,2008,2011,Jeep Patriot 4WD,jeep,patriot,2011,suv,4WD,1,patriot,SUV,3,patriot 4wd,model/drive,2009-12deaths.pdf,5
+235,2009-12,2008,2011,Honda Element 4WD,honda,element,2011,suv,4WD,1,element,SUV,2,element 4wd,model/drive,2009-12deaths.pdf,5
+236,2009-12,2008,2011,Honda CR-V 4WD,honda,cr-v,2011,suv,4WD,1,cr-v,SUV,1,cr-v 4wd,model/drive,2009-12deaths.pdf,5
+237,2009-12,2008,2011,Honda CR-V 2WD,honda,cr-v,2011,suv,2WD,1,cr-v,SUV,1,cr-v 2wd,model/drive,2009-12deaths.pdf,5
+238,2009-12,2008,2011,Toyota RAV4 4WD,toyota,rav4,2011,suv,4WD,1,rav4,SUV,2,rav4 4wd,model/drive,2009-12deaths.pdf,5
+239,2009-12,2009,2011,Subaru Forester 4WD,subaru,forester,2011,suv,4WD,2,forester,SUV,3,forester awd,model/drive,2009-12deaths.pdf,5
+240,2009-12,2008,2011,Nissan Rogue 4WD,nissan,rogue,2011,suv,4WD,1,rogue,SUV,1,rogue awd,model/drive,2009-12deaths.pdf,5
+241,2009-12,2009,2011,Ford Escape 2WD,ford,escape,2011,suv,2WD,1,escape,SUV,2,escape fwd,model/drive,2009-12deaths.pdf,5
+242,2009-12,2008,2011,Jeep Wrangler 2-door 4WD,jeep,wrangler 2-door,2011,suv,4WD,1,wrangler,SUV,1,wrangler 4wd,model/drive,2009-12deaths.pdf,5
+243,2009-12,2009,2011,Ford Escape 4WD,ford,escape,2011,suv,4WD,1,escape,SUV,1,escape 4wd,model/drive,2009-12deaths.pdf,5
+244,2009-12,2008,2011,Toyota RAV4 2WD,toyota,rav4,2011,suv,2WD,1,rav4,SUV,2,rav4 2wd,model/drive,2009-12deaths.pdf,5
+245,2009-12,2008,2011,Nissan Rogue 2WD,nissan,rogue,2011,suv,2WD,1,rogue,SUV,1,rogue fwd,model/drive,2009-12deaths.pdf,5
+246,2009-12,2008,2011,Jeep Patriot 2WD,jeep,patriot,2011,suv,2WD,1,patriot,SUV,4,patriot 2wd,model/drive,2009-12deaths.pdf,5
+247,2009-12,2011,2011,Kia Sorento 2WD,kia,sorento,2011,suv,2WD,1,sorento,SUV,3,sorento 2wd,model/drive,2009-12deaths.pdf,5
+248,2009-12,2008,2011,Toyota Highlander hybrid 4WD,toyota,highlander hybrid,2011,suv,4WD,0,,,1,highlander hybrid 4wd,model/drive,2009-12deaths.pdf,5
+249,2009-12,2009,2011,Honda Pilot 4WD,honda,pilot,2011,suv,4WD,1,pilot,SUV,1,pilot 4wd,model/drive,2009-12deaths.pdf,5
+250,2009-12,2010,2011,Chevrolet Equinox 2WD,chevrolet,equinox,2011,suv,2WD,1,equinox,SUV,3,equinox fwd,model/drive,2009-12deaths.pdf,5
+251,2009-12,2010,2011,Chevrolet Equinox 4WD,chevrolet,equinox,2011,suv,4WD,1,equinox,SUV,3,equinox awd,model/drive,2009-12deaths.pdf,5
+252,2009-12,2009,2011,Ford Flex 2WD,ford,flex,2011,suv,2WD,1,flex,SUV,1,flex fwd,model/drive,2009-12deaths.pdf,5
+253,2009-12,2008,2011,Mazda CX-9 4WD,mazda,cx-9,2011,suv,4WD,1,cx-9,SUV,1,cx-9 4wd,model/drive,2009-12deaths.pdf,5
+254,2009-12,2011,2011,Jeep Grand Cherokee 4WD,jeep,grand cherokee,2011,suv,4WD,1,grand cherokee,SUV,3,grand cherokee 4wd,model/drive,2009-12deaths.pdf,5
+255,2009-12,2008,2011,Toyota Highlander 2WD,toyota,highlander,2011,suv,2WD,1,highlander,SUV,2,highlander 2wd,model/drive,2009-12deaths.pdf,5
+256,2009-12,2009,2011,Honda Pilot 2WD,honda,pilot,2011,suv,2WD,1,pilot,SUV,1,pilot 2wd,model/drive,2009-12deaths.pdf,5
+257,2009-12,2008,2011,Hyundai Santa Fe 4WD,hyundai,santa fe,2011,suv,4WD,1,santa fe,SUV,1,santa fe 4wd,model/drive,2009-12deaths.pdf,5
+258,2009-12,2008,2011,Mazda CX-9 2WD,mazda,cx-9,2011,suv,2WD,1,cx-9,SUV,1,cx-9 2wd,model/drive,2009-12deaths.pdf,5
+259,2009-12,2008,2011,Dodge Nitro 4WD,dodge,nitro,2011,suv,4WD,1,nitro,SUV,2,nitro 4wd,model/drive,2009-12deaths.pdf,5
+260,2009-12,2009,2011,Toyota Venza 4WD,toyota,venza,2011,suv,4WD,1,venza,SUV,2,venza awd,model/drive,2009-12deaths.pdf,5
+261,2009-12,2008,2011,Ford Edge 2WD,ford,edge,2011,suv,2WD,1,edge,SUV,3,edge fwd,model/drive,2009-12deaths.pdf,5
+262,2009-12,2008,2011,Toyota Highlander 4WD,toyota,highlander,2011,suv,4WD,1,highlander,SUV,1,highlander 4wd,model/drive,2009-12deaths.pdf,5
+263,2009-12,2008,2011,Hyundai Santa Fe 2WD,hyundai,santa fe,2011,suv,2WD,1,santa fe,SUV,3,santa fe 2wd,model/drive,2009-12deaths.pdf,5
+264,2009-12,2008,2011,Toyota FJ Cruiser 4WD,toyota,fj cruiser,2011,suv,4WD,1,fj cruiser,SUV,2,fj cruiser 4wd,model/drive,2009-12deaths.pdf,5
+265,2009-12,2008,2011,Jeep Liberty 4WD,jeep,liberty,2011,suv,4WD,1,liberty,SUV,1,liberty 4wd,model/drive,2009-12deaths.pdf,5
+266,2009-12,2008,2011,Jeep Wrangler 4-door 4WD,jeep,wrangler 4-door,2011,suv,4WD,1,wrangler unlimited,SUV,0,,unmatched,2009-12deaths.pdf,5
+267,2009-12,2009,2011,Nissan Murano 4WD,nissan,murano,2011,suv,4WD,1,murano,SUV,1,murano awd,model/drive,2009-12deaths.pdf,5
+268,2009-12,2009,2011,Toyota Venza 2WD,toyota,venza,2011,suv,2WD,1,venza,SUV,2,venza,model/drive,2009-12deaths.pdf,5
+269,2009-12,2009,2011,Nissan Murano 2WD,nissan,murano,2011,suv,2WD,1,murano,SUV,1,murano fwd,model/drive,2009-12deaths.pdf,5
+270,2009-12,2009,2011,Dodge Journey 2WD,dodge,journey,2011,suv,2WD,1,journey,SUV,2,journey fwd,model/drive,2009-12deaths.pdf,5
+271,2009-12,2008,2011,Jeep Liberty 2WD,jeep,liberty,2011,suv,2WD,1,liberty,SUV,1,liberty 2wd,model/drive,2009-12deaths.pdf,5
+272,2009-12,2010,2011,GMC Terrain 2WD,gmc,terrain,2011,suv,2WD,1,terrain,SUV,3,terrain fwd,model/drive,2009-12deaths.pdf,5
+273,2009-12,2008,2011,Ford Edge 4WD,ford,edge,2011,suv,4WD,1,edge,SUV,3,edge awd,model/drive,2009-12deaths.pdf,5
+274,2009-12,2008,2011,Dodge Nitro 2WD,dodge,nitro,2011,suv,2WD,1,nitro,SUV,2,nitro 2wd,model/drive,2009-12deaths.pdf,5
+275,2009-12,2008,2011,Toyota Sequoia 4WD,toyota,sequoia,2011,suv,4WD,1,sequoia,SUV,2,sequoia 4wd,model/drive,2009-12deaths.pdf,5
+276,2009-12,2008,2011,GMC Yukon 4WD,gmc,yukon,2011,suv,4WD,1,yukon,SUV,0,,unmatched,2009-12deaths.pdf,5
+277,2009-12,2008,2011,Ford Expedition 4WD,ford,expedition,2011,suv,4WD,1,expedition,SUV,0,,unmatched,2009-12deaths.pdf,5
+278,2009-12,2008,2011,GMC Yukon 2WD,gmc,yukon,2011,suv,2WD,1,yukon,SUV,0,,unmatched,2009-12deaths.pdf,5
+279,2009-12,2008,2011,Nissan Armada 2WD,nissan,armada,2011,suv,2WD,1,armada,SUV,1,armada 2wd,model/drive,2009-12deaths.pdf,5
+280,2009-12,2008,2011,Buick Enclave 2WD,buick,enclave,2011,suv,2WD,1,enclave,SUV,1,enclave fwd,model/drive,2009-12deaths.pdf,5
+281,2009-12,2009,2011,Chevrolet Traverse 2WD,chevrolet,traverse,2011,suv,2WD,1,traverse,SUV,1,traverse fwd,model/drive,2009-12deaths.pdf,5
+282,2009-12,2008,2011,GMC Acadia 4WD,gmc,acadia,2011,suv,4WD,1,acadia,SUV,1,acadia awd,model/drive,2009-12deaths.pdf,5
+283,2009-12,2008,2011,Buick Enclave 4WD,buick,enclave,2011,suv,4WD,1,enclave,SUV,1,enclave awd,model/drive,2009-12deaths.pdf,5
+284,2009-12,2008,2011,Chevrolet Tahoe 4WD,chevrolet,tahoe,2011,suv,4WD,1,tahoe,SUV,0,,unmatched,2009-12deaths.pdf,5
+285,2009-12,2009,2011,Chevrolet Traverse 4WD,chevrolet,traverse,2011,suv,4WD,1,traverse,SUV,1,traverse awd,model/drive,2009-12deaths.pdf,5
+286,2009-12,2008,2011,GMC Acadia 2WD,gmc,acadia,2011,suv,2WD,1,acadia,SUV,1,acadia fwd,model/drive,2009-12deaths.pdf,5
+287,2009-12,2008,2011,Chevrolet Tahoe 2WD,chevrolet,tahoe,2011,suv,2WD,1,tahoe,SUV,0,,unmatched,2009-12deaths.pdf,5
+288,2009-12,2008,2011,Ford Expedition 2WD,ford,expedition,2011,suv,2WD,1,expedition,SUV,0,,unmatched,2009-12deaths.pdf,5
+289,2009-12,2008,2011,GMC Yukon XL 1500 4WD,gmc,yukon xl 1500,2011,suv,4WD,1,yukon xl 1500,SUV,2,yukon xl 1500 4wd | yukon xl 1500 awd,model/drive,2009-12deaths.pdf,5
+290,2009-12,2008,2011,Chevrolet Avalanche 1500 2WD,chevrolet,avalanche 1500,2011,suv,2WD,0,,,1,avalanche 1500 2wd,model/drive,2009-12deaths.pdf,5
+291,2009-12,2008,2011,Chevrolet Suburban 1500 4WD,chevrolet,suburban 1500,2011,suv,4WD,1,suburban 1500,SUV,1,suburban 1500 4wd,model/drive,2009-12deaths.pdf,5
+292,2009-12,2008,2011,Chevrolet Avalanche 1500 4WD,chevrolet,avalanche 1500,2011,suv,4WD,0,,,1,avalanche 1500 4wd,model/drive,2009-12deaths.pdf,5
+293,2009-12,2008,2011,Chevrolet Suburban 1500 2WD,chevrolet,suburban 1500,2011,suv,2WD,1,suburban 1500,SUV,1,suburban 1500 2wd,model/drive,2009-12deaths.pdf,5
+294,2009-12,2010,2011,Lexus RX 350 4WD,lexus,rx 350,2011,luxury suv,4WD,1,rx350,SUV,1,rx 350 awd,model/drive,2009-12deaths.pdf,5
+295,2009-12,2008,2011,Volvo XC90 4WD,volvo,xc90,2011,luxury suv,4WD,1,xc90,SUV,2,xc90 awd,model/drive,2009-12deaths.pdf,5
+296,2009-12,2008,2011,Mercedes-Benz M-Class 4WD,mercedesbenz,m-class,2011,luxury suv,4WD,0,,,0,,unmatched,2009-12deaths.pdf,5
+297,2009-12,2010,2011,Lexus RX 350 2WD,lexus,rx 350,2011,luxury suv,2WD,1,rx350,SUV,1,rx 350 2wd,model/drive,2009-12deaths.pdf,5
+298,2009-12,2008,2011,Acura MDX 4WD,acura,mdx,2011,luxury suv,4WD,1,mdx,SUV,1,mdx 4wd,model/drive,2009-12deaths.pdf,5
+299,2009-12,2008,2011,Acura RDX 4WD,acura,rdx,2011,luxury suv,4WD,1,rdx,SUV,1,rdx 4wd,model/drive,2009-12deaths.pdf,5
+300,2009-12,2008,2011,Lincoln MKX 4WD,lincoln,mkx,2011,luxury suv,4WD,1,mkx,SUV,1,mkx awd,model/drive,2009-12deaths.pdf,5
+301,2009-12,2008,2011,BMW X5 4WD,bmw,x5,2011,luxury suv,4WD,1,x5,SUV,0,,unmatched,2009-12deaths.pdf,5
+302,2009-12,2008,2011,Lincoln MKX 2WD,lincoln,mkx,2011,luxury suv,2WD,1,mkx,SUV,1,mkx fwd,model/drive,2009-12deaths.pdf,5
+303,2009-12,2008,2011,Mercedes-Benz GL-Class 4WD,mercedesbenz,gl-class,2011,luxury suv,4WD,1,gl-class,SUV,0,,unmatched,2009-12deaths.pdf,5
+304,2009-12,2008,2011,Land Rover Range Rover Sport 4WD,landrover,range rover sport,2011,luxury suv,4WD,1,range rover sport,SUV,2,range rover sport,model/drive,2009-12deaths.pdf,5
+305,2009-12,2008,2011,Cadillac Escalade 4WD,cadillac,escalade,2011,luxury suv,4WD,1,escalade,SUV,1,escalade awd,model/drive,2009-12deaths.pdf,5
+306,2009-12,2009,2011,Toyota Tacoma Double short bed 2WD,toyota,tacoma double short bed,2011,pickup,2WD,1,tacoma,crew cab,4,tacoma 2wd,pickup cab proxy,2009-12deaths.pdf,5
+307,2009-12,2009,2011,Toyota Tacoma Double short bed 4WD,toyota,tacoma double short bed,2011,pickup,4WD,1,tacoma,crew cab,4,tacoma 4wd,pickup cab proxy,2009-12deaths.pdf,5
+308,2009-12,2009,2011,Toyota Tacoma Xtra 4WD,toyota,tacoma xtra,2011,pickup,4WD,1,tacoma,extended cab,4,tacoma 4wd,pickup cab proxy,2009-12deaths.pdf,5
+309,2009-12,2009,2011,Toyota Tacoma Xtra 2WD,toyota,tacoma xtra,2011,pickup,2WD,1,tacoma,extended cab,4,tacoma 2wd,pickup cab proxy,2009-12deaths.pdf,5
+310,2009-12,2009,2011,Dodge Ram 1500 Quad 4WD,dodge,ram 1500 quad,2011,pickup,4WD,0,,,0,,unmatched,2009-12deaths.pdf,5
+311,2009-12,2010,2011,Chevrolet Silverado 1500 Crew 2WD,chevrolet,silverado 1500 crew,2011,pickup,2WD,1,silverado 1500,crew cab,0,,unmatched,2009-12deaths.pdf,5
+312,2009-12,2008,2011,Honda Ridgeline 4WD,honda,ridgeline,2011,pickup,4WD,1,ridgeline,crew cab,0,,unmatched,2009-12deaths.pdf,5
+313,2009-12,2008,2011,Toyota Tundra Double short bed 4WD,toyota,tundra double short bed,2011,pickup,4WD,1,tundra,extended cab,2,tundra 4wd,pickup cab proxy,2009-12deaths.pdf,5
+314,2009-12,2009,2011,Dodge Ram 1500 Crew short bed 2WD,dodge,ram 1500 crew short bed,2011,pickup,2WD,0,,,0,,unmatched,2009-12deaths.pdf,5
+315,2009-12,2008,2011,Toyota Tundra Double short bed 2WD,toyota,tundra double short bed,2011,pickup,2WD,1,tundra,extended cab,3,tundra 2wd,pickup cab proxy,2009-12deaths.pdf,5
+316,2009-12,2009,2011,Ford F-150 Crew 2WD,ford,f-150 crew,2011,pickup,2WD,1,f-150 super crew,crew cab,0,,unmatched,2009-12deaths.pdf,5
+317,2009-12,2008,2011,Toyota Tundra Crew Max 4WD,toyota,tundra crew max,2011,pickup,4WD,1,tundra,crew cab,2,tundra 4wd,pickup cab proxy,2009-12deaths.pdf,5
+318,2009-12,2009,2011,Ford F-150 Super 2WD,ford,f-150 super,2011,pickup,2WD,1,f-150 supercab,extended cab,0,,unmatched,2009-12deaths.pdf,5
+319,2009-12,2009,2011,Ford F-150 Crew 4WD,ford,f-150 crew,2011,pickup,4WD,1,f-150 super crew,crew cab,0,,unmatched,2009-12deaths.pdf,5
+320,2009-12,2009,2011,Dodge Ram 1500 Crew short bed 4WD,dodge,ram 1500 crew short bed,2011,pickup,4WD,0,,,0,,unmatched,2009-12deaths.pdf,5
+321,2009-12,2009,2011,Dodge Ram 1500 Quad 2WD,dodge,ram 1500 quad,2011,pickup,2WD,0,,,0,,unmatched,2009-12deaths.pdf,5
+322,2009-12,2009,2011,Ford F-150 Regular 2WD,ford,f-150 regular,2011,pickup,2WD,1,f-150 regular cab,regular cab,0,,unmatched,2009-12deaths.pdf,5
+323,2009-12,2010,2011,Chevrolet Silverado 1500 Ext 4WD,chevrolet,silverado 1500 ext,2011,pickup,4WD,1,silverado 1500,extended cab,0,,unmatched,2009-12deaths.pdf,5
+324,2009-12,2009,2011,Ford F-150 Super 4WD,ford,f-150 super,2011,pickup,4WD,1,f-150 supercab,extended cab,0,,unmatched,2009-12deaths.pdf,5
+325,2009-12,2008,2011,Toyota Tundra Crew Max 2WD,toyota,tundra crew max,2011,pickup,2WD,1,tundra,crew cab,3,tundra 2wd,pickup cab proxy,2009-12deaths.pdf,5
+326,2009-12,2010,2011,Chevrolet Silverado 1500 Crew 4WD,chevrolet,silverado 1500 crew,2011,pickup,4WD,1,silverado 1500,crew cab,0,,unmatched,2009-12deaths.pdf,5
+327,2012-15,2011,2014,Mazda 2,mazda,2,2014,4-door car,,1,mazda2,hatchback,2,2,body-compatible,2012-15deaths.pdf,4
+328,2012-15,2011,2014,Ford Fiesta,ford,fiesta,2014,4-door car,,1,fiesta,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+329,2012-15,2012,2014,Nissan Versa,nissan,versa,2014,4-door car,,1,versa,sedan,3,versa,body-compatible,2012-15deaths.pdf,4
+330,2012-15,2013,2014,Chevrolet Spark,chevrolet,spark,2014,4-door car,,1,spark,hatchback,2,spark,body-compatible,2012-15deaths.pdf,4
+331,2012-15,2012,2014,Kia Rio,kia,rio,2014,4-door car,,1,rio,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+332,2012-15,2012,2014,Hyundai Accent,hyundai,accent,2014,4-door car,,1,accent,sedan,2,accent,body-compatible,2012-15deaths.pdf,4
+333,2012-15,2011,2014,Chevrolet Volt,chevrolet,volt,2014,4-door car,,1,volt,sedan,1,volt,body-compatible,2012-15deaths.pdf,4
+334,2012-15,2011,2014,Nissan Leaf,nissan,leaf,2014,4-door car,,1,leaf,hatchback,1,leaf,body-compatible,2012-15deaths.pdf,4
+335,2012-15,2011,2014,Nissan Juke 2WD,nissan,juke,2014,4-door car,2WD,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+336,2012-15,2013,2014,Hyundai Elantra GT,hyundai,elantra gt,2014,4-door car,,1,elantra gt,hatchback,2,elantra gt,body-compatible,2012-15deaths.pdf,4
+337,2012-15,2011,2014,Toyota Prius,toyota,prius,2014,4-door car,,1,prius,hatchback,1,prius,body-compatible,2012-15deaths.pdf,4
+338,2012-15,2013,2014,Dodge Dart,dodge,dart,2014,4-door car,,1,dart,sedan,5,dart,body-compatible,2012-15deaths.pdf,4
+339,2012-15,2011,2014,Nissan Juke 4WD,nissan,juke,2014,4-door car,4WD,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+340,2012-15,2012,2014,Honda Civic,honda,civic,2014,4-door car,,1,civic,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+341,2012-15,2011,2014,Chevrolet Cruze,chevrolet,cruze,2014,4-door car,,1,cruze,sedan,5,cruze,body-compatible,2012-15deaths.pdf,4
+342,2012-15,2014,2014,Toyota Corolla,toyota,corolla,2014,4-door car,,1,corolla,sedan,4,corolla,body-compatible,2012-15deaths.pdf,4
+343,2012-15,2011,2014,Hyundai Elantra,hyundai,elantra,2014,4-door car,,1,elantra,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+344,2012-15,2012,2014,Toyota Prius c,toyota,prius c,2014,4-door car,,1,prius c,hatchback,1,prius c,body-compatible,2012-15deaths.pdf,4
+345,2012-15,2012,2014,Chevrolet Sonic,chevrolet,sonic,2014,4-door car,,1,sonic,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+346,2012-15,2012,2014,Subaru Impreza 4WD,subaru,impreza,2014,4-door car,4WD,1,impreza,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+347,2012-15,2011,2014,Mitsubishi Lancer 2WD,mitsubishi,lancer,2014,4-door car,2WD,1,lancer,sedan,4,lancer,body-compatible,2012-15deaths.pdf,4
+348,2012-15,2011,2014,Volkswagen Golf,volkswagen,golf,2014,4-door car,,1,golf,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+349,2012-15,2012,2014,Ford Focus,ford,focus,2014,4-door car,,1,focus,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+350,2012-15,2013,2014,Nissan Sentra,nissan,sentra,2014,4-door car,,1,sentra,sedan,3,sentra,body-compatible,2012-15deaths.pdf,4
+351,2012-15,2011,2014,Acura TSX,acura,tsx,2014,4-door car,,1,tsx,sedan,3,tsx,body-compatible,2012-15deaths.pdf,4
+352,2012-15,2011,2014,Subaru Legacy 4WD,subaru,legacy,2014,4-door car,4WD,1,legacy,sedan,3,legacy awd,body-compatible,2012-15deaths.pdf,4
+353,2012-15,2011,2014,Volkswagen CC 2WD,volkswagen,cc,2014,4-door car,2WD,1,cc,sedan,2,cc,body-compatible,2012-15deaths.pdf,4
+354,2012-15,2012,2014,Toyota Camry hybrid,toyota,camry hybrid,2014,4-door car,,0,,,0,,unmatched,2012-15deaths.pdf,4
+355,2012-15,2011,2014,Volkswagen Jetta,volkswagen,jetta,2014,4-door car,,1,jetta,sedan,8,jetta,body-compatible,2012-15deaths.pdf,4
+356,2012-15,2013,2014,Ford Fusion 2WD,ford,fusion,2014,4-door car,2WD,1,fusion,sedan,4,fusion fwd,body-compatible,2012-15deaths.pdf,4
+357,2012-15,2012,2014,Buick Verano,buick,verano,2014,4-door car,,1,verano,sedan,3,verano,body-compatible,2012-15deaths.pdf,4
+358,2012-15,2011,2014,Hyundai Sonata,hyundai,sonata,2014,4-door car,,1,sonata,sedan,2,sonata,body-compatible,2012-15deaths.pdf,4
+359,2012-15,2013,2014,Chevrolet Malibu,chevrolet,malibu,2014,4-door car,,1,malibu,sedan,2,malibu,body-compatible,2012-15deaths.pdf,4
+360,2012-15,2013,2014,Honda Accord,honda,accord,2014,4-door car,,1,accord,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+361,2012-15,2012,2014,Toyota Camry,toyota,camry,2014,4-door car,,2,camry,sedan,2,camry,body-compatible,2012-15deaths.pdf,4
+362,2012-15,2012,2014,Volkswagen Passat 2WD,volkswagen,passat,2014,4-door car,2WD,1,passat,sedan,6,passat,body-compatible,2012-15deaths.pdf,4
+363,2012-15,2011,2014,Kia Optima,kia,optima,2014,4-door car,,1,optima,sedan,2,optima,body-compatible,2012-15deaths.pdf,4
+364,2012-15,2011,2014,Hyundai Sonata hybrid,hyundai,sonata hybrid,2014,4-door car,,1,sonata hybrid,sedan,1,sonata hybrid,body-compatible,2012-15deaths.pdf,4
+365,2012-15,2013,2014,Nissan Altima,nissan,altima,2014,4-door car,,1,altima,sedan,2,altima,body-compatible,2012-15deaths.pdf,4
+366,2012-15,2011,2014,Nissan Maxima,nissan,maxima,2014,4-door car,,1,maxima,sedan,1,maxima,body-compatible,2012-15deaths.pdf,4
+367,2012-15,2011,2014,Dodge Avenger 2WD,dodge,avenger,2014,4-door car,2WD,1,avenger,sedan,3,avenger,body-compatible,2012-15deaths.pdf,4
+368,2012-15,2011,2014,Chrysler 200,chrysler,200,2014,4-door car,,1,200,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+369,2012-15,2013,2014,Toyota Avalon,toyota,avalon,2014,4-door car,,1,avalon,sedan,2,avalon,body-compatible,2012-15deaths.pdf,4
+370,2012-15,2011,2014,Buick Lacrosse 2WD,buick,lacrosse,2014,4-door car,2WD,1,lacrosse,sedan,2,lacrosse,body-compatible,2012-15deaths.pdf,4
+371,2012-15,2011,2014,Dodge Charger Hemi 2WD,dodge,charger hemi,2014,4-door car,2WD,0,,,0,,unmatched,2012-15deaths.pdf,4
+372,2012-15,2011,2014,Buick Regal 2WD,buick,regal,2014,4-door car,2WD,1,regal,sedan,3,regal,body-compatible,2012-15deaths.pdf,4
+373,2012-15,2011,2014,Dodge Charger 2WD,dodge,charger,2014,4-door car,2WD,1,charger,sedan,5,charger,body-compatible,2012-15deaths.pdf,4
+374,2012-15,2011,2014,Ford Taurus 2WD,ford,taurus,2014,4-door car,2WD,1,taurus,sedan,2,taurus fwd,body-compatible,2012-15deaths.pdf,4
+375,2012-15,2011,2014,Chrysler 300 2WD,chrysler,300,2014,4-door car,2WD,1,300,sedan,3,300,body-compatible,2012-15deaths.pdf,4
+376,2012-15,2014,2014,Chevrolet Impala,chevrolet,impala,2014,4-door car,,1,impala,sedan,3,impala,body-compatible,2012-15deaths.pdf,4
+377,2012-15,2012,2014,Fiat 500,fiat,500,2014,2-door car,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+378,2012-15,2012,2014,Honda Civic,honda,civic,2014,2-door car,,1,civic,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+379,2012-15,2012,2014,Hyundai Veloster,hyundai,veloster,2014,2-door car,,0,,,4,veloster,body-compatible,2012-15deaths.pdf,4
+380,2012-15,2012,2014,Volkswagen New Beetle,volkswagen,new beetle,2014,2-door car,,0,,,0,,unmatched,2012-15deaths.pdf,4
+381,2012-15,2011,2014,Scion tC,scion,tc,2014,2-door car,,0,,,1,tc,body-compatible,2012-15deaths.pdf,4
+382,2012-15,2013,2014,Honda Accord,honda,accord,2014,2-door car,,1,accord,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+383,2012-15,2011,2014,Hyundai Genesis coupe,hyundai,genesis coupe,2014,2-door car,,1,genesis,coupe,4,genesis coupe,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+384,2012-15,2011,2014,Dodge Challenger,dodge,challenger,2014,2-door car,,1,challenger,coupe,3,challenger,body-compatible,2012-15deaths.pdf,4
+385,2012-15,2011,2014,Ford Mustang GT coupe,ford,mustang gt coupe,2014,sports car,,0,,,0,,unmatched,2012-15deaths.pdf,4
+386,2012-15,2011,2014,Ford Mustang coupe,ford,mustang coupe,2014,sports car,,1,mustang,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+387,2012-15,2011,2014,Ford Mustang convertible,ford,mustang convertible,2014,sports car,,1,mustang,convertible,1,mustang convertible,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+388,2012-15,2011,2014,Chevrolet Camaro convertible,chevrolet,camaro convertible,2014,sports car,,1,camaro,convertible,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+389,2012-15,2011,2014,Chevrolet Camaro coupe,chevrolet,camaro coupe,2014,sports car,,1,camaro,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+390,2012-15,2011,2014,Lexus CT 200h,lexus,ct 200h,2014,luxury car,,1,ct200h,hatchback,1,ct 200h,body-compatible,2012-15deaths.pdf,4
+391,2012-15,2011,2014,Mercedes-Benz C-Class sedan 2WD,mercedesbenz,c-class sedan,2014,luxury car,2WD,1,c-class,sedan,0,,unmatched,2012-15deaths.pdf,4
+392,2012-15,2011,2014,Audi A4 4WD,audi,a4,2014,luxury car,4WD,1,a4,sedan,0,,unmatched,2012-15deaths.pdf,4
+393,2012-15,2012,2014,Volvo S60 2WD,volvo,s60,2014,luxury car,2WD,1,s60,sedan,1,s60 fwd,body-compatible,2012-15deaths.pdf,4
+394,2012-15,2012,2014,BMW 328i,bmw,328i,2014,luxury car,,1,328i,sedan,2,328i,body-compatible,2012-15deaths.pdf,4
+395,2012-15,2011,2014,Acura TL 2WD,acura,tl,2014,luxury car,2WD,1,tl,sedan,1,tl 2wd,body-compatible,2012-15deaths.pdf,4
+396,2012-15,2011,2014,Mercedes-Benz C-Class sedan 4WD,mercedesbenz,c-class sedan,2014,luxury car,4WD,1,c-class,sedan,0,,unmatched,2012-15deaths.pdf,4
+397,2012-15,2013,2014,Lexus ES 350,lexus,es 350,2014,luxury car,,1,es350,sedan,1,es 350,body-compatible,2012-15deaths.pdf,4
+398,2012-15,2012,2014,Audi A6 4WD,audi,a6,2014,luxury car,4WD,1,a6,sedan,0,,unmatched,2012-15deaths.pdf,4
+399,2012-15,2011,2014,BMW 535i/is 2WD,bmw,535i/is,2014,luxury car,2WD,0,,,0,,unmatched,2012-15deaths.pdf,4
+400,2012-15,2011,2014,BMW 535xi 4WD,bmw,535xi,2014,luxury car,4WD,0,,,0,,unmatched,2012-15deaths.pdf,4
+401,2012-15,2011,2014,Mercedes-Benz E-Class sedan 2WD,mercedesbenz,e-class sedan,2014,luxury car,2WD,1,e-class,sedan,0,,unmatched,2012-15deaths.pdf,4
+402,2012-15,2011,2014,Mercedes-Benz E-Class sedan 4WD,mercedesbenz,e-class sedan,2014,luxury car,4WD,1,e-class,sedan,0,,unmatched,2012-15deaths.pdf,4
+403,2012-15,2011,2014,Hyundai Genesis sedan,hyundai,genesis sedan,2014,luxury car,,1,genesis,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+404,2012-15,2011,2014,BMW 528i 2WD,bmw,528i,2014,luxury car,2WD,1,528i,sedan,1,528i,body-compatible,2012-15deaths.pdf,4
+405,2012-15,2011,2014,Ford Fiesta,ford,fiesta,2014,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+406,2012-15,2012,2014,Hyundai Accent,hyundai,accent,2014,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+407,2012-15,2011,2014,Mini Countryman 2WD,mini,countryman,2014,station wagon,2WD,0,,,0,,unmatched,2012-15deaths.pdf,4
+408,2012-15,2012,2014,Subaru Impreza 4WD,subaru,impreza,2014,station wagon,4WD,1,impreza,wagon,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+409,2012-15,2013,2014,Subaru XV Crosstrek 4WD,subaru,xv crosstrek,2014,station wagon,4WD,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+410,2012-15,2012,2014,Ford Focus,ford,focus,2014,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+411,2012-15,2011,2014,Scion xB,scion,xb,2014,station wagon,,0,,,1,xb,body-compatible,2012-15deaths.pdf,4
+412,2012-15,2012,2014,Chevrolet Sonic,chevrolet,sonic,2014,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+413,2012-15,2014,2014,Kia Soul,kia,soul,2014,station wagon,,0,,,2,soul,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,4
+414,2012-15,2011,2014,Subaru Outback 4WD,subaru,outback,2014,station wagon,4WD,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,5
+415,2012-15,2011,2014,Volkswagen Jetta,volkswagen,jetta,2014,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2012-15deaths.pdf,5
+416,2012-15,2012,2014,Mazda 5,mazda,5,2014,station wagon,,0,,,0,,body-compatible,2012-15deaths.pdf,5
+417,2012-15,2012,2014,Toyota Prius v,toyota,prius v,2014,station wagon,,1,prius v,wagon,1,prius v,body-compatible,2012-15deaths.pdf,5
+418,2012-15,2011,2014,Honda Odyssey,honda,odyssey,2014,minivan,,1,odyssey,van,1,odyssey,body-specific,2012-15deaths.pdf,5
+419,2012-15,2011,2014,Toyota Sienna 2WD,toyota,sienna,2014,minivan,2WD,1,sienna,van,1,sienna 2wd,body-specific,2012-15deaths.pdf,5
+420,2012-15,2011,2014,Toyota Sienna 4WD,toyota,sienna,2014,minivan,4WD,1,sienna,van,1,sienna awd,body-specific,2012-15deaths.pdf,5
+421,2012-15,2011,2014,Chrysler Town & Country,chrysler,town & country,2014,minivan,,0,,,0,,unmatched,2012-15deaths.pdf,5
+422,2012-15,2011,2014,Dodge Grand Caravan,dodge,grand caravan,2014,minivan,,1,grand caravan,van,2,grand caravan,body-specific,2012-15deaths.pdf,5
+423,2012-15,2011,2014,Nissan Quest,nissan,quest,2014,minivan,,1,quest,van,1,quest,body-specific,2012-15deaths.pdf,5
+424,2012-15,2011,2014,Volkswagen Tiguan 2WD,volkswagen,tiguan,2014,suv,2WD,1,tiguan,SUV,2,tiguan,model/drive,2012-15deaths.pdf,5
+425,2012-15,2011,2014,Kia Sportage 4WD,kia,sportage,2014,suv,4WD,1,sportage,SUV,2,sportage 4wd,model/drive,2012-15deaths.pdf,5
+426,2012-15,2013,2014,Toyota RAV4 2WD,toyota,rav4,2014,suv,2WD,1,rav4,SUV,1,rav4,model/drive,2012-15deaths.pdf,5
+427,2012-15,2012,2014,Honda CR-V 4WD,honda,cr-v,2014,suv,4WD,1,cr-v,SUV,1,cr-v 4wd,model/drive,2012-15deaths.pdf,5
+428,2012-15,2013,2014,Ford Escape 4WD,ford,escape,2014,suv,4WD,1,escape,SUV,2,escape awd,model/drive,2012-15deaths.pdf,5
+429,2012-15,2012,2014,Honda CR-V 2WD,honda,cr-v,2014,suv,2WD,1,cr-v,SUV,1,cr-v 2wd,model/drive,2012-15deaths.pdf,5
+430,2012-15,2011,2014,Jeep Compass 4WD,jeep,compass,2014,suv,4WD,1,compass,SUV,3,compass 4wd,model/drive,2012-15deaths.pdf,5
+431,2012-15,2013,2014,Toyota RAV4 4WD,toyota,rav4,2014,suv,4WD,1,rav4,SUV,1,rav4 awd,model/drive,2012-15deaths.pdf,5
+432,2012-15,2011,2014,Hyundai Tucson 2WD,hyundai,tucson,2014,suv,2WD,1,tucson,SUV,2,tucson 2wd,model/drive,2012-15deaths.pdf,5
+433,2012-15,2014,2014,Subaru Forester 4WD,subaru,forester,2014,suv,4WD,1,forester,SUV,3,forester awd,model/drive,2012-15deaths.pdf,5
+434,2012-15,2013,2014,Mazda CX-5 2WD,mazda,cx-5,2014,suv,2WD,1,cx-5,SUV,3,cx-5 2wd,model/drive,2012-15deaths.pdf,5
+435,2012-15,2011,2014,Mitsubishi Outlander Sport 2WD,mitsubishi,outlander sport,2014,suv,2WD,2,outlander sport,SUV,2,outlander sport 2wd,model/drive,2012-15deaths.pdf,5
+436,2012-15,2013,2014,Ford Escape 2WD,ford,escape,2014,suv,2WD,1,escape,SUV,3,escape fwd,model/drive,2012-15deaths.pdf,5
+437,2012-15,2011,2014,Volkswagen Tiguan 4WD,volkswagen,tiguan,2014,suv,4WD,1,tiguan,SUV,0,,unmatched,2012-15deaths.pdf,5
+438,2012-15,2011,2014,Jeep Wrangler 2-door 4WD,jeep,wrangler 2-door,2014,suv,4WD,1,wrangler,SUV,1,wrangler 4wd,model/drive,2012-15deaths.pdf,5
+439,2012-15,2011,2014,Kia Sportage 2WD,kia,sportage,2014,suv,2WD,1,sportage,SUV,2,sportage 2wd,model/drive,2012-15deaths.pdf,5
+440,2012-15,2011,2014,Jeep Compass 2WD,jeep,compass,2014,suv,2WD,1,compass,SUV,4,compass fwd,model/drive,2012-15deaths.pdf,5
+441,2012-15,2011,2014,Hyundai Tucson 4WD,hyundai,tucson,2014,suv,4WD,1,tucson,SUV,2,tucson 4wd,model/drive,2012-15deaths.pdf,5
+442,2012-15,2014,2014,Jeep Cherokee 4WD,jeep,cherokee,2014,suv,4WD,1,cherokee,SUV,2,cherokee 4wd,model/drive,2012-15deaths.pdf,5
+443,2012-15,2011,2014,Mazda CX-9 2WD,mazda,cx-9,2014,suv,2WD,1,cx-9,SUV,1,cx-9 2wd,model/drive,2012-15deaths.pdf,5
+444,2012-15,2011,2014,Ford Explorer 4WD,ford,explorer,2014,suv,4WD,1,explorer,SUV,2,explorer awd,model/drive,2012-15deaths.pdf,5
+445,2012-15,2013,2014,Nissan Pathfinder 4WD,nissan,pathfinder,2014,suv,4WD,1,pathfinder,SUV,1,pathfinder 4wd,model/drive,2012-15deaths.pdf,5
+446,2012-15,2011,2014,Toyota Venza 4WD,toyota,venza,2014,suv,4WD,1,venza,SUV,2,venza 4wd,model/drive,2012-15deaths.pdf,5
+447,2012-15,2011,2014,Toyota 4Runner 4WD,toyota,4runner,2014,suv,4WD,1,4runner,SUV,2,4runner 4wd,model/drive,2012-15deaths.pdf,5
+448,2012-15,2011,2014,Jeep Grand Cherokee 2WD,jeep,grand cherokee,2014,suv,2WD,2,grand cherokee,SUV,3,grand cherokee 2wd,model/drive,2012-15deaths.pdf,5
+449,2012-15,2011,2014,Nissan Murano 4WD,nissan,murano,2014,suv,4WD,1,murano,SUV,1,murano awd,model/drive,2012-15deaths.pdf,5
+450,2012-15,2011,2014,Toyota Venza 2WD,toyota,venza,2014,suv,2WD,1,venza,SUV,2,venza,model/drive,2012-15deaths.pdf,5
+451,2012-15,2011,2014,Dodge Journey 4WD,dodge,journey,2014,suv,4WD,1,journey,SUV,1,journey awd,model/drive,2012-15deaths.pdf,5
+452,2012-15,2011,2014,Nissan Xterra 4WD,nissan,xterra,2014,suv,4WD,1,xterra,SUV,2,xterra 4wd,model/drive,2012-15deaths.pdf,5
+453,2012-15,2011,2014,Honda Pilot 4WD,honda,pilot,2014,suv,4WD,1,pilot,SUV,1,pilot 4wd,model/drive,2012-15deaths.pdf,5
+454,2012-15,2011,2014,Jeep Grand Cherokee 4WD,jeep,grand cherokee,2014,suv,4WD,2,grand cherokee,SUV,3,grand cherokee 4wd,model/drive,2012-15deaths.pdf,5
+455,2012-15,2011,2014,Honda Pilot 2WD,honda,pilot,2014,suv,2WD,1,pilot,SUV,1,pilot 2wd,model/drive,2012-15deaths.pdf,5
+456,2012-15,2011,2014,Toyota FJ Cruiser 4WD,toyota,fj cruiser,2014,suv,4WD,1,fj cruiser,SUV,2,fj cruiser 4wd,model/drive,2012-15deaths.pdf,5
+457,2012-15,2013,2014,Nissan Pathfinder 2WD,nissan,pathfinder,2014,suv,2WD,1,pathfinder,SUV,1,pathfinder 2wd,model/drive,2012-15deaths.pdf,5
+458,2012-15,2011,2014,Toyota 4Runner 2WD,toyota,4runner,2014,suv,2WD,1,4runner,SUV,1,4runner 2wd,model/drive,2012-15deaths.pdf,5
+459,2012-15,2011,2014,Mazda CX-9 4WD,mazda,cx-9,2014,suv,4WD,1,cx-9,SUV,1,cx-9 4wd,model/drive,2012-15deaths.pdf,5
+460,2012-15,2011,2014,Dodge Journey 2WD,dodge,journey,2014,suv,2WD,1,journey,SUV,2,journey fwd,model/drive,2012-15deaths.pdf,5
+461,2012-15,2011,2014,Chevrolet Equinox 4WD,chevrolet,equinox,2014,suv,4WD,1,equinox,SUV,4,equinox awd,model/drive,2012-15deaths.pdf,5
+462,2012-15,2013,2014,Hyundai Santa Fe Sport 2WD,hyundai,santa fe sport,2014,suv,2WD,1,santa fe sport,SUV,2,santa fe sport 2wd,model/drive,2012-15deaths.pdf,5
+463,2012-15,2011,2014,Ford Edge 4WD,ford,edge,2014,suv,4WD,1,edge,SUV,2,edge awd,model/drive,2012-15deaths.pdf,5
+464,2012-15,2011,2014,Ford Edge 2WD,ford,edge,2014,suv,2WD,1,edge,SUV,3,edge fwd,model/drive,2012-15deaths.pdf,5
+465,2012-15,2011,2014,Ford Explorer 2WD,ford,explorer,2014,suv,2WD,1,explorer,SUV,2,explorer fwd,model/drive,2012-15deaths.pdf,5
+466,2012-15,2011,2014,Jeep Wrangler 4-door 4WD,jeep,wrangler 4-door,2014,suv,4WD,1,wrangler unlimited,SUV,2,wrangler unlimited 4wd,model/drive,2012-15deaths.pdf,5
+467,2012-15,2011,2014,GMC Terrain 4WD,gmc,terrain,2014,suv,4WD,1,terrain,SUV,4,terrain awd,model/drive,2012-15deaths.pdf,5
+468,2012-15,2011,2014,Chevrolet Equinox 2WD,chevrolet,equinox,2014,suv,2WD,1,equinox,SUV,4,equinox fwd,model/drive,2012-15deaths.pdf,5
+469,2012-15,2012,2014,Chevrolet Captiva Sport 2WD,chevrolet,captiva sport,2014,suv,2WD,0,,,0,,unmatched,2012-15deaths.pdf,5
+470,2012-15,2011,2014,Nissan Murano 2WD,nissan,murano,2014,suv,2WD,1,murano,SUV,1,murano fwd,model/drive,2012-15deaths.pdf,5
+471,2012-15,2011,2014,Ford Flex 2WD,ford,flex,2014,suv,2WD,1,flex,SUV,1,flex fwd,model/drive,2012-15deaths.pdf,5
+472,2012-15,2011,2014,GMC Terrain 2WD,gmc,terrain,2014,suv,2WD,1,terrain,SUV,4,terrain fwd,model/drive,2012-15deaths.pdf,5
+473,2012-15,2011,2014,Ford Expedition 2WD,ford,expedition,2014,suv,2WD,1,expedition,SUV,0,,unmatched,2012-15deaths.pdf,5
+474,2012-15,2011,2014,Chevrolet Tahoe 2WD,chevrolet,tahoe,2014,suv,2WD,1,tahoe,SUV,0,,unmatched,2012-15deaths.pdf,5
+475,2012-15,2011,2014,Buick Enclave 4WD,buick,enclave,2014,suv,4WD,1,enclave,SUV,1,enclave awd,model/drive,2012-15deaths.pdf,5
+476,2012-15,2011,2014,Dodge Durango 2WD,dodge,durango,2014,suv,2WD,1,durango,SUV,2,durango rwd,model/drive,2012-15deaths.pdf,5
+477,2012-15,2011,2014,Dodge Durango 4WD,dodge,durango,2014,suv,4WD,1,durango,SUV,2,durango awd,model/drive,2012-15deaths.pdf,5
+478,2012-15,2011,2014,GMC Acadia 2WD,gmc,acadia,2014,suv,2WD,1,acadia,SUV,1,acadia fwd,model/drive,2012-15deaths.pdf,5
+479,2012-15,2011,2014,Chevrolet Traverse 4WD,chevrolet,traverse,2014,suv,4WD,1,traverse,SUV,1,traverse awd,model/drive,2012-15deaths.pdf,5
+480,2012-15,2011,2014,GMC Acadia 4WD,gmc,acadia,2014,suv,4WD,1,acadia,SUV,1,acadia awd,model/drive,2012-15deaths.pdf,5
+481,2012-15,2011,2014,Ford Expedition 4WD,ford,expedition,2014,suv,4WD,1,expedition,SUV,0,,unmatched,2012-15deaths.pdf,5
+482,2012-15,2011,2014,GMC Yukon 4WD,gmc,yukon,2014,suv,4WD,1,yukon,SUV,0,,unmatched,2012-15deaths.pdf,5
+483,2012-15,2011,2014,Chevrolet Traverse 2WD,chevrolet,traverse,2014,suv,2WD,1,traverse,SUV,1,traverse fwd,model/drive,2012-15deaths.pdf,5
+484,2012-15,2011,2014,GMC Yukon 2WD,gmc,yukon,2014,suv,2WD,1,yukon,SUV,0,,unmatched,2012-15deaths.pdf,5
+485,2012-15,2011,2014,Buick Enclave 2WD,buick,enclave,2014,suv,2WD,1,enclave,SUV,1,enclave fwd,model/drive,2012-15deaths.pdf,5
+486,2012-15,2011,2014,Chevrolet Tahoe 4WD,chevrolet,tahoe,2014,suv,4WD,1,tahoe,SUV,0,,unmatched,2012-15deaths.pdf,5
+487,2012-15,2011,2014,Chevrolet Suburban 1500 2WD,chevrolet,suburban 1500,2014,suv,2WD,1,suburban 1500,SUV,0,,unmatched,2012-15deaths.pdf,5
+488,2012-15,2011,2014,GMC Yukon XL 1500 4WD,gmc,yukon xl 1500,2014,suv,4WD,1,yukon xl 1500,SUV,0,,unmatched,2012-15deaths.pdf,5
+489,2012-15,2011,2014,Chevrolet Suburban 1500 4WD,chevrolet,suburban 1500,2014,suv,4WD,1,suburban 1500,SUV,0,,unmatched,2012-15deaths.pdf,5
+490,2012-15,2011,2014,Lexus RX 350 2WD,lexus,rx 350,2014,luxury suv,2WD,1,rx350,SUV,1,rx 350,model/drive,2012-15deaths.pdf,5
+491,2012-15,2012,2014,Mercedes-Benz M-Class 4WD,mercedesbenz,m-class,2014,luxury suv,4WD,0,,,0,,unmatched,2012-15deaths.pdf,5
+492,2012-15,2011,2014,Lexus RX 350 4WD,lexus,rx 350,2014,luxury suv,4WD,1,rx350,SUV,2,rx 350 awd,model/drive,2012-15deaths.pdf,5
+493,2012-15,2011,2014,Audi Q5 4WD,audi,q5,2014,luxury suv,4WD,1,q5,SUV,3,q5,model/drive,2012-15deaths.pdf,5
+494,2012-15,2011,2014,Mercedes-Benz GLK-Class 4WD,mercedesbenz,glk-class,2014,luxury suv,4WD,0,,,0,,unmatched,2012-15deaths.pdf,5
+495,2012-15,2011,2014,BMW X3 4WD,bmw,x3,2014,luxury suv,4WD,0,,,0,,unmatched,2012-15deaths.pdf,5
+496,2012-15,2011,2014,Mercedes-Benz GLK-Class 2WD,mercedesbenz,glk-class,2014,luxury suv,2WD,0,,,0,,unmatched,2012-15deaths.pdf,5
+497,2012-15,2011,2014,Volvo XC60 4WD,volvo,xc60,2014,luxury suv,4WD,1,xc60,SUV,2,xc60 awd,model/drive,2012-15deaths.pdf,5
+498,2012-15,2011,2014,Lincoln MKX 4WD,lincoln,mkx,2014,luxury suv,4WD,1,mkx,SUV,1,mkx awd,model/drive,2012-15deaths.pdf,5
+499,2012-15,2011,2014,Cadillac SRX 2WD,cadillac,srx,2014,luxury suv,2WD,1,srx,SUV,1,srx 2wd,model/drive,2012-15deaths.pdf,5
+500,2012-15,2011,2014,Cadillac SRX 4WD,cadillac,srx,2014,luxury suv,4WD,1,srx,SUV,1,srx awd,model/drive,2012-15deaths.pdf,5
+501,2012-15,2011,2014,Lincoln MKX 2WD,lincoln,mkx,2014,luxury suv,2WD,1,mkx,SUV,1,mkx fwd,model/drive,2012-15deaths.pdf,5
+502,2012-15,2011,2014,Audi Q7 4WD,audi,q7,2014,luxury suv,4WD,1,q7,SUV,2,q7,model/drive,2012-15deaths.pdf,5
+503,2012-15,2011,2014,Lexus GX 460 4WD,lexus,gx 460,2014,luxury suv,4WD,1,gx460,SUV,1,gx 460,model/drive,2012-15deaths.pdf,5
+504,2012-15,2011,2014,Porsche Cayenne 4WD,porsche,cayenne,2014,luxury suv,4WD,0,,,2,cayenne,model/drive,2012-15deaths.pdf,5
+505,2012-15,2011,2014,Toyota Tacoma Double Cab long bed 4WD,toyota,tacoma double cab long bed,2014,pickup,4WD,1,tacoma,crew cab,3,tacoma 4wd,pickup cab proxy,2012-15deaths.pdf,5
+506,2012-15,2011,2014,Toyota Tacoma Double Cab short bed 2WD,toyota,tacoma double cab short bed,2014,pickup,2WD,1,tacoma,crew cab,4,tacoma 2wd,pickup cab proxy,2012-15deaths.pdf,5
+507,2012-15,2011,2014,Nissan Frontier Crew Cab short bed 4WD,nissan,frontier crew cab short bed,2014,pickup,4WD,1,frontier,crew cab,2,frontier 4wd,pickup cab proxy,2012-15deaths.pdf,5
+508,2012-15,2011,2014,Toyota Tacoma Access Cab 4WD,toyota,tacoma access cab,2014,pickup,4WD,1,tacoma,extended cab,3,tacoma 4wd,pickup cab proxy,2012-15deaths.pdf,5
+509,2012-15,2011,2014,Toyota Tacoma Double Cab short bed 4WD,toyota,tacoma double cab short bed,2014,pickup,4WD,1,tacoma,crew cab,3,tacoma 4wd,pickup cab proxy,2012-15deaths.pdf,5
+510,2012-15,2011,2014,Toyota Tacoma Access Cab 2WD,toyota,tacoma access cab,2014,pickup,2WD,1,tacoma,extended cab,4,tacoma 2wd,pickup cab proxy,2012-15deaths.pdf,5
+511,2012-15,2011,2014,Nissan Frontier Crew Cab short bed 2WD,nissan,frontier crew cab short bed,2014,pickup,2WD,1,frontier,crew cab,4,frontier 2wd,pickup cab proxy,2012-15deaths.pdf,5
+512,2012-15,2011,2014,Toyota Tundra Double Cab short bed 4WD,toyota,tundra double cab short bed,2014,pickup,4WD,1,tundra,extended cab,2,tundra 4wd,pickup cab proxy,2012-15deaths.pdf,5
+513,2012-15,2011,2014,Toyota Tundra Double Cab short bed 2WD,toyota,tundra double cab short bed,2014,pickup,2WD,1,tundra,extended cab,3,tundra 2wd,pickup cab proxy,2012-15deaths.pdf,5
+514,2012-15,2011,2014,Ford F-150 SuperCab 2WD,ford,f-150 supercab,2014,pickup,2WD,1,f-150 supercab,extended cab,0,,unmatched,2012-15deaths.pdf,5
+515,2012-15,2011,2014,Ford F-150 Regular Cab 2WD,ford,f-150 regular cab,2014,pickup,2WD,1,f-150 regular cab,regular cab,0,,unmatched,2012-15deaths.pdf,5
+516,2012-15,2011,2014,Ford F-150 SuperCrew 2WD,ford,f-150 supercrew,2014,pickup,2WD,1,f-150 super crew,crew cab,0,,unmatched,2012-15deaths.pdf,5
+517,2012-15,2011,2014,Ford F-150 SuperCrew 4WD,ford,f-150 supercrew,2014,pickup,4WD,1,f-150 super crew,crew cab,0,,unmatched,2012-15deaths.pdf,5
+518,2012-15,2011,2014,Toyota Tundra CrewMax 4WD,toyota,tundra crewmax,2014,pickup,4WD,1,tundra,crew cab,2,tundra 4wd,pickup cab proxy,2012-15deaths.pdf,5
+519,2012-15,2011,2014,Honda Ridgeline 4WD,honda,ridgeline,2014,pickup,4WD,1,ridgeline,crew cab,0,,unmatched,2012-15deaths.pdf,5
+520,2012-15,2014,2014,Chevrolet Silverado 1500 Double Cab 4WD,chevrolet,silverado 1500 double cab,2014,pickup,4WD,1,silverado 1500,extended cab,0,,unmatched,2012-15deaths.pdf,5
+521,2012-15,2011,2014,Ford F-150 SuperCab 4WD,ford,f-150 supercab,2014,pickup,4WD,1,f-150 supercab,extended cab,0,,unmatched,2012-15deaths.pdf,5
+522,2012-15,2011,2014,Toyota Tundra CrewMax 2WD,toyota,tundra crewmax,2014,pickup,2WD,1,tundra,crew cab,3,tundra 2wd,pickup cab proxy,2012-15deaths.pdf,5
+523,2012-15,2013,2014,Ram 1500 Quad Cab 2WD,ram,1500 quad cab,2014,pickup,2WD,1,1500,extended cab,5,1500 2wd,pickup cab proxy,2012-15deaths.pdf,5
+524,2012-15,2014,2014,Chevrolet Silverado 1500 Crew Cab 4WD,chevrolet,silverado 1500 crew cab,2014,pickup,4WD,1,silverado 1500,crew cab,0,,unmatched,2012-15deaths.pdf,5
+525,2012-15,2013,2014,Ram 1500 Quad Cab 4WD,ram,1500 quad cab,2014,pickup,4WD,1,1500,extended cab,5,1500 4wd,pickup cab proxy,2012-15deaths.pdf,5
+526,2012-15,2013,2014,Ram 1500 Crew Cab short bed 4WD,ram,1500 crew cab short bed,2014,pickup,4WD,1,1500,crew cab,5,1500 4wd,pickup cab proxy,2012-15deaths.pdf,5
+527,2012-15,2011,2014,Nissan Titan Crew Cab short bed 4WD,nissan,titan crew cab short bed,2014,pickup,4WD,1,titan,crew cab,2,titan 4wd,pickup cab proxy,2012-15deaths.pdf,5
+528,2012-15,2011,2014,Ford F-350 Crew Cab 4WD,ford,f-350 crew cab,2014,pickup,4WD,1,f-350 super crew,crew cab,0,,unmatched,2012-15deaths.pdf,5
+529,2012-15,2011,2014,GMC Sierra 2500 Crew Cab 4WD,gmc,sierra 2500 crew cab,2014,pickup,4WD,2,sierra 2500,crew cab,0,,unmatched,2012-15deaths.pdf,5
+530,2012-15,2011,2014,Ford F-250 SuperCab 4WD,ford,f-250 supercab,2014,pickup,4WD,1,f-250 supercab,extended cab,0,,unmatched,2012-15deaths.pdf,5
+531,2012-15,2011,2014,Chevrolet Silverado 3500 Crew Cab 4WD,chevrolet,silverado 3500 crew cab,2014,pickup,4WD,1,silverado 3500,crew cab,0,,unmatched,2012-15deaths.pdf,5
+532,2012-15,2011,2014,Chevrolet Silverado 2500 Crew Cab 4WD,chevrolet,silverado 2500 crew cab,2014,pickup,4WD,2,silverado 2500,crew cab,0,,unmatched,2012-15deaths.pdf,5
+533,2012-15,2011,2014,Ford F-250 Crew Cab 4WD,ford,f-250 crew cab,2014,pickup,4WD,1,f-250 super crew,crew cab,0,,unmatched,2012-15deaths.pdf,5
+534,2012-15,2013,2014,Ram 2500 Crew Cab short bed 4WD,ram,2500 crew cab short bed,2014,pickup,4WD,1,2500,crew cab,0,,unmatched,2012-15deaths.pdf,5
+535,2015-18,2014,2017,Mitsubishi Mirage hatchback,mitsubishi,mirage hatchback,2017,4-door car,,1,mirage,hatchback,2,mirage,body-compatible,2015-18deaths.pdf,4
+536,2015-18,2014,2017,Kia Rio,kia,rio,2017,4-door car,,1,rio,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+537,2015-18,2014,2017,Hyundai Accent,hyundai,accent,2017,4-door car,,1,accent,sedan,2,accent,body-compatible,2015-18deaths.pdf,4
+538,2015-18,2014,2017,Ford Fiesta,ford,fiesta,2017,4-door car,,1,fiesta,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+539,2015-18,2015,2017,Volkswagen Golf,volkswagen,golf,2017,4-door car,,1,golf,sedan,2,golf,body-compatible,2015-18deaths.pdf,4
+540,2015-18,2014,2017,Nissan Leaf,nissan,leaf,2017,4-door car,,0,,,1,leaf,body-compatible,2015-18deaths.pdf,4
+541,2015-18,2015,2017,Volkswagen GTI,volkswagen,gti,2017,4-door car,,0,,,2,gti,body-compatible,2015-18deaths.pdf,4
+542,2015-18,2014,2017,Nissan Juke 2WD,nissan,juke,2017,4-door car,2WD,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+543,2015-18,2014,2017,Acura ILX,acura,ilx,2017,4-door car,,1,ilx,sedan,1,ilx,body-compatible,2015-18deaths.pdf,4
+544,2015-18,2014,2017,Mazda 3 hatchback,mazda,3 hatchback,2017,4-door car,,1,mazda3,hatchback,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+545,2015-18,2014,2017,Mitsubishi Lancer 2WD,mitsubishi,lancer,2017,4-door car,2WD,1,lancer,sedan,2,lancer,body-compatible,2015-18deaths.pdf,4
+546,2015-18,2014,2017,Mazda 3 sedan,mazda,3 sedan,2017,4-door car,,1,mazda3,sedan,5,3 4-door,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+547,2015-18,2014,2017,Hyundai Elantra GT,hyundai,elantra gt,2017,4-door car,,1,elantra gt,hatchback,1,elantra gt,body-compatible,2015-18deaths.pdf,4
+548,2015-18,2016,2017,Honda Civic,honda,civic,2017,4-door car,,1,civic,sedan,4,civic 4dr,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+549,2015-18,2016,2017,Chevrolet Cruze,chevrolet,cruze,2017,4-door car,,2,cruze,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+550,2015-18,2017,2017,Toyota Corolla,toyota,corolla,2017,4-door car,,1,corolla,sedan,3,corolla,body-compatible,2015-18deaths.pdf,4
+551,2015-18,2015,2017,Subaru WRX,subaru,wrx,2017,4-door car,,1,wrx,sedan,3,wrx,body-compatible,2015-18deaths.pdf,4
+552,2015-18,2014,2017,Nissan Juke 4WD,nissan,juke,2017,4-door car,4WD,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+553,2015-18,2014,2017,Ford Focus,ford,focus,2017,4-door car,,1,focus,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+554,2015-18,2014,2017,Nissan Sentra,nissan,sentra,2017,4-door car,,1,sentra,sedan,4,sentra,body-compatible,2015-18deaths.pdf,4
+555,2015-18,2014,2017,Nissan Versa,nissan,versa,2017,4-door car,,1,versa,sedan,3,versa,body-compatible,2015-18deaths.pdf,4
+556,2015-18,2017,2017,Hyundai Elantra,hyundai,elantra,2017,4-door car,,2,elantra,sedan,5,elantra,body-compatible,2015-18deaths.pdf,4
+557,2015-18,2014,2017,Kia Forte,kia,forte,2017,4-door car,,1,forte,sedan,3,forte,body-compatible,2015-18deaths.pdf,4
+558,2015-18,2014,2017,Chevrolet Sonic,chevrolet,sonic,2017,4-door car,,1,sonic,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+559,2015-18,2015,2017,Subaru Legacy,subaru,legacy,2017,4-door car,,1,legacy,sedan,2,legacy awd,body-compatible,2015-18deaths.pdf,4
+560,2015-18,2014,2017,Ford Fusion plug-in hybrid,ford,fusion plug-in hybrid,2017,4-door car,,1,fusion energi,sedan,0,,unmatched,2015-18deaths.pdf,4
+561,2015-18,2014,2017,Ford Fusion 4WD,ford,fusion,2017,4-door car,4WD,1,fusion,sedan,2,fusion awd,body-compatible,2015-18deaths.pdf,4
+562,2015-18,2014,2017,Ford Fusion hybrid 2WD,ford,fusion hybrid,2017,4-door car,2WD,1,fusion hev,sedan,1,fusion hybrid fwd,body-compatible,2015-18deaths.pdf,4
+563,2015-18,2014,2017,Toyota Camry,toyota,camry,2017,4-door car,,1,camry,sedan,2,camry,body-compatible,2015-18deaths.pdf,4
+564,2015-18,2014,2017,Honda Accord,honda,accord,2017,4-door car,,1,accord,sedan,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+565,2015-18,2016,2017,Kia Optima,kia,optima,2017,4-door car,,1,optima,sedan,3,optima,body-compatible,2015-18deaths.pdf,4
+566,2015-18,2014,2017,Ford Fusion 2WD,ford,fusion,2017,4-door car,2WD,1,fusion,sedan,3,fusion fwd,body-compatible,2015-18deaths.pdf,4
+567,2015-18,2014,2017,Toyota Camry hybrid,toyota,camry hybrid,2017,4-door car,,1,camry hybrid,sedan,0,,unmatched,2015-18deaths.pdf,4
+568,2015-18,2014,2017,Mazda 6 2WD,mazda,6,2017,4-door car,2WD,1,mazda6,sedan,3,6,body-compatible,2015-18deaths.pdf,4
+569,2015-18,2015,2017,Hyundai Sonata,hyundai,sonata,2017,4-door car,,1,sonata,sedan,3,sonata,body-compatible,2015-18deaths.pdf,4
+570,2015-18,2015,2017,Chrysler 200 2WD,chrysler,200,2017,4-door car,2WD,1,200,sedan,3,200,body-compatible,2015-18deaths.pdf,4
+571,2015-18,2014,2017,Volkswagen Jetta,volkswagen,jetta,2017,4-door car,,1,jetta,sedan,5,jetta,body-compatible,2015-18deaths.pdf,4
+572,2015-18,2014,2017,Nissan Altima,nissan,altima,2017,4-door car,,1,altima,sedan,2,altima,body-compatible,2015-18deaths.pdf,4
+573,2015-18,2016,2017,Chevrolet Malibu,chevrolet,malibu,2017,4-door car,,1,malibu,sedan,2,malibu,body-compatible,2015-18deaths.pdf,4
+574,2015-18,2014,2017,Buick Verano,buick,verano,2017,4-door car,,1,verano,sedan,1,verano,body-compatible,2015-18deaths.pdf,4
+575,2015-18,2016,2017,Nissan Maxima,nissan,maxima,2017,4-door car,,1,maxima,sedan,1,maxima,body-compatible,2015-18deaths.pdf,4
+576,2015-18,2014,2017,Chrysler 300 4WD,chrysler,300,2017,4-door car,4WD,1,300,sedan,2,300 awd,body-compatible,2015-18deaths.pdf,4
+577,2015-18,2014,2017,Dodge Charger 4WD,dodge,charger,2017,4-door car,4WD,1,charger,sedan,2,charger awd,body-compatible,2015-18deaths.pdf,4
+578,2015-18,2014,2017,Chrysler 300 2WD,chrysler,300,2017,4-door car,2WD,1,300,sedan,3,300,body-compatible,2015-18deaths.pdf,4
+579,2015-18,2014,2017,Buick Regal 2WD,buick,regal,2017,4-door car,2WD,1,regal,sedan,2,regal,body-compatible,2015-18deaths.pdf,4
+580,2015-18,2014,2017,Chevrolet Impala,chevrolet,impala,2017,4-door car,,1,impala,sedan,3,impala,body-compatible,2015-18deaths.pdf,4
+581,2015-18,2014,2017,Dodge Charger Hemi 2WD,dodge,charger hemi,2017,4-door car,2WD,0,,,0,,unmatched,2015-18deaths.pdf,4
+582,2015-18,2014,2017,Dodge Charger 2WD,dodge,charger,2017,4-door car,2WD,1,charger,sedan,4,charger,body-compatible,2015-18deaths.pdf,4
+583,2015-18,2014,2017,MINI Cooper,mini,cooper,2017,2-door car,,0,,,0,,body-compatible,2015-18deaths.pdf,4
+584,2015-18,2014,2017,Fiat 500,fiat,500,2017,2-door car,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+585,2015-18,2014,2017,Volkswagen Beetle,volkswagen,beetle,2017,2-door car,,1,beetle,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+586,2015-18,2014,2017,Hyundai Veloster,hyundai,veloster,2017,2-door car,,0,,,4,veloster,body-compatible,2015-18deaths.pdf,4
+587,2015-18,2014,2017,Honda Accord,honda,accord,2017,2-door car,,1,accord,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+588,2015-18,2014,2017,Dodge Challenger 2WD,dodge,challenger,2017,2-door car,2WD,1,challenger,coupe,5,challenger,body-compatible,2015-18deaths.pdf,4
+589,2015-18,2015,2017,Ford Mustang coupe,ford,mustang coupe,2017,sports car,,1,mustang,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+590,2015-18,2014,2017,Chevrolet Corvette coupe,chevrolet,corvette coupe,2017,sports car,,1,corvette,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+591,2015-18,2015,2017,Ford Mustang GT coupe,ford,mustang gt coupe,2017,sports car,,0,,,0,,unmatched,2015-18deaths.pdf,4
+592,2015-18,2016,2017,Chevrolet Camaro coupe,chevrolet,camaro coupe,2017,sports car,,1,camaro,coupe,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+593,2015-18,2015,2017,Mercedes-Benz C-Class sedan 4WD,mercedesbenz,c-class sedan,2017,luxury car,4WD,1,c-class,sedan,0,,unmatched,2015-18deaths.pdf,4
+594,2015-18,2014,2017,Lexus CT 200h,lexus,ct 200h,2017,luxury car,,1,ct200h,hatchback,1,ct 200h,body-compatible,2015-18deaths.pdf,4
+595,2015-18,2015,2017,Acura TLX 2WD,acura,tlx,2017,luxury car,2WD,1,tlx,sedan,2,tlx fwd,body-compatible,2015-18deaths.pdf,4
+596,2015-18,2015,2017,Mercedes-Benz C-Class sedan 2WD,mercedesbenz,c-class sedan,2017,luxury car,2WD,1,c-class,sedan,0,,unmatched,2015-18deaths.pdf,4
+597,2015-18,2014,2017,Cadillac ATS 2WD,cadillac,ats,2017,luxury car,2WD,0,,,0,,ambiguous body,2015-18deaths.pdf,4
+598,2015-18,2014,2017,Infiniti Q50 4WD,infiniti,q50,2017,luxury car,4WD,1,q50,sedan,2,q50 awd,body-compatible,2015-18deaths.pdf,4
+599,2015-18,2014,2017,BMW 320i 2WD,bmw,320i,2017,luxury car,2WD,0,,,2,320i,model/drive,2015-18deaths.pdf,4
+600,2015-18,2014,2017,Lincoln MKZ 2WD,lincoln,mkz,2017,luxury car,2WD,1,mkz,sedan,2,mkz fwd,body-compatible,2015-18deaths.pdf,4
+601,2015-18,2014,2017,Infiniti Q50 2WD,infiniti,q50,2017,luxury car,2WD,1,q50,sedan,2,q50,body-compatible,2015-18deaths.pdf,4
+602,2015-18,2014,2017,Audi A6 4WD,audi,a6,2017,luxury car,4WD,1,a6,sedan,0,,unmatched,2015-18deaths.pdf,4
+603,2015-18,2014,2017,Cadillac XTS 2WD,cadillac,xts,2017,luxury car,2WD,1,xts,sedan,1,xts,body-compatible,2015-18deaths.pdf,4
+604,2015-18,2015,2017,Honda Fit,honda,fit,2017,station wagon,,1,fit,hatchback,3,fit,body-compatible,2015-18deaths.pdf,4
+605,2015-18,2014,2017,Ford Fiesta,ford,fiesta,2017,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+606,2015-18,2014,2017,Hyundai Accent,hyundai,accent,2017,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+607,2015-18,2014,2017,Subaru XV Crosstrek,subaru,xv crosstrek,2017,station wagon,,0,,,0,,unmatched,2015-18deaths.pdf,4
+608,2015-18,2014,2017,Toyota Prius v,toyota,prius v,2017,station wagon,,1,prius v,wagon,1,prius v,body-compatible,2015-18deaths.pdf,4
+609,2015-18,2014,2017,Fiat 500L,fiat,500l,2017,station wagon,,1,500l,hatchback,1,500 l,body-compatible,2015-18deaths.pdf,4
+610,2015-18,2014,2017,Ford C-Max hybrid,ford,c-max hybrid,2017,station wagon,,1,cmax hev,hatchback,1,c-max hybrid fwd,body-compatible,2015-18deaths.pdf,4
+611,2015-18,2014,2017,Ford Focus,ford,focus,2017,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+612,2015-18,2014,2017,Kia Soul,kia,soul,2017,station wagon,,0,,,3,soul,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+613,2015-18,2014,2017,Chevrolet Sonic,chevrolet,sonic,2017,station wagon,,0,,,0,,body-specific; ambiguous unlabeled rows excluded,2015-18deaths.pdf,4
+614,2015-18,2014,2017,Nissan Versa Note,nissan,versa note,2017,station wagon,,1,versa note,hatchback,0,,unmatched,2015-18deaths.pdf,4
+615,2015-18,2015,2017,Subaru Outback,subaru,outback,2017,station wagon,,1,outback,wagon,0,,body-compatible,2015-18deaths.pdf,4
+616,2015-18,2014,2017,Toyota Sienna 4WD,toyota,sienna,2017,minivan,4WD,1,sienna,van,1,sienna awd,body-specific,2015-18deaths.pdf,4
+617,2015-18,2014,2017,Honda Odyssey,honda,odyssey,2017,minivan,,1,odyssey,van,1,odyssey,body-specific,2015-18deaths.pdf,4
+618,2015-18,2014,2017,Toyota Sienna 2WD,toyota,sienna,2017,minivan,2WD,1,sienna,van,1,sienna 2wd,body-specific,2015-18deaths.pdf,4
+619,2015-18,2015,2017,Kia Sedona,kia,sedona,2017,minivan,,1,sedona,van,1,sedona,body-specific,2015-18deaths.pdf,4
+620,2015-18,2017,2017,Chrysler Pacifica,chrysler,pacifica,2017,minivan,,1,pacifica,van,2,pacifica,body-specific,2015-18deaths.pdf,4
+621,2015-18,2014,2017,Dodge Grand Caravan,dodge,grand caravan,2017,minivan,,1,grand caravan,van,2,grand caravan,body-specific,2015-18deaths.pdf,4
+622,2015-18,2014,2017,Mitsubishi Outlander 4WD,mitsubishi,outlander,2017,suv,4WD,1,outlander,SUV,2,outlander 4wd,model/drive,2015-18deaths.pdf,4
+623,2015-18,2016,2017,Honda HR-V 4WD,honda,hr-v,2017,suv,4WD,1,hr-v,SUV,1,hr-v awd,model/drive,2015-18deaths.pdf,4
+624,2015-18,2017,2017,Toyota RAV4 4WD,toyota,rav4,2017,suv,4WD,1,rav4,SUV,1,rav4 awd,model/drive,2015-18deaths.pdf,4
+625,2015-18,2014,2017,Nissan Rogue 4WD,nissan,rogue,2017,suv,4WD,1,rogue,SUV,1,rogue awd,model/drive,2015-18deaths.pdf,4
+626,2015-18,2015,2017,Jeep Renegade 2WD,jeep,renegade,2017,suv,2WD,1,renegade,SUV,2,renegade 2wd,model/drive,2015-18deaths.pdf,4
+627,2015-18,2014,2017,Subaru Forester,subaru,forester,2017,suv,,1,forester,SUV,3,forester awd,model/drive,2015-18deaths.pdf,4
+628,2015-18,2016,2017,Hyundai Tucson 4WD,hyundai,tucson,2017,suv,4WD,1,tucson,SUV,2,tucson awd,model/drive,2015-18deaths.pdf,4
+629,2015-18,2017,2017,Honda CR-V 2WD,honda,cr-v,2017,suv,2WD,1,cr-v,SUV,2,cr-v fwd,model/drive,2015-18deaths.pdf,4
+630,2015-18,2014,2017,Ford Escape 4WD,ford,escape,2017,suv,4WD,1,escape,SUV,2,escape awd,model/drive,2015-18deaths.pdf,4
+631,2015-18,2014,2017,Volkswagen Tiguan 2WD,volkswagen,tiguan,2017,suv,2WD,1,tiguan,SUV,1,tiguan,model/drive,2015-18deaths.pdf,4
+632,2015-18,2017,2017,Honda CR-V 4WD,honda,cr-v,2017,suv,4WD,1,cr-v,SUV,2,cr-v awd,model/drive,2015-18deaths.pdf,4
+633,2015-18,2015,2017,Jeep Renegade 4WD,jeep,renegade,2017,suv,4WD,1,renegade,SUV,2,renegade 4wd,model/drive,2015-18deaths.pdf,4
+634,2015-18,2017,2017,Toyota RAV4 2WD,toyota,rav4,2017,suv,2WD,1,rav4,SUV,1,rav4,model/drive,2015-18deaths.pdf,4
+635,2015-18,2014,2017,Volkswagen Tiguan 4WD,volkswagen,tiguan,2017,suv,4WD,1,tiguan,SUV,0,,unmatched,2015-18deaths.pdf,4
+636,2015-18,2014,2017,Ford Escape 2WD,ford,escape,2017,suv,2WD,1,escape,SUV,3,escape fwd,model/drive,2015-18deaths.pdf,4
+637,2015-18,2014,2017,Jeep Patriot 4WD,jeep,patriot,2017,suv,4WD,1,patriot,SUV,3,patriot 4wd,model/drive,2015-18deaths.pdf,4
+638,2015-18,2014,2017,Jeep Compass 4WD,jeep,compass,2017,suv,4WD,1,compass,SUV,3,compass 4wd,model/drive,2015-18deaths.pdf,4
+639,2015-18,2014,2017,Mitsubishi Outlander Sport 2WD,mitsubishi,outlander sport,2017,suv,2WD,1,outlander sport,SUV,3,outlander sport 2wd,model/drive,2015-18deaths.pdf,4
+640,2015-18,2015,2017,Chevrolet Trax 4WD,chevrolet,trax,2017,suv,4WD,1,trax,SUV,1,trax awd,model/drive,2015-18deaths.pdf,4
+641,2015-18,2014,2017,Jeep Wrangler 2-door 4WD,jeep,wrangler 2-door,2017,suv,4WD,1,wrangler,SUV,1,wrangler 4wd,model/drive,2015-18deaths.pdf,4
+642,2015-18,2016,2017,Honda HR-V 2WD,honda,hr-v,2017,suv,2WD,1,hr-v,SUV,2,hr-v fwd,model/drive,2015-18deaths.pdf,4
+643,2015-18,2014,2017,Nissan Rogue 2WD,nissan,rogue,2017,suv,2WD,1,rogue,SUV,1,rogue fwd,model/drive,2015-18deaths.pdf,4
+644,2015-18,2014,2017,Jeep Compass 2WD,jeep,compass,2017,suv,2WD,1,compass,SUV,4,compass fwd,model/drive,2015-18deaths.pdf,4
+645,2015-18,2014,2017,Mitsubishi Outlander 2WD,mitsubishi,outlander,2017,suv,2WD,1,outlander,SUV,1,outlander 2wd,model/drive,2015-18deaths.pdf,4
+646,2015-18,2014,2017,Jeep Patriot 2WD,jeep,patriot,2017,suv,2WD,1,patriot,SUV,4,patriot fwd,model/drive,2015-18deaths.pdf,4
+647,2015-18,2016,2017,Hyundai Tucson 2WD,hyundai,tucson,2017,suv,2WD,1,tucson,SUV,2,tucson fwd,model/drive,2015-18deaths.pdf,4
+648,2015-18,2014,2017,Mitsubishi Outlander Sport 4WD,mitsubishi,outlander sport,2017,suv,4WD,1,outlander sport,SUV,2,outlander sport 4wd,model/drive,2015-18deaths.pdf,4
+649,2015-18,2015,2017,Chevrolet Trax 2WD,chevrolet,trax,2017,suv,2WD,1,trax,SUV,1,trax,model/drive,2015-18deaths.pdf,4
+650,2015-18,2016,2017,Honda Pilot 4WD,honda,pilot,2017,suv,4WD,1,pilot,SUV,2,pilot awd,model/drive,2015-18deaths.pdf,5
+651,2015-18,2016,2017,Kia Sorento 4WD,kia,sorento,2017,suv,4WD,1,sorento,SUV,3,sorento awd,model/drive,2015-18deaths.pdf,5
+652,2015-18,2014,2017,Toyota 4Runner 4WD,toyota,4runner,2017,suv,4WD,1,4runner,SUV,2,4runner 4wd,model/drive,2015-18deaths.pdf,5
+653,2015-18,2017,2017,Toyota Highlander 4WD,toyota,highlander,2017,suv,4WD,1,highlander,SUV,2,highlander awd,model/drive,2015-18deaths.pdf,5
+654,2015-18,2016,2017,Ford Explorer 4WD,ford,explorer,2017,suv,4WD,1,explorer,SUV,3,explorer awd,model/drive,2015-18deaths.pdf,5
+655,2015-18,2014,2017,Hyundai Santa Fe 4WD,hyundai,santa fe,2017,suv,4WD,1,santa fe,SUV,1,santa fe awd,model/drive,2015-18deaths.pdf,5
+656,2015-18,2014,2017,Jeep Grand Cherokee 4WD,jeep,grand cherokee,2017,suv,4WD,1,grand cherokee,SUV,2,grand cherokee 4wd,model/drive,2015-18deaths.pdf,5
+657,2015-18,2014,2017,Hyundai Santa Fe 2WD,hyundai,santa fe,2017,suv,2WD,1,santa fe,SUV,1,santa fe fwd,model/drive,2015-18deaths.pdf,5
+658,2015-18,2016,2017,Honda Pilot 2WD,honda,pilot,2017,suv,2WD,1,pilot,SUV,2,pilot fwd,model/drive,2015-18deaths.pdf,5
+659,2015-18,2014,2017,Jeep Grand Cherokee 2WD,jeep,grand cherokee,2017,suv,2WD,1,grand cherokee,SUV,1,grand cherokee 2wd,model/drive,2015-18deaths.pdf,5
+660,2015-18,2014,2017,GMC Terrain 4WD,gmc,terrain,2017,suv,4WD,1,terrain,SUV,2,terrain awd,model/drive,2015-18deaths.pdf,5
+661,2015-18,2015,2017,Nissan Murano 4WD,nissan,murano,2017,suv,4WD,1,murano,SUV,1,murano awd,model/drive,2015-18deaths.pdf,5
+662,2015-18,2015,2017,Nissan Murano 2WD,nissan,murano,2017,suv,2WD,1,murano,SUV,1,murano fwd,model/drive,2015-18deaths.pdf,5
+663,2015-18,2014,2017,Nissan Pathfinder 4WD,nissan,pathfinder,2017,suv,4WD,1,pathfinder,SUV,1,pathfinder 4wd,model/drive,2015-18deaths.pdf,5
+664,2015-18,2015,2017,Ford Edge 4WD,ford,edge,2017,suv,4WD,1,edge,SUV,3,edge awd,model/drive,2015-18deaths.pdf,5
+665,2015-18,2014,2017,Jeep Cherokee 4WD,jeep,cherokee,2017,suv,4WD,1,cherokee,SUV,3,cherokee 4wd,model/drive,2015-18deaths.pdf,5
+666,2015-18,2015,2017,Ford Edge 2WD,ford,edge,2017,suv,2WD,1,edge,SUV,3,edge fwd,model/drive,2015-18deaths.pdf,5
+667,2015-18,2014,2017,Dodge Journey 4WD,dodge,journey,2017,suv,4WD,1,journey,SUV,1,journey awd,model/drive,2015-18deaths.pdf,5
+668,2015-18,2014,2017,Nissan Pathfinder 2WD,nissan,pathfinder,2017,suv,2WD,1,pathfinder,SUV,1,pathfinder 2wd,model/drive,2015-18deaths.pdf,5
+669,2015-18,2014,2017,Jeep Cherokee 2WD,jeep,cherokee,2017,suv,2WD,1,cherokee,SUV,3,cherokee fwd,model/drive,2015-18deaths.pdf,5
+670,2015-18,2014,2017,Chevrolet Equinox 4WD,chevrolet,equinox,2017,suv,4WD,1,equinox,SUV,3,equinox awd,model/drive,2015-18deaths.pdf,5
+671,2015-18,2014,2017,Jeep Wrangler 4-door 4WD,jeep,wrangler 4-door,2017,suv,4WD,1,wrangler unlimited,SUV,2,wrangler unlimited 4wd,model/drive,2015-18deaths.pdf,5
+672,2015-18,2016,2017,Kia Sorento 2WD,kia,sorento,2017,suv,2WD,1,sorento,SUV,3,sorento fwd,model/drive,2015-18deaths.pdf,5
+673,2015-18,2014,2017,GMC Terrain 2WD,gmc,terrain,2017,suv,2WD,1,terrain,SUV,3,terrain fwd,model/drive,2015-18deaths.pdf,5
+674,2015-18,2016,2017,Ford Explorer 2WD,ford,explorer,2017,suv,2WD,1,explorer,SUV,2,explorer fwd,model/drive,2015-18deaths.pdf,5
+675,2015-18,2014,2017,Toyota 4Runner 2WD,toyota,4runner,2017,suv,2WD,1,4runner,SUV,1,4runner 2wd,model/drive,2015-18deaths.pdf,5
+676,2015-18,2014,2017,Ford Flex 2WD,ford,flex,2017,suv,2WD,1,flex,SUV,1,flex fwd,model/drive,2015-18deaths.pdf,5
+677,2015-18,2014,2017,Hyundai Santa Fe Sport 4WD,hyundai,santa fe sport,2017,suv,4WD,1,santa fe sport,SUV,2,santa fe sport awd,model/drive,2015-18deaths.pdf,5
+678,2015-18,2014,2017,Chevrolet Equinox 2WD,chevrolet,equinox,2017,suv,2WD,1,equinox,SUV,3,equinox fwd,model/drive,2015-18deaths.pdf,5
+679,2015-18,2014,2017,Dodge Journey 2WD,dodge,journey,2017,suv,2WD,1,journey,SUV,2,journey,model/drive,2015-18deaths.pdf,5
+680,2015-18,2014,2017,Hyundai Santa Fe Sport 2WD,hyundai,santa fe sport,2017,suv,2WD,1,santa fe sport,SUV,2,santa fe sport fwd,model/drive,2015-18deaths.pdf,5
+681,2015-18,2014,2017,Dodge Durango 2WD,dodge,durango,2017,suv,2WD,1,durango,SUV,2,durango rwd,model/drive,2015-18deaths.pdf,5
+682,2015-18,2014,2017,Dodge Durango 4WD,dodge,durango,2017,suv,4WD,1,durango,SUV,2,durango awd,model/drive,2015-18deaths.pdf,5
+683,2015-18,2014,2017,Ford Expedition 4WD,ford,expedition,2017,suv,4WD,1,expedition,SUV,1,expedition 4wd,model/drive,2015-18deaths.pdf,5
+684,2015-18,2015,2017,Chevrolet Tahoe 4WD,chevrolet,tahoe,2017,suv,4WD,1,tahoe,SUV,0,,unmatched,2015-18deaths.pdf,5
+685,2015-18,2014,2017,Buick Enclave 2WD,buick,enclave,2017,suv,2WD,1,enclave,SUV,1,enclave fwd,model/drive,2015-18deaths.pdf,5
+686,2015-18,2014,2017,Buick Enclave 4WD,buick,enclave,2017,suv,4WD,1,enclave,SUV,1,enclave awd,model/drive,2015-18deaths.pdf,5
+687,2015-18,2015,2017,GMC Yukon 4WD,gmc,yukon,2017,suv,4WD,1,yukon,SUV,0,,unmatched,2015-18deaths.pdf,5
+688,2015-18,2014,2017,Chevrolet Traverse 2WD,chevrolet,traverse,2017,suv,2WD,1,traverse,SUV,1,traverse fwd,model/drive,2015-18deaths.pdf,5
+689,2015-18,2015,2017,Chevrolet Tahoe 2WD,chevrolet,tahoe,2017,suv,2WD,1,tahoe,SUV,0,,unmatched,2015-18deaths.pdf,5
+690,2015-18,2014,2017,Chevrolet Traverse 4WD,chevrolet,traverse,2017,suv,4WD,1,traverse,SUV,1,traverse awd,model/drive,2015-18deaths.pdf,5
+691,2015-18,2015,2017,GMC Yukon 2WD,gmc,yukon,2017,suv,2WD,1,yukon,SUV,0,,unmatched,2015-18deaths.pdf,5
+692,2015-18,2014,2017,Ford Expedition 2WD,ford,expedition,2017,suv,2WD,1,expedition,SUV,1,expedition 2wd,model/drive,2015-18deaths.pdf,5
+693,2015-18,2015,2017,GMC Yukon XL 1500 4WD,gmc,yukon xl 1500,2017,suv,4WD,1,yukon xl 1500,SUV,0,,unmatched,2015-18deaths.pdf,5
+694,2015-18,2015,2017,Chevrolet Suburban 1500 4WD,chevrolet,suburban 1500,2017,suv,4WD,1,suburban 1500,SUV,0,,unmatched,2015-18deaths.pdf,5
+695,2015-18,2014,2017,Ford Expedition EL 4WD,ford,expedition el,2017,suv,4WD,1,expedition el,SUV,1,expedition el 4wd,model/drive,2015-18deaths.pdf,5
+696,2015-18,2015,2017,Chevrolet Suburban 1500 2WD,chevrolet,suburban 1500,2017,suv,2WD,1,suburban 1500,SUV,0,,unmatched,2015-18deaths.pdf,5
+697,2015-18,2014,2017,Land Rover Range Rover Evoque 4WD,landrover,range rover evoque,2017,luxury suv,4WD,1,range rover evoque (convertible),SUV,2,range rover evoque | range rover evoque convertible,model/drive,2015-18deaths.pdf,5
+698,2015-18,2014,2017,Buick Encore 4WD,buick,encore,2017,luxury suv,4WD,1,encore,SUV,2,encore awd,model/drive,2015-18deaths.pdf,5
+699,2015-18,2014,2017,Buick Encore 2WD,buick,encore,2017,luxury suv,2WD,1,encore,SUV,2,encore,model/drive,2015-18deaths.pdf,5
+700,2015-18,2015,2017,Lexus NX 200t 4WD,lexus,nx 200t,2017,luxury suv,4WD,1,nx200t,SUV,1,nx 200t awd,model/drive,2015-18deaths.pdf,5
+701,2015-18,2014,2017,Infiniti QX60 2WD,infiniti,qx60,2017,luxury suv,2WD,1,qx60,SUV,1,qx60 fwd,model/drive,2015-18deaths.pdf,5
+702,2015-18,2014,2017,BMW X5 4WD,bmw,x5,2017,luxury suv,4WD,1,x5,SUV,0,,unmatched,2015-18deaths.pdf,5
+703,2015-18,2014,2017,Acura RDX 2WD,acura,rdx,2017,luxury suv,2WD,1,rdx,SUV,1,rdx fwd,model/drive,2015-18deaths.pdf,5
+704,2015-18,2014,2017,BMW X3 4WD,bmw,x3,2017,luxury suv,4WD,1,x3,SUV,0,,unmatched,2015-18deaths.pdf,5
+705,2015-18,2014,2017,Infiniti QX60 4WD,infiniti,qx60,2017,luxury suv,4WD,1,qx60,SUV,1,qx60 awd,model/drive,2015-18deaths.pdf,5
+706,2015-18,2014,2017,Audi Q5 4WD,audi,q5,2017,luxury suv,4WD,1,q5,SUV,2,q5,model/drive,2015-18deaths.pdf,5
+707,2015-18,2014,2017,Acura RDX 4WD,acura,rdx,2017,luxury suv,4WD,1,rdx,SUV,1,rdx awd,model/drive,2015-18deaths.pdf,5
+708,2015-18,2015,2017,Lexus NX 200t 2WD,lexus,nx 200t,2017,luxury suv,2WD,1,nx200t,SUV,1,nx 200t,model/drive,2015-18deaths.pdf,5
+709,2015-18,2014,2017,Volvo XC60 4WD,volvo,xc60,2017,luxury suv,4WD,1,xc60,SUV,2,xc60 awd,model/drive,2015-18deaths.pdf,5
+710,2015-18,2014,2017,Porsche Cayenne 4WD,porsche,cayenne,2017,luxury suv,4WD,1,cayenne,SUV,1,cayenne,model/drive,2015-18deaths.pdf,5
+711,2015-18,2014,2017,Lexus GX 460 4WD,lexus,gx 460,2017,luxury suv,4WD,1,gx460,SUV,1,gx 460,model/drive,2015-18deaths.pdf,5
+712,2015-18,2015,2017,Cadillac Escalade 4WD,cadillac,escalade,2017,luxury suv,4WD,1,escalade,SUV,1,escalade 4wd,model/drive,2015-18deaths.pdf,5
+713,2015-18,2014,2017,Land Rover Range Rover 4WD,landrover,range rover,2017,luxury suv,4WD,0,,,3,range rover,model/drive,2015-18deaths.pdf,5
+714,2015-18,2015,2017,GMC Canyon Crew Cab 4WD,gmc,canyon crew cab,2017,pickup,4WD,1,canyon,crew cab,3,canyon 4wd,pickup cab proxy,2015-18deaths.pdf,5
+715,2015-18,2015,2017,Chevrolet Colorado Ext. Cab 2WD,chevrolet,colorado ext. cab,2017,pickup,2WD,1,colorado,extended cab,4,colorado 2wd,pickup cab proxy,2015-18deaths.pdf,5
+716,2015-18,2015,2017,Chevrolet Colorado Crew Cab 2WD,chevrolet,colorado crew cab,2017,pickup,2WD,1,colorado,crew cab,4,colorado 2wd,pickup cab proxy,2015-18deaths.pdf,5
+717,2015-18,2014,2017,Nissan Frontier Crew Cab short bed 4WD,nissan,frontier crew cab short bed,2017,pickup,4WD,1,frontier,crew cab,2,frontier 4wd,pickup cab proxy,2015-18deaths.pdf,5
+718,2015-18,2016,2017,Toyota Tacoma Double Cab short bed 4WD,toyota,tacoma double cab short bed,2017,pickup,4WD,1,tacoma,crew cab,4,tacoma 4wd,pickup cab proxy,2015-18deaths.pdf,5
+719,2015-18,2016,2017,Toyota Tacoma Double Cab short bed 2WD,toyota,tacoma double cab short bed,2017,pickup,2WD,1,tacoma,crew cab,2,tacoma 2wd,pickup cab proxy,2015-18deaths.pdf,5
+720,2015-18,2015,2017,Chevrolet Colorado Crew Cab 4WD,chevrolet,colorado crew cab,2017,pickup,4WD,1,colorado,crew cab,3,colorado 4wd,pickup cab proxy,2015-18deaths.pdf,5
+721,2015-18,2014,2017,Nissan Frontier King Cab 2WD,nissan,frontier king cab,2017,pickup,2WD,1,frontier,extended cab,4,frontier 2wd,pickup cab proxy,2015-18deaths.pdf,5
+722,2015-18,2014,2017,Nissan Frontier Crew Cab short bed 2WD,nissan,frontier crew cab short bed,2017,pickup,2WD,1,frontier,crew cab,4,frontier 2wd,pickup cab proxy,2015-18deaths.pdf,5
+723,2015-18,2014,2017,Toyota Tundra Crew Max 4WD,toyota,tundra crew max,2017,pickup,4WD,1,tundra,crew cab,2,tundra 4wd,pickup cab proxy,2015-18deaths.pdf,5
+724,2015-18,2015,2017,Ford F-150 Supercab 4WD,ford,f-150 supercab,2017,pickup,4WD,1,f-150 supercab,extended cab,0,,unmatched,2015-18deaths.pdf,5
+725,2015-18,2014,2017,Toyota Tundra Double Cab short bed 4WD,toyota,tundra double cab short bed,2017,pickup,4WD,1,tundra,extended cab,2,tundra 4wd,pickup cab proxy,2015-18deaths.pdf,5
+726,2015-18,2014,2017,Ram 1500 Crew Cab long bed 4WD,ram,1500 crew cab long bed,2017,pickup,4WD,1,1500,crew cab,4,1500 4wd,pickup cab proxy,2015-18deaths.pdf,5
+727,2015-18,2014,2017,Toyota Tundra Double Cab short bed 2WD,toyota,tundra double cab short bed,2017,pickup,2WD,1,tundra,extended cab,2,tundra 2wd,pickup cab proxy,2015-18deaths.pdf,5
+728,2015-18,2014,2017,GMC Sierra 1500 Ext. Cab 4WD,gmc,sierra 1500 ext. cab,2017,pickup,4WD,1,sierra 1500,extended cab,0,,unmatched,2015-18deaths.pdf,5
+729,2015-18,2015,2017,Ford F-150 Supercab 2WD,ford,f-150 supercab,2017,pickup,2WD,1,f-150 supercab,extended cab,0,,unmatched,2015-18deaths.pdf,5
+730,2015-18,2014,2017,Chevrolet Silverado 1500 Ext. Cab 4WD,chevrolet,silverado 1500 ext. cab,2017,pickup,4WD,1,silverado 1500,extended cab,0,,unmatched,2015-18deaths.pdf,5
+731,2015-18,2015,2017,Ford F-150 Crew Cab 4WD,ford,f-150 crew cab,2017,pickup,4WD,1,f-150 crew cab,crew cab,0,,unmatched,2015-18deaths.pdf,5
+732,2015-18,2014,2017,Chevrolet Silverado 1500 Crew Cab 4WD,chevrolet,silverado 1500 crew cab,2017,pickup,4WD,1,silverado 1500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+733,2015-18,2014,2017,GMC Sierra 1500 Ext. Cab 2WD,gmc,sierra 1500 ext. cab,2017,pickup,2WD,1,sierra 1500,extended cab,0,,unmatched,2015-18deaths.pdf,5
+734,2015-18,2014,2017,GMC Sierra 1500 Crew Cab 4WD,gmc,sierra 1500 crew cab,2017,pickup,4WD,1,sierra 1500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+735,2015-18,2014,2017,Ram 1500 Quad Cab 4WD,ram,1500 quad cab,2017,pickup,4WD,1,1500,extended cab,4,1500 4wd,pickup cab proxy,2015-18deaths.pdf,5
+736,2015-18,2015,2017,Ford F-150 Crew Cab 2WD,ford,f-150 crew cab,2017,pickup,2WD,1,f-150 crew cab,crew cab,0,,unmatched,2015-18deaths.pdf,5
+737,2015-18,2014,2017,Chevrolet Silverado 1500 2WD,chevrolet,silverado 1500,2017,pickup,2WD,3,silverado 1500,crew cab | extended cab | regular cab,0,,unmatched,2015-18deaths.pdf,5
+738,2015-18,2014,2017,Toyota Tundra Crew Max 2WD,toyota,tundra crew max,2017,pickup,2WD,1,tundra,crew cab,2,tundra 2wd,pickup cab proxy,2015-18deaths.pdf,5
+739,2015-18,2014,2017,Chevrolet Silverado 1500 Ext. Cab 2WD,chevrolet,silverado 1500 ext. cab,2017,pickup,2WD,1,silverado 1500,extended cab,0,,unmatched,2015-18deaths.pdf,5
+740,2015-18,2014,2017,Ram 1500 Crew Cab short bed 2WD,ram,1500 crew cab short bed,2017,pickup,2WD,1,1500,crew cab,3,1500 2wd,pickup cab proxy,2015-18deaths.pdf,5
+741,2015-18,2014,2017,Ram 1500 Crew Cab short bed 4WD,ram,1500 crew cab short bed,2017,pickup,4WD,1,1500,crew cab,4,1500 4wd,pickup cab proxy,2015-18deaths.pdf,5
+742,2015-18,2014,2017,Ram 1500 Quad Cab 2WD,ram,1500 quad cab,2017,pickup,2WD,1,1500,extended cab,3,1500 2wd,pickup cab proxy,2015-18deaths.pdf,5
+743,2015-18,2015,2017,Ford F-150 2WD,ford,f-150,2017,pickup,2WD,3,f-150 crew cab | f-150 regular cab | f-150 supercab,crew cab | extended cab | regular cab,0,,unmatched,2015-18deaths.pdf,5
+744,2015-18,2014,2017,Ram 1500 short bed 2WD,ram,1500 short bed,2017,pickup,2WD,3,1500,crew cab | extended cab | regular cab,3,1500 2wd,model-level pickup,2015-18deaths.pdf,5
+745,2015-18,2014,2017,GMC Sierra 1500 Crew Cab 2WD,gmc,sierra 1500 crew cab,2017,pickup,2WD,1,sierra 1500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+746,2015-18,2014,2017,Chevrolet Silverado 1500 4WD,chevrolet,silverado 1500,2017,pickup,4WD,3,silverado 1500,crew cab | extended cab | regular cab,0,,unmatched,2015-18deaths.pdf,5
+747,2015-18,2014,2017,Chevrolet Silverado 1500 Crew Cab 2WD,chevrolet,silverado 1500 crew cab,2017,pickup,2WD,1,silverado 1500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+748,2015-18,2015,2017,Chevrolet Silverado 2500 Ext. Cab 4WD,chevrolet,silverado 2500 ext. cab,2017,pickup,4WD,1,silverado 2500,extended cab,0,,unmatched,2015-18deaths.pdf,5
+749,2015-18,2015,2017,Chevrolet Silverado 3500 Crew Cab 4WD,chevrolet,silverado 3500 crew cab,2017,pickup,4WD,1,silverado 3500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+750,2015-18,2015,2017,Chevrolet Silverado 2500 Crew Cab 4WD,chevrolet,silverado 2500 crew cab,2017,pickup,4WD,1,silverado 2500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+751,2015-18,2015,2017,GMC Sierra 2500 Crew Cab 4WD,gmc,sierra 2500 crew cab,2017,pickup,4WD,1,sierra 2500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+752,2015-18,2017,2017,Ford F250 Crew Cab 4WD,ford,f250 crew cab,2017,pickup,4WD,1,f-250 crew cab,crew cab,0,,unmatched,2015-18deaths.pdf,5
+753,2015-18,2014,2017,Ram 2500 Crew Cab short bed 4WD,ram,2500 crew cab short bed,2017,pickup,4WD,1,2500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+754,2015-18,2014,2017,Ram 3500 Crew Cab long bed 4WD,ram,3500 crew cab long bed,2017,pickup,4WD,0,,,0,,unmatched,2015-18deaths.pdf,5
+755,2015-18,2014,2017,Ram 2500 Mega Cab 4WD,ram,2500 mega cab,2017,pickup,4WD,1,2500,crew cab,0,,unmatched,2015-18deaths.pdf,5
+756,2015-18,2014,2017,Ram 2500 Crew Cab long bed 4WD,ram,2500 crew cab long bed,2017,pickup,4WD,1,2500,crew cab,0,,unmatched,2015-18deaths.pdf,5

@@ -1,0 +1,757 @@
+make,model,model_year,vehicle_class,vehicle_size,body_style,drivetrain,curb_weight_lbs,static_stability_factor,overall_stars,frontal_stars,side_stars,rollover_stars,blind_spot_detection,adaptive_cruise_control,forward_collision_warning,lane_departure_warning,crash_imminent_braking,electronic_stability_control,overall_death_rate,multi_vehicle_death_rate,single_vehicle_death_rate,rollover_death_rate,registered_vehicle_years,city_mpg,highway_mpg,combined_mpg,fuel_type
+toyota,yaris,2008,4-door car,mini,sedan,FWD,,,,,,,,,,,,unavailable,65,47,18,7,240623,29.0,35.5,31.5,regular
+hyundai,accent,2008,4-door car,mini,sedan,FWD,,,,,,,,,,,,unavailable,70,42,28,14,117875,,,,
+kia,rio,2008,4-door car,mini,sedan,FWD,,,,,,,,,,,,unavailable,89,64,25,10,161985,,,,
+chevrolet,aveo,2008,4-door car,mini,sedan,FWD,,,,,,,,,,,,unavailable,119,60,60,33,114817,,,,
+toyota,prius,2008,4-door car,small,sedan,FWD,,,,,,,,,,,,optional,52,40,12,5,479386,48.0,45.0,46.0,regular
+mazda,3,2008,4-door car,small,sedan,FWD,,,,,,,,,,,,optional,52,22,29,13,670984,,,,
+honda,civic hybrid,2008,4-door car,small,sedan,FWD,2749.0,,,,,,,,,,,unavailable,53,42,12,6,186527,40.0,45.0,42.0,regular
+honda,civic,2008,4-door car,small,sedan,FWD,2749.0,,,,,,,,,,,mixed,55,33,21,5,1153249,,,,
+ford,focus,2008,4-door car,small,sedan,FWD,,,,,,,,,,,,unavailable,60,49,11,5,148431,,,,
+suzuki,forenza,2008,4-door car,small,sedan,FWD,2801.0,,,,,,,,,,,unavailable,62,36,26,13,290549,,,,
+nissan,sentra,2008,4-door car,small,sedan,FWD,,,,,,,,,,,,unavailable,65,23,42,13,296907,24.0,30.5,26.5,premium | regular
+toyota,corolla,2008,4-door car,small,sedan,FWD,,,,,,,,,,,,optional,66,46,20,10,3026580,27.0,36.0,30.0,regular
+hyundai,elantra,2008,4-door car,small,sedan,FWD,,,,,,,,,,,,optional,80,59,21,10,268744,24.5,33.0,27.5,regular
+kia,spectra,2008,4-door car,small,sedan,FWD,,,,,,,,,,,,unavailable,87,49,38,20,502861,,,,
+nissan,versa,2008,4-door car,small,sedan,FWD,2704.0,,,,,,,,,,,unavailable,96,36,60,30,168017,26.0,32.0,28.0,regular
+chevrolet,cobalt,2008,4-door car,small,sedan,FWD,2824.0,,,,,,,,,,,optional,117,63,54,23,1128364,,,,
+honda,accord,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,standard,19,11,8,4,326845,,,,
+ford,fusion,2008,4-door car,midsize,sedan,AWD/FWD,,1.5,,,,5.0,,,,,,unavailable,23,8,16,0,128494,19.0,27.0,22.0,regular
+acura,tsx,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,standard,23,4,19,12,324601,19.5,28.0,22.5,premium
+volkswagen,jetta,2008,4-door car,midsize,sedan,FWD,3248.0,,,,,,,,,,,mixed,27,14,14,9,796450,21.0,29.0,24.0,premium | regular
+hyundai,sonata,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,standard,27,18,9,1,834623,21.0,30.0,24.0,regular
+toyota,camry hybrid,2008,4-door car,midsize,sedan,FWD,3214.0,,,,,,,,,,,standard,36,22,14,7,164364,33.0,34.0,34.0,regular
+dodge,avenger,2008,4-door car,midsize,sedan,FWD,,1.37,,,,4.0,,,,,,optional,45,26,19,0,130254,19.0,27.0,22.0,gasoline or e85 | regular
+toyota,camry,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,optional,46,31,15,8,1306055,20.0,29.5,23.5,regular
+saturn,aura,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,optional,46,46,0,0,185079,18.0,29.0,22.0,regular
+mazda,6,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,unavailable,60,48,12,0,134201,,,,
+kia,optima,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,optional,61,26,35,22,211032,20.5,29.5,24.0,regular
+pontiac,g6,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,optional,65,39,26,9,385833,,,,
+chevrolet,malibu,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,optional,67,42,25,0,125488,20.0,29.5,23.5,regular
+nissan,altima,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,optional,70,42,28,12,621441,,,,
+chrysler,sebring,2008,4-door car,midsize,sedan,AWD/FWD,,,,,,,,,,,,optional,76,30,46,15,201150,,,,
+nissan,maxima,2008,4-door car,midsize,sedan,FWD,,,,,,,,,,,,optional,82,36,46,20,638139,19.0,25.0,21.0,premium
+mitsubishi,galant,2008,4-door car,midsize,sedan,FWD,3441.0,,,,,,,,,,,unavailable,82,16,66,29,250916,18.5,26.0,21.5,premium | regular
+subaru,legacy,2008,4-door car,midsize,sedan,AWD,3307.0,1.42,,,,4.0,,,,,,optional,83,38,45,6,143867,18.5,24.0,20.5,premium | regular
+chevrolet,malibu/malibu classic,2008,4-door car,midsize,sedan,,,,,,,,,,,,,,99,67,32,28,237026,,,,
+chrysler,300 hemi,2008,4-door car,large,sedan,,,,,,,,,,,,,,35,15,21,6,484778,,,,
+hyundai,azera,2008,4-door car,large,sedan,FWD,,,,,,,,,,,,standard,35,9,26,9,125175,17.5,26.0,20.5,regular
+chrysler,300,2008,4-door car,large,sedan,AWD/RWD,,,,,,4.0,,,,,,optional,38,15,23,11,1009445,15.0,22.0,18.0,regular
+toyota,avalon,2008,4-door car,large,sedan,FWD,,,,,,,,,,,,optional,47,27,20,9,723040,19.0,28.0,22.0,regular
+dodge,charger,2008,4-door car,large,sedan,AWD/RWD,3710.0,1.41,,,,4.0,,,,,,optional,51,19,32,7,474409,15.0,23.0,18.0,premium | regular
+pontiac,grand prix,2008,4-door car,large,sedan,FWD,,,,,,,,,,,,optional,59,40,19,12,959166,17.0,26.5,20.0,premium | regular
+dodge,charger hemi,2008,4-door car,large,sedan,,,,,,,,,,,,,,62,20,43,12,230078,,,,
+chevrolet,impala,2008,4-door car,large,sedan,FWD,3562.0,,,,,,,,,,,optional,65,35,29,13,1621410,18.0,28.5,21.5,gasoline or e85 | premium | regular
+buick,lacrosse,2008,4-door car,large,sedan,FWD,3556.0,,,,,,,,,,,optional,76,37,39,11,370868,,,,
+buick,lucerne,2008,4-door car,large,sedan,FWD,,,,,,,,,,optional,,optional,77,54,23,6,485267,15.0,23.0,18.0,regular
+ford,crown victoria,2008,4-door car,very large,sedan,RWD,4157.0,,,,,,,,,,,unavailable,33,20,13,5,466892,,,,
+mercury,grand marquis,2008,4-door car,very large,sedan,RWD,4157.0,,,,,,,,,,,unavailable,57,37,20,3,536965,,,,
+toyota,yaris,2008,2-door car,mini,coupe,,,,,,,,,,,,,,79,46,33,7,132721,,,,
+honda,civic,2008,2-door car,small,coupe,FWD,,,,,,,,,,,,optional,64,34,30,15,491322,,,,
+hyundai,tiburon,2008,2-door car,small,coupe,FWD,,,,,,,,,,,,optional,96,33,63,22,165081,18.5,25.5,21.0,regular
+toyota,camry solara convertible,2008,2-door car,midsize,convertible,FWD,,,,,,,,,,,,,27,21,7,0,192085,19.5,29.0,23.0,regular
+mitsubishi,eclipse,2008,2-door car,midsize,coupe,FWD,,,,,,,,,,,,optional,82,31,51,46,151399,18.5,25.5,21.0,premium | regular
+mazda,miata mx-5,2008,sports car,mini,,,,,,,,,,,,,,,83,62,21,21,101952,,,,
+mercedesbenz,slk-class,2008,sports car,small,convertible,RWD,,,,,,,,,,,,standard,47,47,0,0,101150,,,,
+pontiac,solstice convertible,2008,sports car,small,convertible,RWD,,,,,,,,,,,,optional,63,9,54,36,107662,19.0,25.5,21.0,premium
+chevrolet,corvette 2-door,2008,sports car,midsize,coupe,RWD,,,,,,,,,,,,standard,69,27,41,37,196623,,,,
+nissan,350z 2-door,2008,sports car,midsize,coupe,2WD,,,,,,,,,,,,optional,143,53,90,63,150467,17.5,24.5,20.0,premium
+saab,9-3 4-door,2008,luxury car,midsize,sedan,FWD,,1.36,,,,4.0,,,,,,standard,16,8,8,8,160496,,,,
+acura,3.2 tl,2008,luxury car,midsize,,,,,,,,,,,,,,,21,13,8,0,667804,,,,
+audi,a4 4-door,2008,luxury car,midsize,sedan,4WD,,,,,,,,,,,,,28,21,7,0,189290,,,,
+lexus,es 350,2008,luxury car,midsize,sedan,FWD,,,,,,,,,optional,,,standard,32,14,18,0,316267,19.0,27.0,22.0,premium
+mercedesbenz,clk-class convertible,2008,luxury car,midsize,convertible,RWD,,,,,,,,,,,,standard,33,20,13,7,112275,,,,
+lexus,is 250 4-door,2008,luxury car,midsize,sedan,,,,,,,,,,,,,,33,24,8,0,150891,20.0,26.0,22.0,premium
+bmw,3 series 4-door,2008,luxury car,midsize,sedan,AWD/RWD,3362.0,1.44,,,,4.0,,,,,,standard,63,31,31,16,172597,,,,
+lincoln,zephyr/mkz,2008,luxury car,midsize,,,,,,,,,,,,,,,72,36,36,22,156731,,,,
+audi,a6 4-door,2008,luxury car,large,sedan,4WD,,,,,,,,,,,,,0,0,0,0,130298,,,,
+mercedesbenz,e-class 4-door,2008,luxury car,large,sedan,4WD,,,,,,,,,,,,,0,0,0,0,130696,,,,
+mercedesbenz,e-class 4-door,2008,luxury car,large,sedan,AWD/RWD,3731.0,1.45,,,,5.0,,,optional,,,standard,12,12,0,0,340356,,,,
+acura,rl,2008,luxury car,large,sedan,AWD,,1.47,,,,5.0,,,optional,,,standard,21,10,10,0,134719,16.0,24.0,19.0,premium
+cadillac,sts v6,2008,luxury car,large,,,,,,,,,,,,,,,38,13,25,13,183357,,,,
+bmw,7 series,2008,luxury car,very large,sedan,RWD,,,,,,,,,,,,standard,30,30,0,0,128483,,,,
+lincoln,town car,2008,luxury car,very large,sedan,RWD,,,,,,,,,,,,unavailable,54,28,26,8,357895,15.0,22.5,18.0,gasoline or e85 | regular
+chevrolet,aveo,2008,station wagon,mini,wagon,,,,,,,,,,,,,,58,35,23,0,137928,,,,
+honda,fit,2008,station wagon,mini,wagon,FWD,,,,,,,,,,,,,63,26,37,26,203929,27.0,34.0,30.0,regular
+dodge,caliber,2008,station wagon,small,wagon,,,,,,,,,,,,,,39,21,18,14,373770,22.0,27.0,23.5,regular
+toyota,matrix,2008,station wagon,small,wagon,FWD,,,,,,,,,,,,,54,33,20,10,471023,25.5,32.0,28.0,regular
+pontiac,vibe,2008,station wagon,small,wagon,FWD,,,,,,,,,,,,,61,48,13,8,464275,25.5,32.0,28.0,regular
+chevrolet,hhr,2008,station wagon,small,wagon,,,,,,,,,,,,,,73,41,32,20,547912,,,,
+kia,spectra,2008,station wagon,small,wagon,,,,,,,,,,,,,,102,63,39,24,109620,,,,
+subaru,outback,2008,station wagon,midsize,wagon,,,,,,,,,,,,,,40,17,23,17,591439,,,,
+mazda,5,2008,station wagon,midsize,wagon,,,,,,,,,,,,,,67,27,40,40,103072,,,,
+dodge,magnum,2008,station wagon,large,wagon,,,,,,,,,,,,,,40,30,9,0,302443,,,,
+dodge,magnum hemi,2008,station wagon,large,wagon,,,,,,,,,,,,,,66,27,40,20,117156,,,,
+toyota,sienna,2008,minivan,very large,van,,,,,,,,,,,,,,0,0,0,0,103030,16.5,22.0,18.5,regular
+kia,sedona,2008,minivan,very large,van,FWD,4566.0,,,,,,,,,,,standard,16,10,5,0,226792,16.0,23.0,18.0,regular
+honda,odyssey,2008,minivan,very large,van,FWD,,,,,,,,,,,,,17,12,5,3,1587331,16.5,24.0,19.0,regular
+pontiac,montana sv6,2008,minivan,very large,van,,,,,,,,,,,,,,28,19,9,0,105914,,,,
+chrysler,town & country,2008,minivan,very large,van,,,,,,,,,,,,,,28,9,19,0,138882,,,,
+chevrolet,uplander,2008,minivan,very large,van,FWD,,,,,,,,,,,,,51,51,0,0,117755,16.0,23.0,19.0,gasoline or e85 | regular
+nissan,quest,2008,minivan,very large,van,FWD,,,,,,,,,,,,,58,29,29,10,280057,16.0,24.0,19.0,premium
+dodge,grand caravan,2008,minivan,very large,van,,,,,,,,,,,,,,63,63,0,0,131720,,,,
+honda,cr-v,2008,suv,small,SUV,4WD,,,,,,,,,,,,,7,4,4,0,381995,20.0,26.0,22.0,regular
+jeep,wrangler 2-door,2008,suv,small,SUV,4WD,,,,,,,,,,,,,20,10,10,5,156747,15.0,19.0,16.5,regular
+toyota,rav4,2008,suv,small,SUV,4WD,,,,,,,,,,,,,33,14,19,0,274031,19.5,25.5,21.5,regular
+kia,sportage,2008,suv,small,SUV,4WD,,,,,,,,,,,,,41,10,31,21,111881,18.0,22.5,20.0,regular
+subaru,forester,2008,suv,small,SUV,4WD,,,,,,,,,,,,,45,23,23,8,428930,19.5,25.5,21.5,premium | regular
+hyundai,tucson,2008,suv,small,SUV,4WD,,,,,,,,,,,,,46,15,31,15,146206,18.0,23.5,20.0,regular
+ford,edge,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,0,0,0,0,137396,15.0,22.0,18.0,regular
+jeep,grand cherokee,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,11,0,11,5,220974,14.0,19.0,15.0,diesel | gasoline or e85 | premium | regular
+acura,mdx,2008,suv,midsize,SUV,4WD,,1.3,,,,4.0,,,,,,standard,11,0,11,11,144067,15.0,20.0,17.0,premium
+lexus,rx 400h,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,12,12,0,0,122154,26.0,24.0,25.0,premium
+mercedesbenz,m-class,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,14,14,0,0,209041,,,,
+jeep,wrangler,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,17,0,17,0,110521,,,,
+honda,pilot,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,20,20,0,0,439432,15.0,20.0,17.0,regular
+bmw,x3,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,standard,24,12,12,12,255826,,,,
+lexus,rx 350,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,25,12,12,0,132859,17.0,22.0,19.0,premium
+dodge,nitro,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,26,9,18,18,113586,15.0,21.0,17.0,regular
+nissan,xterra,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,27,14,14,7,139394,15.0,20.0,16.5,regular
+volvo,xc90,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,28,21,7,0,232507,13.5,19.5,15.5,premium
+nissan,pathfinder,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,31,16,16,8,341596,13.0,19.0,15.0,premium
+mazda,cx-7,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,32,32,0,0,120347,16.0,22.0,18.0,premium
+infiniti,fx35,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,46,31,15,0,113394,15.0,20.0,17.0,premium
+subaru,b9 tribeca,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,62,31,31,15,101149,,,,
+cadillac,srx,2008,suv,midsize,SUV,4WD,,,,,,,,,,,,,63,19,44,25,196621,13.5,21.0,16.0,premium | regular
+nissan,armada,2008,suv,large,SUV,4WD,,,,,,,,,,,,,0,0,0,0,107423,12.0,17.0,14.0,gasoline or e85 | regular
+landrover,lr3,2008,suv,large,SUV,4WD,,,,,,,,,,,,standard,0,0,0,0,144159,12.0,17.0,14.0,regular
+landrover,range rover sport,2008,suv,large,SUV,4WD,,,,,,,,,,,,standard,0,0,0,0,112675,12.0,18.0,14.5,regular
+lexus,gx 470,2008,suv,large,SUV,4WD,,,,,,,,,,,,standard,13,13,0,0,224957,14.0,18.0,15.0,premium
+jeep,commander,2008,suv,large,SUV,4WD,,,,,,,,,,,,,22,7,15,7,318088,13.0,18.0,14.0,gasoline or e85 | regular
+landrover,range rover,2008,suv,large,SUV,4WD,,,,,,,,,,,,standard,22,0,22,22,111233,12.0,18.0,14.0,regular
+porsche,cayenne,2008,suv,large,SUV,4WD,,,,,,,,,,,,standard,28,14,14,0,101189,14.0,20.0,16.0,premium
+cadillac,escalade,2008,suv,large,SUV,4WD,5276.0,1.14,,,,3.0,,,,,,standard,33,11,22,22,102719,12.0,18.0,14.0,premium
+honda,cr-v,2008,suv,small,SUV,2WD,,,,,,,,,,,,,22,22,0,0,229698,20.0,27.0,23.0,regular
+toyota,rav4,2008,suv,small,SUV,2WD,,,,,,,,,,,,,34,20,14,7,191561,20.0,27.0,23.0,regular
+hyundai,tucson,2008,suv,small,SUV,2WD,,,,,,,,,,,,,39,18,21,11,317115,19.0,25.0,22.0,regular
+ford,escape,2008,suv,small,SUV,2WD,,,,,,,,,,,,,42,31,10,0,107393,20.0,26.0,22.0,regular
+kia,sportage,2008,suv,small,SUV,2WD,,,,,,,,,,,,,58,32,27,16,202481,19.0,25.0,21.0,regular
+honda,pilot,2008,suv,midsize,SUV,2WD,,,,,,,,,,,,,20,5,15,0,258215,16.0,22.0,18.0,regular
+ford,edge,2008,suv,midsize,SUV,2WD,,,,,,,,,,,,,25,12,12,6,197524,16.0,24.0,19.0,regular
+hyundai,santa fe,2008,suv,midsize,SUV,2WD,,,,,,,,,,,,,25,6,19,13,186672,17.5,24.0,20.0,regular
+nissan,pathfinder,2008,suv,midsize,SUV,2WD,,,,,,,,,,,,,60,26,34,22,265520,14.0,20.0,16.0,premium
+nissan,xterra,2008,suv,midsize,SUV,2WD,,,,,,,,,,,,,72,29,43,22,130325,15.5,20.0,17.0,regular
+nissan,armada,2008,suv,large,SUV,2WD,,,,,,,,,,,,,21,14,7,0,164949,12.0,18.0,14.0,gasoline or e85 | regular
+dodge,dakota crew cab,2008,pickup,small,crew cab,4WD,,,,,,,,,,,,,20,3,17,9,242096,,,,
+nissan,frontier crew cab,2008,pickup,small,crew cab,4WD,,,,,,,,,,,,,22,11,11,6,132358,14.5,19.0,16.5,regular
+dodge,dakota extended cab,2008,pickup,small,extended cab,4WD,,,,,,,,,,,,,24,12,12,6,118133,,,,
+toyota,tacoma extended cab,2008,pickup,small,extended cab,4WD,,,,,,,,,,,,,26,11,16,5,234811,16.0,20.0,18.0,regular
+toyota,tacoma crew cab,2008,pickup,small,crew cab,4WD,,,,,,,,,,,,,28,11,17,11,318751,16.0,20.0,18.0,regular
+chevrolet,colorado crew cab,2008,pickup,small,crew cab,4WD,,,,,,,,,,,,,73,17,55,44,202698,15.0,20.0,17.0,regular
+ford,ranger extended cab,2008,pickup,small,extended cab,4WD,,,,,,,,,,,,,79,36,43,27,198988,,,,
+honda,ridgeline crew cab,2008,pickup,large,crew cab,4WD,,,,,,,,,,,,,27,13,13,3,330716,,,,
+ford,f-150 crew cab,2008,pickup,large,crew cab,4WD,,,,,,,,,,,,,40,11,29,19,973597,,,,
+dodge,ram 1500 crew cab,2008,pickup,large,crew cab,4WD,,,,,,,,,,,,,40,3,36,26,393302,,,,
+ford,f-150 extended cab,2008,pickup,large,extended cab,4WD,,,,,,,,,,,,,55,14,42,20,859551,,,,
+ford,f-150,2008,pickup,large,pickup,4WD,,,,,,,,,,,,,62,26,37,18,140226,,,,
+nissan,titan crew cab,2008,pickup,large,crew cab,4WD,,,,,,,,,,,,,92,18,74,68,155863,12.0,17.0,14.0,gasoline or e85 | regular
+dodge,ram 2500 crew cab,2008,pickup,very large,crew cab,4WD,,,,,,,,,,,,,47,7,40,33,554865,,,,
+dodge,ram 3500 crew cab,2008,pickup,very large,crew cab,4WD,,,,,,,,,,,,,59,11,48,39,252509,,,,
+dodge,dakota extended cab,2008,pickup,small,extended cab,2WD,,,,,,,,,,,,,41,28,13,3,166917,,,,
+toyota,tacoma extended cab,2008,pickup,small,extended cab,2WD,,,,,,,,,,,,,42,16,26,14,304561,17.5,22.5,19.5,regular
+toyota,tacoma crew cab,2008,pickup,small,crew cab,2WD,,,,,,,,,,,,,51,18,33,18,384789,17.5,22.5,19.5,regular
+dodge,dakota crew cab,2008,pickup,small,crew cab,2WD,,,,,,,,,,,,,55,4,51,16,182398,,,,
+chevrolet,colorado,2008,pickup,small,pickup,2WD,,,,,,,,,,,,,57,20,37,20,193380,17.0,23.0,19.0,regular
+chevrolet,colorado crew cab,2008,pickup,small,crew cab,2WD,,,,,,,,,,,,,60,15,45,33,219188,17.0,23.0,19.0,regular
+toyota,tacoma,2008,pickup,small,pickup,2WD,,,,,,,,,,,,,61,31,31,15,183106,17.5,22.5,19.5,regular
+nissan,frontier extended cab,2008,pickup,small,extended cab,2WD,,,,,,,,,,,,,71,29,42,21,170058,16.5,21.0,18.0,regular
+ford,ranger extended cab,2008,pickup,small,extended cab,2WD,,,,,,,,,,,,,75,27,48,31,260015,,,,
+nissan,frontier crew cab,2008,pickup,small,crew cab,2WD,,,,,,,,,,,,,77,31,46,27,200768,16.5,21.0,18.0,regular
+ford,ranger,2008,pickup,small,pickup,2WD,,,,,,,,,,,,,81,47,34,17,276227,,,,
+chevrolet,colorado extended cab,2008,pickup,small,extended cab,2WD,,,,,,,,,,,,,93,39,54,31,154104,17.0,23.0,19.0,regular
+toyota,tundra crew cab,2008,pickup,large,crew cab,2WD,,,,,,,,,,,,,23,9,14,0,169954,14.0,18.0,16.0,regular
+dodge,ram 1500,2008,pickup,large,pickup,2WD,,,,,,,,,,,,,36,9,27,18,126840,,,,
+ford,f-150 crew cab,2008,pickup,large,crew cab,2WD,,,,,,,,,,,,,44,15,29,14,742974,,,,
+dodge,ram 1500 crew cab,2008,pickup,large,crew cab,2WD,,,,,,,,,,,,,49,9,39,21,370442,,,,
+ford,f-150 extended cab,2008,pickup,large,extended cab,2WD,,,,,,,,,,,,,59,21,39,19,674825,,,,
+ford,f-150,2008,pickup,large,pickup,2WD,,,,,,,,,,,,,65,24,42,15,700986,,,,
+nissan,titan extended cab,2008,pickup,large,extended cab,2WD,,,,,,,,,,,,,111,35,77,42,138678,12.0,17.0,14.0,gasoline or e85 | regular
+nissan,titan crew cab,2008,pickup,large,crew cab,2WD,,,,,,,,,,,,,126,31,94,81,213635,12.0,17.0,14.0,gasoline or e85 | regular
+chevrolet,aveo,2011,4-door car,mini,sedan,FWD,,,,,,,,,,,,unavailable,99,65,31,10,296315,26.0,33.5,28.5,regular
+hyundai,accent,2011,4-door car,mini,sedan,FWD,,1.35,,,,4.0,,,,,,unavailable,120,65,53,16,273617,,,,
+kia,rio,2011,4-door car,mini,sedan,FWD,,1.37,,,,4.0,,,,,,standard,149,96,54,15,258137,,,,
+toyota,prius hybrid,2011,4-door car,small,sedan,,,,,,,,,,,,,,16,9,7,4,622139,,,,
+toyota,corolla,2011,4-door car,small,sedan,FWD,2754.0,1.3589,3.0,4.0,2.0,4.0,,,,,,standard,32,18,15,6,1114543,24.0,32.0,27.0,regular
+chevrolet,cruze,2011,4-door car,small,sedan,FWD,3148.0,1.41,5.0,5.0,5.0,4.0,,,,,,standard,42,35,4,0,171570,24.0,35.0,28.0,regular
+kia,forte,2011,4-door car,small,sedan,FWD,2864.0,1.44,4.0,4.0,4.0,4.0,,,,,,standard,46,31,12,4,190081,,,,
+honda,civic,2011,4-door car,small,sedan,FWD,2708.0,1.43,3.0,4.0,2.0,4.0,,,,,,standard,49,28,21,8,1954222,,,,
+ford,focus,2011,4-door car,small,sedan,FWD,,1.33,,,,4.0,,,,,,standard,70,55,13,5,410771,,,,
+nissan,versa hatchback,2011,4-door car,small,hatchback,FWD,2539.0,1.3,2.0,3.0,2.0,4.0,,,,,,optional,71,37,33,20,556730,,,,
+nissan,versa sedan,2011,4-door car,small,sedan,FWD,2539.0,1.3,2.0,3.0,2.0,4.0,,,,,,optional,130,44,87,51,276648,,,,
+subaru,legacy,2011,4-door car,midsize,sedan,4WD,3344.0,1.45,4.0,4.0,4.0,5.0,,,,,,standard,0,0,0,0,116291,18.5,25.5,21.5,premium | regular
+acura,tsx,2011,4-door car,midsize,sedan,FWD,,1.46,,,,5.0,,,,,,standard,7,7,0,0,216674,21.0,29.0,24.0,premium
+volkswagen,cc,2011,4-door car,midsize,sedan,FWD,,1.37,,,,4.0,,,,,,standard,8,0,8,0,101114,21.5,31.0,25.0,premium
+honda,accord,2011,4-door car,midsize,sedan,FWD,3265.0,1.48,5.0,5.0,5.0,5.0,,,,,,standard,19,12,7,2,2758908,,,,
+volkswagen,jetta,2011,4-door car,midsize,sedan,FWD,2963.0,1.36,4.0,4.0,5.0,4.0,,,,,,standard,20,20,0,0,112225,24.0,33.5,27.5,diesel | regular
+nissan,maxima,2011,4-door car,midsize,sedan,FWD,,1.45,,,,5.0,,,,,,standard,28,18,10,2,357008,19.0,26.0,22.0,premium
+toyota,camry hybrid,2011,4-door car,midsize,sedan,FWD,,,,,,,,,,,,,29,19,10,3,294261,31.0,35.0,33.0,regular
+ford,fusion,2011,4-door car,midsize,sedan,2WD,3764.0,1.43,4.0,3.0,4.0,4.0,optional,,,,,standard,32,19,14,10,641184,22.0,28.5,24.0,regular
+hyundai,sonata,2011,4-door car,midsize,sedan,FWD,3225.0,1.47,,,5.0,5.0,,,,,,standard,34,11,25,3,280780,22.0,34.0,26.0,regular
+toyota,camry,2011,4-door car,midsize,sedan,FWD,3287.0,1.42,,3.0,,4.0,,,,,,standard,35,22,12,4,1026466,22.0,31.0,25.0,regular
+chevrolet,malibu,2011,4-door car,midsize,sedan,FWD,3408.0,1.41,4.0,4.0,5.0,4.0,,,,,,standard,41,26,16,6,1042795,22.0,32.0,26.0,gasoline or e85 | regular
+nissan,altima,2011,4-door car,midsize,sedan,FWD,3111.0,1.43,4.0,4.0,5.0,4.0,,,,,,standard,44,35,7,3,537497,,,,
+mazda,6,2011,4-door car,midsize,sedan,FWD,,1.49,,,,5.0,optional,,,,,standard,54,34,17,3,222880,21.0,30.0,24.0,regular
+ford,taurus,2011,4-door car,large,sedan,2WD,4125.0,1.39,4.0,4.0,5.0,4.0,optional,optional,,,,standard,20,10,10,0,154873,18.0,27.0,21.5,regular
+chevrolet,impala,2011,4-door car,large,sedan,FWD,,1.39,,,,4.0,,,,,,standard,35,27,8,2,468830,18.0,27.5,22.0,gasoline or e85
+toyota,avalon,2011,4-door car,large,sedan,FWD,,1.4,,,,4.0,,,,,,standard,37,22,15,5,145206,20.0,29.0,23.0,regular
+buick,lacrosse,2011,4-door car,large,sedan,2WD,4255.0,1.37,5.0,5.0,5.0,4.0,optional,,,,,standard,43,21,25,0,153002,18.0,28.0,21.5,regular
+ford,crown victoria,2011,4-door car,very large,sedan,RWD,,1.51,,,,5.0,,,,,,unavailable,4,4,0,0,193425,,,,
+mercury,grand marquis,2011,4-door car,very large,sedan,RWD,,1.51,,,,5.0,,,,,,unavailable,57,33,25,0,120360,,,,
+mini,cooper,2011,2-door car,mini,coupe,,,,,,,,,,,,,,21,21,0,0,170586,,,,
+smart,fortwo coupe,2011,2-door car,mini,coupe,RWD,,1.16,,,,3.0,,,,,,standard,36,30,7,0,106146,33.0,39.0,36.0,premium
+hyundai,accent,2011,2-door car,mini,coupe,,,,,,,,,,,,,,86,43,48,20,227164,,,,
+honda,civic,2011,2-door car,small,coupe,FWD,,1.44,,,,4.0,,,,,,standard,76,46,29,10,535147,,,,
+honda,accord,2011,2-door car,midsize,coupe,FWD,,1.47,,,,5.0,,,,,,standard,42,37,2,0,385871,20.5,30.0,24.5,regular
+dodge,challenger,2011,2-door car,large,coupe,RWD,,1.4,,,,4.0,,,,,,standard,29,0,29,14,104017,16.0,25.0,19.0,midgrade | premium | regular
+chevrolet,camaro coupe,2011,sports car,large,coupe,RWD,,1.53,,,,5.0,,,,,,standard,80,19,60,25,298350,,,,
+audi,a4,2011,luxury car,midsize,sedan,4WD,3681.0,1.46,4.0,4.0,5.0,5.0,optional,optional,optional,,,standard,0,0,0,0,120394,,,,
+acura,tl,2011,luxury car,midsize,sedan,2WD,,1.49,,,,5.0,,,,,,standard,5,5,0,0,139458,18.0,26.0,21.0,premium
+mercedesbenz,c-class,2011,luxury car,midsize,sedan,4WD,3733.0,1.43,4.0,3.0,5.0,4.0,,,,,,standard,7,0,7,0,208643,,,,
+bmw,328i sedan,2011,luxury car,midsize,sedan,,,1.44,,,,4.0,,optional,,,,standard,7,5,2,2,322057,,,,
+lexus,es 350,2011,luxury car,midsize,sedan,FWD,,1.41,,,,4.0,,optional,optional,,,standard,9,3,6,1,573619,19.0,27.0,22.0,regular
+bmw,328xi sedan,2011,luxury car,midsize,sedan,,,,,,,,,,,,,,16,0,16,0,171409,,,,
+mercedesbenz,c-class,2011,luxury car,midsize,sedan,2WD,3733.0,1.43,4.0,3.0,5.0,4.0,,,,,,standard,10,4,6,2,368751,,,,
+lexus,is 250,2011,luxury car,midsize,sedan,2WD,,1.45,,,,5.0,,,,,,standard,16,7,11,10,220052,,,,
+lexus,is 250,2011,luxury car,midsize,sedan,4WD,,1.45,,,,5.0,,,,,,standard,30,0,30,6,120537,20.0,26.0,22.0,premium
+infiniti,g37 coupe,2011,luxury car,midsize,coupe,2WD,,,,,,,,optional,,,,standard,42,11,31,21,145678,18.0,25.5,20.5,premium
+cadillac,cts sedan,2011,luxury car,large,sedan,2WD,,1.44,,,,4.0,,,,,,standard,21,6,16,5,143135,,,,
+cadillac,dts,2011,luxury car,large,sedan,FWD,,1.4,,,,4.0,optional,,optional,optional,,standard,46,32,15,6,250591,15.0,23.0,18.0,regular
+lexus,ls 460,2011,luxury car,very large,sedan,2WD,,,,,,,,optional,optional,,,standard,18,18,0,0,110210,16.0,24.0,19.0,premium
+chevrolet,aveo,2011,station wagon,mini,wagon,,,,,,,,,,,,,,58,58,0,0,105060,,,,
+subaru,impreza,2011,station wagon,small,wagon,4WD,,1.44,,,,4.0,,,,,,standard,25,25,0,0,111102,,,,
+scion,xb,2011,station wagon,small,wagon,FWD,,,,,,,,,,,,,31,20,11,4,392533,22.0,27.0,24.0,regular
+kia,soul,2011,station wagon,small,wagon,FWD,,,,,,,,,,,,,32,30,3,0,238659,24.5,30.0,26.5,regular
+dodge,caliber,2011,station wagon,small,hatchback,2WD,3095.0,1.26,3.0,4.0,3.0,4.0,,,,,,optional,39,19,20,12,574523,23.0,27.5,24.5,regular
+chevrolet,hhr,2011,station wagon,small,wagon,,,,,,,,,,,,,,61,34,25,9,397838,,,,
+nissan,cube,2011,station wagon,small,wagon,FWD,,,,,,,,,,,,,66,38,29,6,131761,25.5,29.5,27.5,regular
+subaru,outback,2011,station wagon,midsize,wagon,4WD,,,,,,,,,,,,,6,0,6,3,264109,,,,
+volkswagen,jetta,2011,station wagon,midsize,wagon,,,,,,,,,,,,,,6,6,0,0,124544,,,,
+honda,odyssey,2011,minivan,very large,van,FWD,4347.0,1.338,5.0,5.0,5.0,4.0,,,,,,standard,0,0,0,0,100518,18.5,27.0,21.5,regular
+kia,sedona,2011,minivan,very large,van,FWD,,1.31,,,,4.0,,,,,,standard,16,16,0,0,221446,18.0,24.0,21.0,regular
+chrysler,town & country,2011,minivan,very large,van,,,,,,,,,,,,,,25,16,8,2,1109920,,,,
+dodge,grand caravan,2011,minivan,very large,van,FWD,,1.24,,,,4.0,optional,,,,,standard,27,22,4,1,1061095,17.0,25.0,20.0,gasoline or e85
+toyota,sienna,2011,minivan,very large,van,2WD,4550.0,1.3027,4.0,3.0,5.0,4.0,,optional,optional,,,standard,27,12,16,15,148898,18.5,24.0,20.5,regular
+jeep,compass,2011,suv,small,SUV,2WD,,1.2,,,,4.0,,,,,,standard,7,7,0,0,114776,23.0,27.5,24.5,regular
+jeep,patriot,2011,suv,small,SUV,4WD,,,,,,,,,,,,standard,11,4,7,4,200988,21.0,26.0,23.0,regular
+honda,element,2011,suv,small,SUV,4WD,,1.17,,,,3.0,,,,,,standard,12,7,6,0,123098,18.5,23.0,20.5,regular
+honda,cr-v,2011,suv,small,SUV,4WD,3498.0,1.26,4.0,4.0,4.0,4.0,,,,,,standard,17,9,8,2,1249370,21.0,27.0,23.0,regular
+honda,cr-v,2011,suv,small,SUV,2WD,3498.0,1.22,4.0,4.0,4.0,4.0,,,,,,standard,19,15,3,2,759316,21.0,28.0,24.0,regular
+toyota,rav4,2011,suv,small,SUV,4WD,3507.0,1.22,3.0,3.0,4.0,4.0,,,,,,standard,19,4,16,2,931863,20.0,26.0,22.0,regular
+subaru,forester,2011,suv,small,SUV,4WD,3254.0,1.21,4.0,4.0,,4.0,,,,,,standard,20,18,1,0,548808,21.0,26.0,23.0,premium | regular
+nissan,rogue,2011,suv,small,SUV,4WD,4101.0,1.21,4.0,4.0,5.0,4.0,,,,,,standard,25,12,14,0,513731,22.0,26.0,24.0,regular
+ford,escape,2011,suv,small,SUV,2WD,3491.0,1.13,3.0,3.0,3.0,3.0,,,,,,standard,27,16,10,0,541561,22.0,27.5,24.0,regular
+jeep,wrangler 2-door,2011,suv,small,SUV,4WD,,1.09,,,,3.0,,,,,,standard,34,11,24,12,378918,15.0,19.0,17.0,regular
+ford,escape,2011,suv,small,SUV,4WD,3491.0,1.17,3.0,3.0,3.0,3.0,,,,,,standard,35,28,8,4,384876,20.0,26.0,22.0,regular
+toyota,rav4,2011,suv,small,SUV,2WD,3507.0,1.2,3.0,3.0,4.0,4.0,,,,,,standard,35,12,25,10,561569,20.0,27.0,23.0,regular
+nissan,rogue,2011,suv,small,SUV,2WD,4101.0,1.18,4.0,4.0,5.0,4.0,,,,,,standard,42,28,12,5,299848,22.0,28.0,24.0,regular
+jeep,patriot,2011,suv,small,SUV,2WD,,,,,,,,,,,,standard,57,44,9,3,248487,23.0,27.5,24.5,regular
+kia,sorento,2011,suv,midsize,SUV,2WD,3780.0,1.2179,4.0,4.0,4.0,4.0,,,,,,standard,0,0,0,0,106363,20.0,26.0,22.0,regular
+toyota,highlander hybrid,2011,suv,midsize,SUV,4WD,,,,,,,,,,,,,0,0,0,0,141251,28.0,28.0,28.0,regular
+honda,pilot,2011,suv,midsize,SUV,4WD,4495.0,1.24,4.0,4.0,5.0,4.0,,,,,,standard,2,0,2,0,344213,16.0,22.0,18.0,regular
+chevrolet,equinox,2011,suv,midsize,SUV,2WD,3936.0,1.19,4.0,4.0,5.0,4.0,,,,,,standard,5,3,2,0,302463,17.0,24.0,20.0,gasoline or e85 | regular
+chevrolet,equinox,2011,suv,midsize,SUV,4WD,3936.0,1.22,4.0,4.0,5.0,4.0,,,,,,standard,5,5,0,0,151440,16.0,23.0,19.0,gasoline or e85 | regular
+ford,flex,2011,suv,midsize,SUV,2WD,,1.24,,,,4.0,,optional,,,,standard,5,0,5,0,151479,17.0,24.0,19.0,regular
+mazda,cx-9,2011,suv,midsize,SUV,4WD,,1.29,,,,4.0,optional,,,,,standard,5,0,5,5,143907,16.0,22.0,19.0,regular
+jeep,grand cherokee,2011,suv,midsize,SUV,4WD,4701.0,1.2311,4.0,4.0,5.0,4.0,optional,optional,optional,,,standard,7,7,0,0,108237,16.0,22.0,18.0,gasoline or e85 | regular
+toyota,highlander,2011,suv,midsize,SUV,2WD,4374.0,1.18,4.0,4.0,5.0,4.0,,,,,,standard,7,5,2,2,387923,19.0,24.5,21.0,regular
+honda,pilot,2011,suv,midsize,SUV,2WD,4495.0,1.22,4.0,4.0,5.0,4.0,,,,,,standard,11,0,11,12,180017,17.0,23.0,19.0,regular
+hyundai,santa fe,2011,suv,midsize,SUV,4WD,,1.23,,,,4.0,,,,,,standard,12,0,12,6,259481,20.0,25.0,22.0,regular
+mazda,cx-9,2011,suv,midsize,SUV,2WD,,1.27,,,,4.0,optional,,,,,standard,12,0,12,6,126339,17.0,24.0,19.0,regular
+dodge,nitro,2011,suv,midsize,SUV,4WD,,1.15,,,,3.0,,,,,,standard,13,5,9,4,170978,15.5,21.0,17.0,regular
+toyota,venza,2011,suv,midsize,SUV,4WD,4171.0,1.29,4.0,3.0,5.0,4.0,,,,,,standard,13,7,6,0,118931,19.0,25.0,21.5,regular
+ford,edge,2011,suv,midsize,SUV,2WD,4272.0,1.25,4.0,3.0,5.0,4.0,,,optional,,,standard,14,4,10,4,625197,19.0,26.0,21.0,regular
+toyota,highlander,2011,suv,midsize,SUV,4WD,4374.0,1.22,4.0,4.0,5.0,4.0,,,,,,standard,14,14,0,0,530715,17.0,22.0,19.0,regular
+hyundai,santa fe,2011,suv,midsize,SUV,2WD,,1.22,,,,4.0,,,,,,standard,16,11,5,5,476958,20.0,26.0,22.0,regular
+toyota,fj cruiser,2011,suv,midsize,SUV,4WD,,1.1,,,,3.0,,,,,,standard,18,5,13,4,170822,16.5,20.5,18.0,regular
+jeep,liberty,2011,suv,midsize,SUV,4WD,,1.14,,,,3.0,,,,,,standard,19,7,14,2,449619,15.0,21.0,17.0,regular
+jeep,wrangler 4-door,2011,suv,midsize,SUV,4WD,,1.09,,,,3.0,,,,,,standard,21,11,10,7,517661,,,,
+nissan,murano,2011,suv,midsize,SUV,4WD,3956.0,1.2,4.0,4.0,5.0,4.0,,,,,,standard,21,5,18,7,298811,18.0,23.0,20.0,regular
+toyota,venza,2011,suv,midsize,SUV,2WD,4171.0,1.26,4.0,3.0,5.0,4.0,,,,,,standard,21,5,18,4,173444,20.0,26.5,22.0,regular
+nissan,murano,2011,suv,midsize,SUV,2WD,3956.0,1.21,4.0,4.0,5.0,4.0,,,,,,standard,25,25,0,0,170979,18.0,23.0,20.0,regular
+dodge,journey,2011,suv,midsize,SUV,2WD,,1.2,,,,4.0,,,,,,standard,34,16,19,0,326409,18.0,25.5,21.0,gasoline or e85 | regular
+jeep,liberty,2011,suv,midsize,SUV,2WD,,1.11,,,,3.0,,,,,,standard,34,6,31,23,126600,16.0,22.0,18.0,regular
+gmc,terrain,2011,suv,midsize,SUV,2WD,3936.0,1.19,4.0,4.0,5.0,4.0,,,,,,standard,38,29,6,0,114848,17.0,24.0,20.0,gasoline or e85 | regular
+ford,edge,2011,suv,midsize,SUV,4WD,4272.0,1.3,4.0,3.0,5.0,4.0,,,optional,,,standard,41,17,24,14,356784,18.0,25.0,20.0,regular
+dodge,nitro,2011,suv,midsize,SUV,2WD,,1.14,,,,3.0,,,,,,standard,51,7,50,40,109765,16.0,21.5,18.0,regular
+toyota,sequoia,2011,suv,large,SUV,4WD,,1.2,,,,4.0,,,,,,standard,0,0,0,0,110430,13.5,18.5,15.0,regular
+gmc,yukon,2011,suv,large,SUV,4WD,5678.0,1.14,4.0,5.0,5.0,3.0,optional,,,,,standard,4,0,4,0,208828,,,,
+ford,expedition,2011,suv,large,SUV,4WD,,1.18,,,,4.0,,,,,,standard,5,5,0,0,153460,,,,
+gmc,yukon,2011,suv,large,SUV,2WD,5678.0,1.12,4.0,5.0,5.0,3.0,optional,,,,,standard,7,0,7,0,116869,,,,
+nissan,armada,2011,suv,large,SUV,2WD,,1.16,,,,3.0,,,,,,standard,7,0,7,7,111238,13.0,19.0,15.0,regular
+buick,enclave,2011,suv,large,SUV,2WD,4847.0,1.23,5.0,4.0,5.0,4.0,,,,,,standard,8,5,2,3,300006,17.0,24.0,19.0,regular
+chevrolet,traverse,2011,suv,large,SUV,2WD,4847.0,1.23,5.0,4.0,5.0,4.0,,,,,,standard,8,3,5,3,296227,17.0,24.0,19.0,regular
+gmc,acadia,2011,suv,large,SUV,4WD,4847.0,1.26,5.0,4.0,5.0,4.0,,,,,,standard,8,3,5,3,271691,16.0,23.0,19.0,regular
+buick,enclave,2011,suv,large,SUV,4WD,4847.0,1.26,5.0,4.0,5.0,4.0,,,,,,standard,10,0,10,10,213503,16.0,22.0,18.0,regular
+chevrolet,tahoe,2011,suv,large,SUV,4WD,5678.0,1.14,4.0,5.0,5.0,3.0,optional,,,,,standard,10,6,4,2,401018,,,,
+chevrolet,traverse,2011,suv,large,SUV,4WD,4847.0,1.26,5.0,4.0,5.0,4.0,,,,,,standard,11,4,7,0,206139,16.0,23.0,19.0,regular
+gmc,acadia,2011,suv,large,SUV,2WD,4847.0,1.23,5.0,4.0,5.0,4.0,,,,,,standard,15,11,4,4,391239,17.0,24.0,19.0,regular
+chevrolet,tahoe,2011,suv,large,SUV,2WD,5678.0,1.12,4.0,5.0,5.0,3.0,optional,,,,,standard,18,8,10,4,386837,,,,
+ford,expedition,2011,suv,large,SUV,2WD,,1.16,,,,3.0,,,,,,standard,36,30,5,5,165001,,,,
+gmc,yukon xl 1500,2011,suv,very large,SUV,4WD,,1.13,,,,3.0,optional,,,,,standard,9,9,0,0,163541,14.0,19.5,15.5,gasoline or e85
+chevrolet,avalanche 1500,2011,suv,very large,SUV,2WD,,,,,,,,,,,,,15,8,7,7,101293,15.0,21.0,17.0,gasoline or e85
+chevrolet,suburban 1500,2011,suv,very large,SUV,4WD,,1.13,,,,3.0,optional,,,,,standard,17,14,2,0,299625,15.0,21.0,17.0,gasoline or e85
+chevrolet,avalanche 1500,2011,suv,very large,SUV,4WD,,,,,,,,,,,,,29,0,29,19,156690,15.0,21.0,17.0,gasoline or e85
+chevrolet,suburban 1500,2011,suv,very large,SUV,2WD,,1.13,,,,3.0,optional,,,,,standard,60,31,28,9,166891,15.0,21.0,17.0,gasoline or e85
+lexus,rx 350,2011,luxury suv,midsize,SUV,4WD,4338.0,1.24,4.0,4.0,5.0,4.0,,optional,optional,,,standard,0,0,0,0,185441,18.0,24.0,20.0,premium
+volvo,xc90,2011,luxury suv,midsize,SUV,4WD,,1.21,,,,4.0,optional,,,,,standard,0,0,0,0,111610,15.0,21.5,17.0,regular
+mercedesbenz,m-class,2011,luxury suv,midsize,SUV,4WD,,,,,,,,,,,,,3,3,0,0,236380,,,,
+lexus,rx 350,2011,luxury suv,midsize,SUV,2WD,4338.0,1.21,4.0,4.0,5.0,4.0,,optional,optional,,,standard,6,6,0,0,126252,18.0,24.0,21.0,premium
+acura,mdx,2011,luxury suv,midsize,SUV,4WD,4565.0,1.3,5.0,4.0,5.0,4.0,mixed,mixed,optional,,,standard,12,6,5,2,423632,16.0,21.0,18.0,premium
+acura,rdx,2011,luxury suv,midsize,SUV,4WD,,1.26,,,,4.0,,,,,,standard,12,0,12,0,130291,17.0,22.0,19.0,premium
+lincoln,mkx,2011,luxury suv,midsize,SUV,4WD,4272.0,1.3,,3.0,,4.0,optional,,optional,,,standard,12,12,0,0,122868,17.0,23.0,19.0,regular
+bmw,x5,2011,luxury suv,midsize,SUV,4WD,,1.22,,,,4.0,,,,,,standard,14,6,9,8,262354,,,,
+lincoln,mkx,2011,luxury suv,midsize,SUV,2WD,4272.0,1.25,,3.0,,4.0,optional,,optional,,,standard,20,14,6,7,114683,19.0,25.0,21.0,regular
+mercedesbenz,gl-class,2011,luxury suv,large,SUV,4WD,,,,,,,,optional,,,,standard,0,0,0,0,170820,,,,
+landrover,range rover sport,2011,luxury suv,large,SUV,4WD,,,,,,,,optional,,,,standard,6,0,6,0,127130,12.5,17.5,14.5,premium
+cadillac,escalade,2011,luxury suv,large,SUV,4WD,5678.0,1.14,4.0,5.0,5.0,3.0,optional,,,,,standard,37,6,33,26,139354,13.0,18.0,15.0,gasoline or e85
+toyota,tacoma double short bed,2011,pickup,small,crew cab,2WD,4233.0,1.28,4.0,3.0,5.0,4.0,,,,,,standard,19,19,0,0,145733,18.0,23.0,19.5,regular
+toyota,tacoma double short bed,2011,pickup,small,crew cab,4WD,4233.0,1.19,4.0,3.0,5.0,4.0,,,,,,standard,20,11,10,5,150514,17.0,20.0,18.5,regular
+toyota,tacoma xtra,2011,pickup,small,extended cab,4WD,,1.19,,,,4.0,,,,,,standard,20,7,13,7,112892,17.0,20.0,18.5,regular
+toyota,tacoma xtra,2011,pickup,small,extended cab,2WD,,1.28,,,,4.0,,,,,,standard,28,28,0,0,100884,18.0,23.0,19.5,regular
+dodge,ram 1500 quad,2011,pickup,large,extended cab,4WD,,,,,,,,,,,,,8,0,8,4,185420,,,,
+chevrolet,silverado 1500 crew,2011,pickup,large,crew cab,2WD,5342.0,1.19,4.0,4.0,5.0,4.0,,,,,,standard,12,6,6,6,127150,,,,
+honda,ridgeline,2011,pickup,large,crew cab,4WD,,1.29,,,,4.0,,,,,,standard,13,13,0,0,244108,,,,
+toyota,tundra double short bed,2011,pickup,large,extended cab,4WD,5581.0,1.18,4.0,4.0,5.0,4.0,,,,,,standard,15,7,8,2,352117,13.5,18.0,15.0,regular
+dodge,ram 1500 crew short bed,2011,pickup,large,crew cab,2WD,,,,,,,,,,,,,18,6,12,6,125958,,,,
+toyota,tundra double short bed,2011,pickup,large,extended cab,2WD,5581.0,1.17,4.0,4.0,5.0,3.0,,,,,,standard,18,14,5,3,290908,15.0,20.0,17.0,regular
+ford,f-150 crew,2011,pickup,large,crew cab,2WD,5680.0,1.18,4.0,3.0,5.0,4.0,,,,,,standard,19,13,6,0,371109,,,,
+toyota,tundra crew max,2011,pickup,large,crew cab,4WD,,1.18,,,,4.0,,,,,,standard,20,5,18,4,176959,13.5,18.0,15.0,regular
+ford,f-150 super,2011,pickup,large,extended cab,2WD,5661.0,1.18,4.0,3.0,5.0,4.0,,,,,,standard,24,17,8,0,191480,,,,
+ford,f-150 crew,2011,pickup,large,crew cab,4WD,5680.0,1.14,4.0,3.0,5.0,3.0,,,,,,standard,27,15,12,6,719382,,,,
+dodge,ram 1500 crew short bed,2011,pickup,large,crew cab,4WD,,,,,,,,,,,,,28,17,12,4,188367,,,,
+dodge,ram 1500 quad,2011,pickup,large,extended cab,2WD,,,,,,,,,,,,,29,12,17,0,133799,,,,
+ford,f-150 regular,2011,pickup,large,regular cab,2WD,5661.0,1.18,4.0,3.0,5.0,4.0,,,,,,standard,30,5,27,0,171870,,,,
+chevrolet,silverado 1500 ext,2011,pickup,large,extended cab,4WD,5249.0,1.2,4.0,4.0,5.0,4.0,,,,,,standard,36,20,14,4,206052,,,,
+ford,f-150 super,2011,pickup,large,extended cab,4WD,5661.0,1.14,4.0,3.0,5.0,3.0,,,,,,standard,39,13,26,7,318178,,,,
+toyota,tundra crew max,2011,pickup,large,crew cab,2WD,,1.17,,,,3.0,,,,,,standard,41,34,6,0,122927,15.0,20.0,17.0,regular
+chevrolet,silverado 1500 crew,2011,pickup,large,crew cab,4WD,5342.0,1.2,4.0,4.0,5.0,4.0,,,,,,standard,79,40,36,17,227007,,,,
+mazda,2,2014,4-door car,mini,hatchback,FWD,,,,,,,,,,,,standard,40,20,20,5,151772,28.5,33.5,30.5,regular
+ford,fiesta,2014,4-door car,mini,sedan,FWD,2618.0,1.29,4.0,4.0,2.0,4.0,,,,,,standard,83,57,25,4,364429,,,,
+nissan,versa,2014,4-door car,mini,sedan,FWD,2433.0,1.28,4.0,3.0,4.0,4.0,,,,,,standard,95,61,35,14,405264,27.0,35.0,30.0,regular
+chevrolet,spark,2014,4-door car,mini,hatchback,FWD,2281.0,1.21,4.0,4.0,5.0,4.0,,,,,,standard,96,69,27,18,119409,30.5,37.5,33.5,regular
+kia,rio,2014,4-door car,mini,sedan,FWD,2559.0,1.38,4.0,4.0,5.0,4.0,,,,,,standard,102,80,16,5,139545,,,,
+hyundai,accent,2014,4-door car,mini,sedan,FWD,2532.0,1.3511,4.0,4.0,4.0,4.0,,,,,,standard,104,71,33,22,264546,26.5,36.5,30.5,regular
+chevrolet,volt,2014,4-door car,small,sedan,FWD,3753.0,1.49,5.0,4.0,5.0,5.0,,,optional,optional,,standard,7,7,0,0,143042,35.0,40.0,37.0,premium gas or electricity
+nissan,leaf,2014,4-door car,small,hatchback,FWD,3258.0,1.41,4.0,4.0,4.0,4.0,,,,,,standard,8,0,8,8,126702,,,,electricity
+nissan,juke,2014,4-door car,small,sedan,2WD,,,,,,,,,,,,,15,8,8,8,195060,,,,
+hyundai,elantra gt,2014,4-door car,small,hatchback,FWD,2798.0,1.41,5.0,4.0,5.0,4.0,,,,,,standard,28,9,19,0,107488,24.0,32.5,27.0,regular
+toyota,prius,2014,4-door car,small,hatchback,FWD,3098.0,1.36,4.0,4.0,5.0,4.0,,,optional,optional,optional,standard,31,23,8,0,1290605,49.0,46.0,48.0,regular
+dodge,dart,2014,4-door car,small,sedan,FWD,3300.0,1.42,5.0,5.0,5.0,4.0,optional,,,,,standard,36,14,25,11,283729,24.0,34.0,27.0,gasoline or e85 | premium | regular
+nissan,juke,2014,4-door car,small,sedan,4WD,,,,,,,,,,,,,37,19,19,7,203122,,,,
+honda,civic,2014,4-door car,small,sedan,FWD,2869.0,1.43,5.0,4.0,5.0,4.0,,,,,,standard,39,27,11,2,1875054,,,,
+chevrolet,cruze,2014,4-door car,small,sedan,FWD,3073.0,1.41,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,42,29,13,4,2220302,26.0,36.0,30.0,diesel | regular
+toyota,corolla,2014,4-door car,small,sedan,FWD,2860.0,1.37,5.0,5.0,5.0,4.0,,,,,,standard,43,26,17,2,316941,28.5,36.0,31.5,regular
+hyundai,elantra,2014,4-door car,small,sedan,FWD,2798.0,1.41,5.0,4.0,5.0,4.0,,,,,,standard,44,31,13,5,1509235,,,,
+toyota,prius c,2014,4-door car,small,hatchback,FWD,2512.0,1.37,4.0,4.0,4.0,4.0,,,,,,standard,44,32,12,3,250577,53.0,46.0,50.0,regular
+chevrolet,sonic,2014,4-door car,small,sedan,FWD,2820.0,1.3423,5.0,5.0,5.0,4.0,,,optional,optional,,standard,48,34,15,12,314416,,,,
+subaru,impreza,2014,4-door car,small,sedan,4WD,2941.0,1.46,5.0,4.0,5.0,5.0,,,,,,standard,54,13,48,0,117068,,,,
+mitsubishi,lancer,2014,4-door car,small,sedan,2WD,3139.0,1.36,4.0,4.0,4.0,4.0,,,,,,standard,63,53,6,6,125834,23.5,31.5,27.0,regular
+volkswagen,golf,2014,4-door car,small,sedan,FWD,,1.36,,,,4.0,,,,,,standard,63,63,0,0,120918,,,,
+ford,focus,2014,4-door car,small,sedan,FWD,2961.0,1.38,5.0,4.0,5.0,4.0,,,,,,standard,68,50,15,5,1000942,,,,
+nissan,sentra,2014,4-door car,small,sedan,FWD,2862.0,1.36,4.0,4.0,5.0,4.0,,,,,,standard,72,45,25,9,494802,29.0,37.0,32.0,regular
+acura,tsx,2014,4-door car,midsize,sedan,FWD,,1.46,,,,5.0,,,,,,standard,10,10,0,0,200904,21.0,29.0,24.0,premium
+subaru,legacy,2014,4-door car,midsize,sedan,4WD,3428.0,1.45,5.0,5.0,5.0,5.0,,,optional,optional,optional,standard,20,14,5,4,428322,21.0,29.0,24.0,regular
+volkswagen,cc,2014,4-door car,midsize,sedan,2WD,,1.37,,,,4.0,,,,,,standard,22,13,8,0,198345,21.5,31.5,25.0,premium
+toyota,camry hybrid,2014,4-door car,midsize,sedan,,,,,,,,,,,,,,25,22,3,0,262129,,,,
+volkswagen,jetta,2014,4-door car,midsize,sedan,FWD,2963.0,1.4,5.0,4.0,5.0,4.0,,,,,,standard,26,14,12,3,1334499,24.5,35.0,28.5,diesel | premium | regular
+ford,fusion,2014,4-door car,midsize,sedan,2WD,3709.0,1.41,5.0,5.0,4.0,4.0,optional,,optional,optional,,standard,27,22,5,1,663035,22.5,34.0,26.5,regular
+buick,verano,2014,4-door car,midsize,sedan,FWD,3419.0,1.39,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,33,22,10,0,237674,21.0,31.0,24.0,regular
+hyundai,sonata,2014,4-door car,midsize,sedan,FWD,3225.0,1.47,5.0,4.0,5.0,5.0,optional,,,,,standard,33,19,14,4,2313273,22.5,32.5,25.5,regular
+chevrolet,malibu,2014,4-door car,midsize,sedan,FWD,3593.0,1.4,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,36,25,11,3,566300,23.0,32.5,26.5,regular
+honda,accord,2014,4-door car,midsize,sedan,FWD,3386.0,1.46,5.0,4.0,5.0,5.0,,,optional,optional,,standard,36,21,16,9,1001344,,,,
+toyota,camry,2014,4-door car,midsize,sedan,FWD,3211.0,1.3992499999999999,5.0,4.0,5.0,4.0,optional,,,,,standard,39,23,17,6,2256106,23.0,32.0,26.5,regular
+volkswagen,passat,2014,4-door car,midsize,sedan,2WD,3203.0,1.4165,5.0,5.0,5.0,4.0,,,,,,standard,42,26,16,4,628643,23.0,33.0,27.0,diesel | premium | regular
+kia,optima,2014,4-door car,midsize,sedan,FWD,3247.0,1.475,5.0,5.0,5.0,5.0,optional,,,,,standard,45,29,16,7,993563,21.5,31.5,25.0,regular
+hyundai,sonata hybrid,2014,4-door car,midsize,sedan,FWD,3225.0,1.47,5.0,4.0,5.0,5.0,,,,,,standard,49,28,24,13,164396,35.0,38.0,37.0,regular
+nissan,altima,2014,4-door car,midsize,sedan,FWD,3137.0,1.44,5.0,5.0,5.0,4.0,optional,,,optional,,standard,52,32,19,2,978651,24.5,34.0,28.0,regular
+nissan,maxima,2014,4-door car,midsize,sedan,FWD,3546.0,1.45,4.0,3.0,5.0,5.0,,,,,,standard,59,40,17,5,586342,19.0,26.0,22.0,premium
+dodge,avenger,2014,4-door car,midsize,sedan,2WD,3604.0,1.37,4.0,4.0,4.0,4.0,,,,,,standard,60,41,20,7,686377,20.0,29.0,23.0,gasoline or e85 | regular
+chrysler,200,2014,4-door car,midsize,sedan,FWD,3399.0,1.4022,4.0,4.0,3.0,4.0,,,,,,standard,67,42,24,11,834766,,,,
+toyota,avalon,2014,4-door car,large,sedan,FWD,3575.0,1.42,5.0,4.0,5.0,4.0,optional,,optional,,optional,standard,18,12,6,6,162859,21.0,30.0,24.5,regular
+buick,lacrosse,2014,4-door car,large,sedan,2WD,4255.0,1.37,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,standard,25,11,14,3,538306,18.0,28.0,21.0,gasoline or e85 | regular
+dodge,charger hemi,2014,4-door car,large,sedan,2WD,,,,,,,,,,,,,35,12,23,12,130623,,,,
+buick,regal,2014,4-door car,large,sedan,2WD,3676.0,1.41,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,standard,40,21,19,9,322208,20.0,30.0,24.0,regular
+dodge,charger,2014,4-door car,large,sedan,2WD,4242.0,1.45,5.0,4.0,5.0,5.0,optional,,optional,,,standard,40,15,26,4,513315,18.0,27.0,21.0,gasoline or e85 | midgrade | regular
+ford,taurus,2014,4-door car,large,sedan,2WD,4145.0,1.39,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,42,22,20,4,547352,20.5,30.0,24.5,regular
+chrysler,300,2014,4-door car,large,sedan,2WD,4299.0,1.3925,5.0,5.0,5.0,4.0,optional,,optional,,,standard,45,27,18,9,306891,19.0,30.0,23.0,gasoline or e85 | midgrade | regular
+chevrolet,impala,2014,4-door car,large,sedan,FWD,3606.0,1.36,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,standard,60,38,21,7,109920,19.0,28.0,22.0,gasoline or e85 | regular
+fiat,500,2014,2-door car,mini,coupe,,,,,,,,,,,,,,13,7,7,3,231029,,,,
+honda,civic,2014,2-door car,small,coupe,FWD,2772.0,1.37,4.0,4.0,5.0,4.0,,,,,,standard,10,7,3,0,286756,,,,
+hyundai,veloster,2014,2-door car,small,coupe,FWD,,,,,,,,,,,,,28,14,14,9,162984,25.0,33.5,28.0,regular
+volkswagen,new beetle,2014,2-door car,small,coupe,,,,,,,,,,,,,,37,31,5,5,157088,,,,
+scion,tc,2014,2-door car,small,coupe,FWD,,,,,,,,,,,,,101,46,58,27,188473,23.0,30.0,26.0,regular
+honda,accord,2014,2-door car,midsize,coupe,FWD,3311.0,1.46,5.0,5.0,5.0,5.0,,,optional,optional,,standard,20,20,0,0,101516,,,,
+hyundai,genesis coupe,2014,2-door car,midsize,coupe,RWD,,1.57,,,,5.0,,,,,,standard,67,19,49,12,123899,16.5,25.5,20.0,premium
+dodge,challenger,2014,2-door car,large,coupe,RWD,3874.0,1.4,5.0,5.0,5.0,4.0,,,,,,standard,81,51,29,7,323863,15.0,24.0,18.0,midgrade | premium
+ford,mustang gt coupe,2014,sports car,midsize,coupe,,,,,,,,,,,,,,49,19,30,4,201892,,,,
+ford,mustang coupe,2014,sports car,midsize,coupe,RWD,3511.0,1.53,4.0,4.0,4.0,5.0,,,,,,standard,58,19,42,28,315790,,,,
+ford,mustang convertible,2014,sports car,midsize,convertible,RWD,,1.53,,,,5.0,,,,,,standard,60,50,6,0,118810,19.0,29.0,23.0,regular
+chevrolet,camaro convertible,2014,sports car,large,convertible,RWD,3791.0,1.53,,,,5.0,,,,,,standard,51,21,31,10,148566,,,,
+chevrolet,camaro coupe,2014,sports car,large,coupe,RWD,3791.0,1.53,5.0,5.0,5.0,5.0,,,,,,standard,55,26,28,11,682257,,,,
+lexus,ct 200h,2014,luxury car,midsize,hatchback,FWD,,,,,,,,,optional,,optional,standard,0,0,0,0,149224,43.0,40.0,42.0,regular
+mercedesbenz,c-class sedan,2014,luxury car,midsize,sedan,2WD,3751.0,1.43,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,standard,11,9,2,0,357417,,,,
+audi,a4,2014,luxury car,midsize,sedan,4WD,3676.0,1.46,5.0,5.0,5.0,5.0,optional,,optional,,optional,standard,15,10,5,5,202470,,,,
+volvo,s60,2014,luxury car,midsize,sedan,2WD,3863.0,1.4544,5.0,5.0,5.0,5.0,optional,,standard,optional,standard,standard,16,0,16,0,128950,21.0,30.0,24.0,regular
+bmw,328i,2014,luxury car,midsize,sedan,RWD,3399.0,1.48,5.0,4.0,5.0,5.0,optional,,optional,optional,optional,standard,17,11,6,0,178276,22.5,33.5,26.5,premium
+acura,tl,2014,luxury car,midsize,sedan,2WD,3984.0,1.49,4.0,4.0,4.0,5.0,optional,,,,,standard,21,17,4,0,202930,20.0,29.0,23.0,premium
+mercedesbenz,c-class sedan,2014,luxury car,midsize,sedan,4WD,3751.0,1.43,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,standard,25,3,25,0,285137,,,,
+lexus,es 350,2014,luxury car,midsize,sedan,FWD,3575.0,1.4,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,standard,31,18,12,4,188390,21.0,30.0,24.0,regular
+audi,a6,2014,luxury car,large,sedan,4WD,3951.0,1.51,5.0,5.0,5.0,5.0,optional,,optional,optional,optional,standard,0,0,0,0,101164,,,,
+bmw,535i/is,2014,luxury car,large,,2WD,,,,,,,,,,,,,0,0,0,0,132902,,,,
+bmw,535xi,2014,luxury car,large,,4WD,,,,,,,,,,,,,0,0,0,0,123121,,,,
+mercedesbenz,e-class sedan,2014,luxury car,large,sedan,2WD,4079.0,1.46,4.0,4.0,5.0,5.0,optional,,standard,optional,optional,standard,4,0,4,4,255357,,,,
+mercedesbenz,e-class sedan,2014,luxury car,large,sedan,4WD,4079.0,1.46,4.0,4.0,5.0,5.0,optional,,standard,optional,optional,standard,5,5,0,0,217563,,,,
+hyundai,genesis sedan,2014,luxury car,large,sedan,RWD,,1.48,,,,5.0,,,,optional,,standard,15,10,5,0,198610,,,,
+bmw,528i,2014,luxury car,large,sedan,2WD,3945.0,1.4911,5.0,4.0,5.0,5.0,optional,,optional,optional,optional,standard,20,20,0,0,146689,23.0,33.0,26.0,premium
+ford,fiesta,2014,station wagon,mini,wagon,,,,,,,,,,,,,,63,36,30,10,289281,,,,
+hyundai,accent,2014,station wagon,mini,wagon,,,,,,,,,,,,,,63,47,14,14,160157,,,,
+mini,countryman,2014,station wagon,small,wagon,2WD,,,,,,,,,,,,,10,10,0,0,104350,,,,
+subaru,impreza,2014,station wagon,small,wagon,4WD,2941.0,1.46,5.0,4.0,5.0,5.0,,,,,,standard,12,8,4,0,245970,,,,
+subaru,xv crosstrek,2014,station wagon,small,wagon,4WD,,,,,,,,,,,,,17,6,12,0,173380,,,,
+ford,focus,2014,station wagon,small,wagon,,,,,,,,,,,,,,45,26,19,3,658354,,,,
+scion,xb,2014,station wagon,small,wagon,FWD,,,,,,,,,,,,,51,37,14,7,217535,22.0,27.0,24.0,regular
+chevrolet,sonic,2014,station wagon,small,wagon,,,,,,,,,,,,,,54,46,8,4,191015,,,,
+kia,soul,2014,station wagon,small,wagon,FWD,,,,,,,,,,,,,82,58,26,17,123895,23.5,30.0,26.0,regular
+subaru,outback,2014,station wagon,midsize,wagon,4WD,,,,,,,,,,,,,12,8,3,1,1116891,,,,
+volkswagen,jetta,2014,station wagon,midsize,wagon,,,,,,,,,,,,,,20,20,0,0,249277,,,,
+mazda,5,2014,station wagon,midsize,wagon,,,,,,,,,,,,,,23,15,8,8,132386,,,,
+toyota,prius v,2014,station wagon,midsize,wagon,FWD,3315.0,1.31,5.0,4.0,5.0,4.0,,,optional,,optional,standard,29,29,0,0,245905,43.0,39.0,41.0,regular
+honda,odyssey,2014,minivan,very large,van,FWD,4400.0,1.338,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,8,6,2,2,1155445,19.0,27.0,22.0,regular
+toyota,sienna,2014,minivan,very large,van,2WD,4684.0,1.3,5.0,4.0,5.0,4.0,optional,,optional,,optional,standard,9,6,3,2,1175091,18.0,25.0,21.0,regular
+toyota,sienna,2014,minivan,very large,van,4WD,4684.0,1.3,5.0,4.0,5.0,4.0,optional,,optional,,optional,standard,10,10,0,0,194536,16.0,23.0,19.0,regular
+chrysler,town & country,2014,minivan,very large,van,,,,,,,,,,,,,,22,13,10,2,931363,,,,
+dodge,grand caravan,2014,minivan,very large,van,FWD,4605.0,1.24,4.0,4.0,5.0,4.0,optional,,,,,standard,35,24,10,2,1014124,17.0,25.0,20.0,gasoline or e85 | regular
+nissan,quest,2014,minivan,very large,van,FWD,,,,,,,optional,,,optional,,standard,53,44,6,0,134849,19.0,25.0,21.0,regular
+volkswagen,tiguan,2014,suv,small,SUV,2WD,3630.0,1.2,4.0,3.0,5.0,4.0,,,,,,standard,0,0,0,0,145927,19.5,26.0,22.0,premium
+kia,sportage,2014,suv,small,SUV,4WD,3370.0,1.26,5.0,5.0,5.0,4.0,,,,,,standard,13,6,6,6,158604,19.0,25.0,21.5,regular
+toyota,rav4,2014,suv,small,SUV,2WD,3560.0,1.22,4.0,4.0,5.0,4.0,optional,,,,,standard,13,9,4,0,224604,23.0,30.0,26.0,regular
+honda,cr-v,2014,suv,small,SUV,4WD,3463.0,1.22,5.0,5.0,5.0,4.0,,,,,,standard,14,10,4,0,1047803,22.0,29.0,25.0,regular
+ford,escape,2014,suv,small,SUV,4WD,3782.0,1.2,4.0,4.0,5.0,4.0,optional,,,,,standard,19,12,5,5,423524,21.5,28.5,24.5,regular
+honda,cr-v,2014,suv,small,SUV,2WD,3463.0,1.22,5.0,5.0,5.0,4.0,,,,,,standard,22,17,4,1,563737,23.0,30.0,26.0,regular
+jeep,compass,2014,suv,small,SUV,4WD,3322.0,1.24,4.0,3.0,5.0,4.0,,,,,,standard,22,18,3,0,234326,21.0,27.0,23.0,regular
+toyota,rav4,2014,suv,small,SUV,4WD,3560.0,1.23,4.0,4.0,5.0,4.0,optional,,,,,standard,25,19,6,2,402072,22.0,28.0,25.0,regular
+hyundai,tucson,2014,suv,small,SUV,2WD,3414.0,1.2088,4.0,4.0,5.0,4.0,,,,,,standard,26,21,5,2,309732,22.0,28.0,24.0,regular
+subaru,forester,2014,suv,small,SUV,4WD,3395.0,1.23,5.0,4.0,5.0,4.0,,,optional,optional,optional,standard,28,17,11,0,134402,23.0,28.0,25.0,premium | regular
+mazda,cx-5,2014,suv,small,SUV,2WD,3333.0,1.22,5.0,5.0,5.0,4.0,optional,,,,optional,standard,29,19,10,0,104574,26.0,32.0,28.0,regular
+mitsubishi,outlander sport,2014,suv,small,SUV,2WD,3386.0,1.19,4.0,4.0,,4.0,,,,,,standard,29,0,29,20,101759,23.5,29.5,26.0,regular
+ford,escape,2014,suv,small,SUV,2WD,3782.0,1.19,4.0,4.0,5.0,4.0,optional,,,,,standard,30,19,12,4,545121,22.0,30.0,25.0,regular
+volkswagen,tiguan,2014,suv,small,SUV,4WD,3630.0,1.22,4.0,3.0,5.0,4.0,,,,,,standard,30,24,6,0,127539,,,,
+jeep,wrangler 2-door,2014,suv,small,SUV,4WD,,1.09,,,,3.0,,,,,,standard,35,14,20,13,452036,17.0,21.0,18.0,regular
+kia,sportage,2014,suv,small,SUV,2WD,3370.0,1.22,4.0,5.0,5.0,4.0,,,,,,standard,37,24,13,0,246232,20.5,27.0,23.0,regular
+jeep,compass,2014,suv,small,SUV,2WD,3322.0,1.2,4.0,3.0,5.0,4.0,,,,,,standard,39,19,22,16,180908,22.5,28.0,24.5,regular
+hyundai,tucson,2014,suv,small,SUV,4WD,3414.0,1.2163,4.0,4.0,5.0,4.0,,,,,,standard,41,33,5,0,155813,20.5,25.0,22.0,regular
+jeep,cherokee,2014,suv,midsize,SUV,4WD,3960.0,1.23,4.0,4.0,5.0,4.0,optional,,optional,optional,,standard,0,0,0,0,101931,20.0,27.0,22.5,regular
+mazda,cx-9,2014,suv,midsize,SUV,2WD,4422.0,1.27,4.0,3.0,5.0,4.0,optional,,,,,standard,0,0,0,0,123616,17.0,24.0,19.0,regular
+ford,explorer,2014,suv,midsize,SUV,4WD,4633.0,1.22,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,4,3,1,0,675504,16.5,22.5,18.5,regular
+nissan,pathfinder,2014,suv,midsize,SUV,4WD,4325.0,1.21,5.0,4.0,5.0,4.0,,,,,,standard,7,0,7,7,136701,19.0,25.0,21.0,regular
+toyota,venza,2014,suv,midsize,SUV,4WD,3956.0,1.29,5.0,4.0,5.0,4.0,,,,,,standard,7,7,0,0,153115,19.0,25.5,21.5,regular
+toyota,4runner,2014,suv,midsize,SUV,4WD,4759.0,1.12,4.0,4.0,5.0,3.0,,,,,,standard,9,0,9,3,342568,17.0,21.0,18.0,regular
+jeep,grand cherokee,2014,suv,midsize,SUV,2WD,4677.0,1.1683,4.0,,5.0,3.0,optional,,optional,,optional,standard,10,7,3,0,287385,17.0,25.0,20.0,diesel | gasoline or e85 | midgrade
+nissan,murano,2014,suv,midsize,SUV,4WD,3956.0,1.2,4.0,4.0,5.0,4.0,optional,,,optional,,standard,10,7,3,0,300485,18.0,23.0,20.0,regular
+toyota,venza,2014,suv,midsize,SUV,2WD,3956.0,1.26,5.0,4.0,5.0,4.0,,,,,,standard,11,5,5,0,190237,19.5,26.0,22.0,regular
+dodge,journey,2014,suv,midsize,SUV,4WD,4200.0,1.2,4.0,4.0,5.0,4.0,,,,,,standard,13,13,0,0,151962,16.0,24.0,19.0,regular
+nissan,xterra,2014,suv,midsize,SUV,4WD,,1.11,,,,3.0,,,,,,standard,14,14,0,0,144660,15.5,20.0,17.0,regular
+honda,pilot,2014,suv,midsize,SUV,4WD,4495.0,1.24,4.0,4.0,5.0,4.0,,,,,,standard,15,8,8,2,893584,17.0,24.0,20.0,regular
+jeep,grand cherokee,2014,suv,midsize,SUV,4WD,4677.0,1.23055,,,5.0,4.0,optional,,optional,,optional,standard,16,5,12,8,1120459,17.0,24.0,19.0,diesel | gasoline or e85 | midgrade
+honda,pilot,2014,suv,midsize,SUV,2WD,4495.0,1.22,4.0,4.0,5.0,4.0,,,,,,standard,17,11,7,6,462277,18.0,25.0,20.0,regular
+toyota,fj cruiser,2014,suv,midsize,SUV,4WD,,1.1,,,,3.0,,,,,,standard,17,0,17,17,115212,16.0,19.0,17.0,regular
+nissan,pathfinder,2014,suv,midsize,SUV,2WD,4325.0,1.22,5.0,4.0,5.0,4.0,,,,,,standard,18,0,18,9,109722,20.0,26.0,22.0,regular
+toyota,4runner,2014,suv,midsize,SUV,2WD,4759.0,1.12,4.0,4.0,5.0,3.0,,,,,,standard,19,0,19,6,155946,17.0,22.0,19.0,regular
+mazda,cx-9,2014,suv,midsize,SUV,4WD,4422.0,1.29,4.0,3.0,5.0,4.0,optional,,,,,standard,20,7,13,0,148505,16.0,22.0,19.0,regular
+dodge,journey,2014,suv,midsize,SUV,2WD,4200.0,1.21,4.0,4.0,5.0,4.0,,,,,,standard,21,14,7,3,452035,18.0,25.0,20.0,gasoline or e85 | regular
+chevrolet,equinox,2014,suv,midsize,SUV,4WD,3936.0,1.22,4.0,4.0,5.0,4.0,,,optional,optional,,standard,23,14,8,3,685118,18.0,25.5,21.0,gasoline or e85 | regular
+hyundai,santa fe sport,2014,suv,midsize,SUV,2WD,3733.0,1.27,5.0,5.0,5.0,4.0,optional,,,,,standard,23,23,0,0,161600,19.5,26.5,22.5,regular
+ford,edge,2014,suv,midsize,SUV,4WD,4272.0,1.3,4.0,3.0,5.0,4.0,optional,,optional,,,standard,24,14,10,2,460562,17.5,24.0,19.5,regular
+ford,edge,2014,suv,midsize,SUV,2WD,4272.0,1.25,4.0,3.0,5.0,4.0,optional,,optional,,,standard,26,24,1,0,844465,19.0,27.0,22.0,regular
+ford,explorer,2014,suv,midsize,SUV,2WD,4633.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,27,22,4,4,545537,18.5,26.0,21.5,regular
+jeep,wrangler 4-door,2014,suv,midsize,SUV,4WD,,1.09,,,,3.0,,,,,,standard,27,7,22,17,813929,16.0,20.5,18.0,regular
+gmc,terrain,2014,suv,midsize,SUV,4WD,3936.0,1.22,4.0,4.0,5.0,4.0,optional,,optional,optional,,standard,32,14,18,0,310334,18.0,25.5,21.0,gasoline or e85 | regular
+chevrolet,equinox,2014,suv,midsize,SUV,2WD,3936.0,1.19,4.0,4.0,5.0,4.0,,,optional,optional,,standard,33,22,10,7,1424478,19.5,27.5,23.0,gasoline or e85 | regular
+chevrolet,captiva sport,2014,suv,midsize,SUV,2WD,,,,,,,,,,,,,39,26,12,8,188622,,,,
+nissan,murano,2014,suv,midsize,SUV,2WD,3956.0,1.21,4.0,4.0,5.0,4.0,optional,,,optional,,standard,43,28,16,4,191985,18.0,24.0,20.0,regular
+ford,flex,2014,suv,midsize,SUV,2WD,,1.24,,,,4.0,optional,,optional,,,standard,45,37,4,4,200337,18.0,25.0,20.0,regular
+gmc,terrain,2014,suv,midsize,SUV,2WD,3936.0,1.19,4.0,4.0,5.0,4.0,optional,,optional,optional,,standard,53,32,20,9,613984,19.5,27.5,23.0,gasoline or e85 | regular
+ford,expedition,2014,suv,large,SUV,2WD,5841.0,1.16,4.0,4.0,5.0,3.0,,,,,,standard,8,8,0,0,119233,,,,
+chevrolet,tahoe,2014,suv,large,SUV,2WD,5678.0,1.12,4.0,5.0,5.0,3.0,optional,,,,,standard,9,0,9,9,330512,,,,
+buick,enclave,2014,suv,large,SUV,4WD,4888.0,1.26,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,12,4,8,0,249114,16.0,22.0,18.0,regular
+dodge,durango,2014,suv,large,SUV,2WD,4946.0,1.18,4.0,4.0,5.0,4.0,optional,,optional,,optional,standard,16,0,16,10,191274,16.0,23.5,18.5,gasoline or e85 | midgrade
+dodge,durango,2014,suv,large,SUV,4WD,4946.0,1.16,4.0,4.0,5.0,3.0,optional,,optional,,optional,standard,16,5,11,8,289996,15.5,23.0,17.5,gasoline or e85 | midgrade
+gmc,acadia,2014,suv,large,SUV,2WD,4888.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,19,6,15,5,434282,17.0,24.0,19.0,regular
+chevrolet,traverse,2014,suv,large,SUV,4WD,4888.0,1.26,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,20,7,14,2,448853,16.0,23.0,19.0,regular
+gmc,acadia,2014,suv,large,SUV,4WD,4888.0,1.26,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,22,15,6,0,405229,16.0,23.0,18.0,regular
+ford,expedition,2014,suv,large,SUV,4WD,5841.0,1.18,4.0,4.0,5.0,4.0,,,,,,standard,23,12,12,6,132011,,,,
+gmc,yukon,2014,suv,large,SUV,4WD,5678.0,1.14,4.0,5.0,5.0,3.0,optional,,,,,standard,24,8,16,4,185222,,,,
+chevrolet,traverse,2014,suv,large,SUV,2WD,4888.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,25,11,15,8,620808,17.0,24.0,19.0,regular
+gmc,yukon,2014,suv,large,SUV,2WD,5678.0,1.12,4.0,5.0,5.0,3.0,optional,,,,,standard,29,29,0,0,103804,,,,
+buick,enclave,2014,suv,large,SUV,2WD,4888.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,,standard,30,30,0,0,369165,17.0,24.0,19.0,regular
+chevrolet,tahoe,2014,suv,large,SUV,4WD,5678.0,1.14,4.0,5.0,5.0,3.0,optional,,,,,standard,32,25,6,0,378597,,,,
+chevrolet,suburban 1500,2014,suv,very large,SUV,2WD,5830.0,1.13,4.0,5.0,5.0,3.0,optional,,,,,standard,7,7,0,0,147811,,,,
+gmc,yukon xl 1500,2014,suv,very large,SUV,4WD,5830.0,1.13,4.0,5.0,5.0,3.0,optional,,,,,standard,11,11,0,0,174363,,,,
+chevrolet,suburban 1500,2014,suv,very large,SUV,4WD,5830.0,1.13,4.0,5.0,5.0,3.0,optional,,,,,standard,39,23,16,10,293380,,,,
+lexus,rx 350,2014,luxury suv,midsize,SUV,2WD,4402.0,1.21,4.0,4.0,5.0,4.0,optional,,optional,,optional,standard,0,0,0,0,303285,18.0,25.0,21.0,regular
+mercedesbenz,m-class,2014,luxury suv,midsize,SUV,4WD,,,,,,,,,,,,,0,0,0,0,193245,,,,
+lexus,rx 350,2014,luxury suv,midsize,SUV,4WD,4402.0,1.24,5.0,4.0,5.0,4.0,optional,,optional,,optional,standard,2,2,0,0,403447,18.0,25.0,20.5,regular
+audi,q5,2014,luxury suv,midsize,SUV,4WD,4189.0,1.27,4.0,4.0,5.0,4.0,optional,,optional,,optional,standard,7,4,4,0,276860,20.0,27.0,22.0,diesel | premium | premium or e85
+mercedesbenz,glk-class,2014,luxury suv,midsize,SUV,4WD,,,,,,,,,,,,,7,7,0,0,146073,,,,
+bmw,x3,2014,luxury suv,midsize,SUV,4WD,,,,,,,,,,,,,9,4,4,4,233924,,,,
+mercedesbenz,glk-class,2014,luxury suv,midsize,SUV,2WD,,,,,,,,,,,,,9,0,9,9,109665,,,,
+volvo,xc60,2014,luxury suv,midsize,SUV,4WD,4180.0,1.216,5.0,5.0,5.0,4.0,optional,,standard,optional,standard,standard,10,0,10,10,101896,17.5,24.5,20.0,regular
+lincoln,mkx,2014,luxury suv,midsize,SUV,4WD,4272.0,1.3,4.0,3.0,5.0,4.0,optional,,optional,,,standard,15,15,0,0,131103,17.0,23.0,19.0,regular
+cadillac,srx,2014,luxury suv,midsize,SUV,2WD,4550.0,1.21,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,standard,20,15,6,0,390912,17.0,24.0,19.0,regular
+cadillac,srx,2014,luxury suv,midsize,SUV,4WD,4550.0,1.24,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,standard,23,14,8,4,186617,16.0,23.0,18.0,regular
+lincoln,mkx,2014,luxury suv,midsize,SUV,2WD,4272.0,1.25,4.0,3.0,5.0,4.0,optional,,optional,,,standard,49,35,13,0,118254,18.0,25.0,21.0,regular
+audi,q7,2014,luxury suv,large,SUV,4WD,,1.2,,,,4.0,optional,,optional,,,standard,0,0,0,0,102362,17.5,24.5,20.0,diesel | premium
+lexus,gx 460,2014,luxury suv,large,SUV,4WD,,,,,,,optional,,optional,optional,optional,standard,8,8,0,0,118181,15.0,20.0,17.0,premium
+porsche,cayenne,2014,luxury suv,large,SUV,4WD,,,,,,,,,,,,,9,0,9,9,115877,16.0,22.5,18.0,premium
+toyota,tacoma double cab long bed,2014,pickup,small,crew cab,4WD,4321.0,1.19,4.0,3.0,5.0,4.0,,,,,,standard,0,0,0,0,123290,16.0,21.0,18.0,regular
+toyota,tacoma double cab short bed,2014,pickup,small,crew cab,2WD,4321.0,1.28,4.0,3.0,5.0,4.0,,,,,,standard,13,5,8,3,297521,18.0,22.5,20.0,regular
+nissan,frontier crew cab short bed,2014,pickup,small,crew cab,4WD,,1.18,,,,4.0,,,,,,standard,16,0,16,0,192115,15.5,21.0,17.5,regular
+toyota,tacoma access cab,2014,pickup,small,extended cab,4WD,4019.0,1.19,4.0,4.0,5.0,4.0,,,,,,standard,17,8,8,0,182034,16.0,21.0,18.0,regular
+toyota,tacoma double cab short bed,2014,pickup,small,crew cab,4WD,4321.0,1.19,4.0,3.0,5.0,4.0,,,,,,standard,29,12,18,8,344811,16.0,21.0,18.0,regular
+toyota,tacoma access cab,2014,pickup,small,extended cab,2WD,4019.0,1.28,4.0,4.0,5.0,4.0,,,,,,standard,30,18,10,5,145880,18.0,22.5,20.0,regular
+nissan,frontier crew cab short bed,2014,pickup,small,crew cab,2WD,,1.16,,,,3.0,,,,,,standard,42,22,23,4,172697,16.5,22.5,19.0,regular
+toyota,tundra double cab short bed,2014,pickup,large,extended cab,4WD,5729.0,1.18,4.0,2.0,5.0,4.0,optional,,,,,standard,17,10,7,0,309785,13.5,17.5,15.5,regular
+toyota,tundra double cab short bed,2014,pickup,large,extended cab,2WD,5729.0,1.15,3.0,2.0,5.0,3.0,optional,,,,,standard,19,15,4,0,199742,15.0,19.0,17.0,regular
+ford,f-150 supercab,2014,pickup,large,extended cab,2WD,5720.0,1.18,4.0,4.0,5.0,4.0,,,,,,standard,20,12,8,0,384618,,,,
+ford,f-150 regular cab,2014,pickup,large,regular cab,2WD,5720.0,1.18,4.0,4.0,5.0,4.0,,,,,,standard,22,14,8,3,299709,,,,
+ford,f-150 supercrew,2014,pickup,large,crew cab,2WD,5680.0,1.18,4.0,3.0,5.0,4.0,,,,,,standard,22,13,9,5,752314,,,,
+ford,f-150 supercrew,2014,pickup,large,crew cab,4WD,5680.0,1.14,4.0,3.0,5.0,3.0,,,,,,standard,24,14,10,4,2062582,,,,
+toyota,tundra crewmax,2014,pickup,large,crew cab,4WD,5658.0,1.18,4.0,4.0,5.0,4.0,optional,,,,,standard,24,11,13,5,284798,13.5,17.5,15.5,regular
+honda,ridgeline,2014,pickup,large,crew cab,4WD,,1.29,,,,4.0,,,,,,standard,26,16,10,0,145910,,,,
+chevrolet,silverado 1500 double cab,2014,pickup,large,extended cab,4WD,5262.0,1.22,5.0,5.0,5.0,4.0,,,optional,optional,,standard,27,27,0,0,110928,,,,
+ford,f-150 supercab,2014,pickup,large,extended cab,4WD,5720.0,1.14,4.0,4.0,5.0,3.0,,,,,,standard,28,18,10,3,680506,,,,
+toyota,tundra crewmax,2014,pickup,large,crew cab,2WD,5658.0,1.15,4.0,4.0,5.0,3.0,optional,,,,,standard,28,17,11,0,135943,15.0,19.0,17.0,regular
+ram,1500 quad cab,2014,pickup,large,extended cab,2WD,5331.0,1.18,4.0,4.0,5.0,4.0,,,,,,standard,29,7,22,7,105525,17.0,25.0,20.0,diesel | gasoline or e85 | midgrade | regular
+chevrolet,silverado 1500 crew cab,2014,pickup,large,crew cab,4WD,5540.0,1.22,5.0,5.0,5.0,4.0,,,optional,optional,,standard,35,12,24,8,191713,,,,
+ram,1500 quad cab,2014,pickup,large,extended cab,4WD,5331.0,1.15,4.0,4.0,5.0,3.0,,,,,,standard,39,20,18,4,168944,16.0,23.0,19.0,diesel | gasoline or e85 | midgrade | regular
+ram,1500 crew cab short bed,2014,pickup,large,crew cab,4WD,5441.0,1.15,4.0,4.0,5.0,3.0,,,,,,standard,55,18,38,23,223776,16.0,23.0,19.0,diesel | gasoline or e85 | midgrade | regular
+nissan,titan crew cab short bed,2014,pickup,large,crew cab,4WD,,1.16,,,,3.0,,,,,,standard,73,15,62,30,100450,12.0,17.0,14.0,gasoline or e85 | regular
+ford,f-350 crew cab,2014,pickup,very large,crew cab,4WD,,,,,,,,,,,,standard,13,6,7,6,407086,,,,
+gmc,sierra 2500 crew cab,2014,pickup,very large,crew cab,4WD,6800.0,1.19,,3.0,,4.0,,,,,,standard,27,16,12,4,194228,,,,
+ford,f-250 supercab,2014,pickup,very large,extended cab,4WD,,1.13,,,,3.0,,,,,,standard,31,20,12,0,196337,,,,
+chevrolet,silverado 3500 crew cab,2014,pickup,very large,crew cab,4WD,,,,,,,,,optional,optional,,standard,33,0,33,20,113065,,,,
+chevrolet,silverado 2500 crew cab,2014,pickup,very large,crew cab,4WD,6800.0,1.19,,3.0,,4.0,,,,,,standard,34,14,21,15,394849,,,,
+ford,f-250 crew cab,2014,pickup,very large,crew cab,4WD,6994.0,1.13,4.0,4.0,5.0,3.0,,,,,,standard,35,12,23,16,633436,,,,
+ram,2500 crew cab short bed,2014,pickup,very large,crew cab,4WD,6811.0,1.13,4.0,4.0,5.0,3.0,,,,,,standard,44,38,7,7,102118,,,,
+mitsubishi,mirage hatchback,2017,4-door car,mini,hatchback,FWD,2079.0,1.24,4.0,4.0,4.0,4.0,,,,,,,72,52,18,5,171842,35.0,42.0,37.5,regular
+kia,rio,2017,4-door car,mini,sedan,FWD,2559.0,1.38,4.0,4.0,5.0,4.0,,,,,,,87,51,38,0,204326,,,,
+hyundai,accent,2017,4-door car,mini,sedan,FWD,2532.0,1.3511,4.0,4.0,4.0,4.0,,,,,,,116,85,28,9,417171,26.5,36.5,30.5,regular
+ford,fiesta,2017,4-door car,mini,sedan,FWD,2618.0,1.29,4.0,4.0,5.0,4.0,,,,,,,141,98,46,13,357492,,,,
+volkswagen,golf,2017,4-door car,small,sedan,FWD,3113.0,1.3174,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,0,0,0,0,108084,25.0,35.5,29.0,regular
+nissan,leaf,2017,4-door car,small,sedan,FWD,,,,,,,,,,,,,5,0,5,0,164259,,,,electricity
+volkswagen,gti,2017,4-door car,small,sedan,FWD,,,,,,,,,,,,,11,11,0,0,137682,24.0,33.0,27.5,regular
+nissan,juke,2017,4-door car,small,sedan,2WD,,,,,,,,,,,,,12,6,6,6,126805,,,,
+acura,ilx,2017,4-door car,small,sedan,FWD,3098.0,1.42,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,26,20,5,0,162116,25.0,35.0,29.0,premium
+mazda,3 hatchback,2017,4-door car,small,hatchback,FWD,2913.0,1.43,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,27,12,16,2,348619,,,,
+mitsubishi,lancer,2017,4-door car,small,sedan,2WD,3139.0,1.36,4.0,4.0,4.0,4.0,,,,,,,31,25,6,0,124110,25.5,33.5,29.0,regular
+mazda,3 sedan,2017,4-door car,small,sedan,FWD,2913.0,1.43,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,39,27,13,1,602393,27.0,37.0,31.0,regular
+hyundai,elantra gt,2017,4-door car,small,hatchback,FWD,2798.0,1.41,5.0,4.0,5.0,4.0,,,,,,,44,19,27,0,174343,24.0,32.0,27.0,regular
+honda,civic,2017,4-door car,small,sedan,FWD,2752.0,1.48,5.0,5.0,5.0,5.0,,,optional,optional,optional,,46,30,15,4,912043,31.0,41.0,34.5,regular
+chevrolet,cruze,2017,4-door car,small,sedan,FWD,2904.0,1.42,,5.0,4.0,4.0,optional,,optional,optional,,,49,35,13,5,351592,,,,
+toyota,corolla,2017,4-door car,small,sedan,FWD,2893.0,1.37,5.0,4.0,5.0,4.0,,,optional,standard,optional,,54,40,15,3,309773,28.0,35.0,31.0,regular
+subaru,wrx,2017,4-door car,small,sedan,AWD,,,,,,,optional,,optional,optional,optional,,54,31,24,4,196935,18.0,24.0,21.0,premium
+nissan,juke,2017,4-door car,small,sedan,4WD,,,,,,,,,,,,,65,22,48,0,115704,,,,
+ford,focus,2017,4-door car,small,sedan,FWD,2996.0,1.38,5.0,5.0,5.0,4.0,,,,optional,,,68,48,19,9,1329370,,,,
+nissan,sentra,2017,4-door car,small,sedan,FWD,2869.0,1.37,4.0,4.0,5.0,4.0,optional,,optional,,optional,,81,53,26,11,1950927,27.0,34.0,29.5,premium | regular
+nissan,versa,2017,4-door car,small,sedan,FWD,2418.0,1.29,,4.0,,4.0,,,,,,,88,49,42,14,828218,27.0,36.0,30.0,regular
+hyundai,elantra,2017,4-door car,small,sedan,FWD,2847.0,1.4196499999999999,4.0,4.0,,4.0,optional,,optional,optional,optional,,89,71,15,9,267872,26.0,36.0,29.0,regular
+kia,forte,2017,4-door car,small,sedan,FWD,2845.0,1.44,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,89,63,24,2,778579,25.0,34.0,28.0,regular
+chevrolet,sonic,2017,4-door car,small,sedan,FWD,2820.0,1.3423,5.0,5.0,5.0,4.0,,,optional,optional,,,98,64,34,10,418163,,,,
+subaru,legacy,2017,4-door car,midsize,sedan,AWD,3628.0,1.449,5.0,5.0,5.0,5.0,optional,,optional,optional,optional,,14,9,5,2,329025,22.5,31.0,26.0,regular
+ford,fusion plug-in hybrid,2017,4-door car,midsize,sedan,FWD,4006.0,1.41,,,,4.0,optional,,optional,optional,optional,,15,0,15,0,100620,,,,
+ford,fusion,2017,4-door car,midsize,sedan,4WD,3731.0,1.41,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,22,11,11,0,135342,18.5,27.5,21.5,regular
+ford,fusion hybrid,2017,4-door car,midsize,sedan,2WD,3731.0,1.41,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,34,28,5,6,294573,43.0,41.0,42.0,regular
+toyota,camry,2017,4-door car,midsize,sedan,FWD,3212.0,1.4,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,34,23,11,4,3622339,22.5,31.5,25.5,regular
+honda,accord,2017,4-door car,midsize,sedan,FWD,3386.0,1.46,5.0,4.0,5.0,5.0,,,optional,optional,optional,,34,24,9,3,3203032,,,,
+kia,optima,2017,4-door car,midsize,sedan,FWD,3236.0,1.462,5.0,5.0,5.0,5.0,optional,,optional,optional,optional,,37,15,23,10,302125,24.0,34.0,28.0,regular
+ford,fusion,2017,4-door car,midsize,sedan,2WD,3731.0,1.41,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,39,29,10,3,2181340,21.0,32.0,25.0,regular
+toyota,camry hybrid,2017,4-door car,midsize,sedan,FWD,3212.0,1.4,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,41,35,5,0,298667,,,,
+mazda,6,2017,4-door car,midsize,sedan,2WD,3225.0,1.44,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,41,24,18,4,569238,26.0,35.0,29.0,regular
+hyundai,sonata,2017,4-door car,midsize,sedan,FWD,3315.0,1.43,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,48,25,23,8,1151787,25.0,36.0,29.0,regular
+chrysler,200,2017,4-door car,midsize,sedan,2WD,3447.0,1.419,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,52,21,32,3,784265,23.0,36.0,27.0,gasoline or e85 | regular
+volkswagen,jetta,2017,4-door car,midsize,sedan,FWD,2963.0,1.4,5.0,4.0,5.0,4.0,optional,,optional,,optional,,53,34,19,4,1298283,25.0,35.0,29.0,regular
+nissan,altima,2017,4-door car,midsize,sedan,FWD,,1.44,5.0,5.0,5.0,4.0,optional,,optional,,optional,,59,37,21,5,3228915,24.5,35.5,28.5,regular
+chevrolet,malibu,2017,4-door car,midsize,sedan,FWD,3093.0,1.4417,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,61,36,24,13,479411,24.5,34.5,28.0,premium | regular
+buick,verano,2017,4-door car,midsize,sedan,FWD,3419.0,1.39,5.0,5.0,5.0,4.0,optional,,optional,optional,,,68,35,33,14,332522,21.0,31.0,24.0,regular
+nissan,maxima,2017,4-door car,midsize,sedan,FWD,3494.0,1.48,5.0,5.0,5.0,5.0,optional,,optional,,optional,,68,33,38,4,226899,21.0,30.0,25.0,premium
+chrysler,300,2017,4-door car,large,sedan,4WD,4220.0,1.39,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,14,10,5,0,158207,18.0,27.0,21.0,gasoline or e85 | regular
+dodge,charger,2017,4-door car,large,sedan,4WD,4200.0,1.45,5.0,4.0,5.0,5.0,optional,,optional,optional,optional,,28,14,14,0,107515,18.0,27.0,21.0,gasoline or e85 | regular
+chrysler,300,2017,4-door car,large,sedan,2WD,4220.0,1.39,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,46,32,14,7,337115,19.0,30.0,23.0,gasoline or e85 | midgrade | regular
+buick,regal,2017,4-door car,large,sedan,2WD,3676.0,1.41,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,50,24,29,24,161880,20.0,29.5,23.5,premium | regular
+chevrolet,impala,2017,4-door car,large,sedan,FWD,3606.0,1.36,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,57,39,16,9,905014,19.0,28.0,22.0,gasoline or e85 | regular
+dodge,charger hemi,2017,4-door car,large,sedan,2WD,,,,,,,,,,,,,58,17,43,8,199434,,,,
+dodge,charger,2017,4-door car,large,sedan,2WD,4200.0,1.45,5.0,4.0,5.0,5.0,optional,,optional,optional,optional,,62,27,39,13,607436,17.5,27.5,21.0,gasoline or e85 | midgrade | premium | regular
+mini,cooper,2017,2-door car,mini,coupe,,,,,,,,,,,,,,10,10,0,0,149663,,,,
+fiat,500,2017,2-door car,mini,coupe,,,,,,,,,,,,,,95,60,38,37,123127,,,,
+volkswagen,beetle,2017,2-door car,small,coupe,FWD,3040.0,1.43,5.0,4.0,5.0,4.0,optional,,,,,,11,6,6,6,132929,,,,
+hyundai,veloster,2017,2-door car,small,coupe,FWD,,,,,,,,,,,,,63,39,25,19,123455,26.5,33.5,29.5,regular
+honda,accord,2017,2-door car,midsize,coupe,FWD,3311.0,1.46,5.0,5.0,5.0,5.0,,,optional,optional,optional,,48,18,30,0,235384,,,,
+dodge,challenger,2017,2-door car,large,coupe,2WD,3892.0,1.4,5.0,4.0,5.0,4.0,optional,,optional,,,,65,34,30,12,521293,15.0,25.0,18.0,midgrade | premium | regular
+ford,mustang coupe,2017,sports car,midsize,coupe,RWD,3520.0,1.5771,5.0,5.0,5.0,5.0,optional,,optional,,,,45,42,3,0,279661,,,,
+chevrolet,corvette coupe,2017,sports car,midsize,coupe,RWD,,,,,,,,,,,,,54,4,53,13,192396,,,,
+ford,mustang gt coupe,2017,sports car,midsize,coupe,,,,,,,,,,,,,,81,58,23,12,202978,,,,
+chevrolet,camaro coupe,2017,sports car,large,coupe,RWD,3300.0,1.5612,5.0,4.0,5.0,5.0,optional,,,,,,39,6,35,18,134504,,,,
+mercedesbenz,c-class sedan,2017,luxury car,midsize,sedan,4WD,3573.0,1.4031,5.0,4.0,5.0,4.0,optional,,standard,optional,standard,,0,0,0,0,254085,,,,
+lexus,ct 200h,2017,luxury car,midsize,hatchback,FWD,,,,,,,,,optional,,optional,,6,6,0,0,118081,43.0,40.0,42.0,regular
+acura,tlx,2017,luxury car,midsize,sedan,2WD,3749.0,1.4615,5.0,5.0,5.0,5.0,optional,,optional,optional,optional,,21,13,10,0,240896,22.5,34.5,26.5,premium
+mercedesbenz,c-class sedan,2017,luxury car,midsize,sedan,2WD,3573.0,1.4031,5.0,4.0,5.0,4.0,optional,,standard,optional,standard,,28,10,17,9,179762,,,,
+cadillac,ats,2017,luxury car,midsize,,2WD,,,,,,,,,,,,,31,21,11,6,146586,,,,
+infiniti,q50,2017,luxury car,midsize,sedan,4WD,3852.0,1.47,,,,5.0,optional,,optional,optional,optional,,39,0,39,11,218675,20.5,27.5,23.0,premium
+bmw,320i,2017,luxury car,midsize,,2WD,,,,,,,,,,,,,42,17,29,0,137322,23.0,35.0,27.5,premium
+lincoln,mkz,2017,luxury car,midsize,sedan,2WD,3731.0,1.41,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,55,32,25,6,126721,19.5,29.0,22.5,regular
+infiniti,q50,2017,luxury car,midsize,sedan,2WD,3852.0,1.47,,,,5.0,optional,,optional,optional,optional,,60,18,44,19,213505,21.5,30.0,24.5,premium
+audi,a6,2017,luxury car,large,sedan,4WD,3951.0,1.51,5.0,5.0,5.0,5.0,optional,,optional,optional,optional,,16,4,13,9,184986,,,,
+cadillac,xts,2017,luxury car,very large,sedan,2WD,4268.0,1.37,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,21,21,0,0,147596,18.0,28.0,22.0,regular
+honda,fit,2017,station wagon,mini,hatchback,FWD,2534.0,1.28,5.0,5.0,5.0,4.0,,,,,,,48,31,17,4,412993,32.0,37.0,34.0,regular
+ford,fiesta,2017,station wagon,mini,wagon,,,,,,,,,,,,,,65,58,5,0,289093,,,,
+hyundai,accent,2017,station wagon,mini,wagon,,,,,,,,,,,,,,81,64,17,9,184081,,,,
+subaru,xv crosstrek,2017,station wagon,small,wagon,,,,,,,,,,,,,,18,10,8,2,769213,,,,
+toyota,prius v,2017,station wagon,small,wagon,FWD,3315.0,1.31,,,,4.0,,,optional,optional,optional,,19,19,0,0,244190,43.0,39.0,41.0,regular
+fiat,500l,2017,station wagon,small,hatchback,2WD,,,,,,,,,,,,,24,24,0,0,112469,22.0,30.0,25.0,premium
+ford,c-max hybrid,2017,station wagon,small,hatchback,FWD,3637.0,1.29,4.0,4.0,5.0,4.0,optional,,,,,,37,37,0,0,115963,42.0,38.0,40.0,regular
+ford,focus,2017,station wagon,small,wagon,,,,,,,,,,,,,,60,34,26,6,841734,,,,
+kia,soul,2017,station wagon,small,wagon,FWD,,,,,,,,,,,,,70,50,19,10,1346860,25.0,30.0,27.0,regular
+chevrolet,sonic,2017,station wagon,small,wagon,,,,,,,,,,,,,,74,59,13,13,244549,,,,
+nissan,versa note,2017,station wagon,small,hatchback,FWD,2455.0,1.28,,3.0,,4.0,,,,,,,96,80,12,7,600256,,,,
+subaru,outback,2017,station wagon,midsize,wagon,AWD,3628.0,1.219,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,3,2,1,0,769921,,,,
+toyota,sienna,2017,minivan,very large,van,4WD,4360.0,1.3,5.0,4.0,5.0,4.0,optional,,optional,,optional,,7,4,4,0,206725,18.0,24.0,20.0,regular
+honda,odyssey,2017,minivan,very large,van,FWD,4400.0,1.338,5.0,5.0,5.0,4.0,optional,,optional,optional,,,8,4,5,2,1289578,19.0,27.0,22.0,regular
+toyota,sienna,2017,minivan,very large,van,2WD,4360.0,1.3,5.0,4.0,5.0,4.0,optional,,optional,,optional,,20,16,4,2,1067897,19.0,27.0,22.0,regular
+kia,sedona,2017,minivan,very large,van,FWD,4426.0,1.33,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,21,7,14,11,215030,18.0,24.0,20.0,regular
+chrysler,pacifica,2017,minivan,very large,van,FWD,4299.0,1.38,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,27,21,5,0,156682,18.5,28.0,22.0,regular
+dodge,grand caravan,2017,minivan,very large,van,FWD,4605.0,1.24,4.0,4.0,5.0,4.0,optional,,,,,,41,26,15,5,1226909,17.0,25.0,20.0,gasoline or e85 | regular
+mitsubishi,outlander,2017,suv,small,SUV,4WD,3458.0,1.24,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,7,7,0,0,101350,22.0,28.0,24.5,premium | regular
+honda,hr-v,2017,suv,small,SUV,4WD,3047.0,1.315,5.0,4.0,5.0,4.0,,,,,,,9,0,9,5,177447,27.0,31.0,29.0,regular
+toyota,rav4,2017,suv,small,SUV,4WD,3597.0,1.23,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,10,10,0,0,197926,22.0,28.0,25.0,regular
+nissan,rogue,2017,suv,small,SUV,4WD,3542.0,1.24,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,13,9,5,3,1202111,25.0,32.0,27.0,regular
+jeep,renegade,2017,suv,small,SUV,2WD,3214.0,1.2086,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,13,8,4,0,180718,23.0,30.5,25.5,gasoline or e85 | premium
+subaru,forester,2017,suv,small,SUV,AWD,3395.0,1.23,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,17,9,9,2,1477741,23.0,28.0,25.0,premium | regular
+hyundai,tucson,2017,suv,small,SUV,4WD,3469.0,1.2436,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,18,12,5,0,148722,22.5,27.0,24.0,regular
+honda,cr-v,2017,suv,small,SUV,2WD,3412.0,1.2424,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,18,18,0,0,110439,27.0,33.0,29.0,regular
+ford,escape,2017,suv,small,SUV,4WD,3652.0,1.2,5.0,5.0,5.0,4.0,optional,,optional,optional,,,24,16,7,4,1351272,21.0,27.5,23.5,regular
+volkswagen,tiguan,2017,suv,small,SUV,2WD,3630.0,1.22,4.0,3.0,5.0,4.0,,,,,,,24,10,15,5,156404,20.0,24.0,22.0,premium
+honda,cr-v,2017,suv,small,SUV,4WD,3412.0,1.2448,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,25,20,4,0,202094,26.0,32.0,28.0,regular
+jeep,renegade,2017,suv,small,SUV,4WD,3214.0,1.1371,4.0,4.0,5.0,3.0,optional,,optional,optional,optional,,26,22,2,2,341425,22.5,30.0,25.0,premium | regular
+toyota,rav4,2017,suv,small,SUV,2WD,3597.0,1.22,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,28,28,0,0,153216,23.0,29.0,25.0,regular
+volkswagen,tiguan,2017,suv,small,SUV,4WD,3630.0,1.2,4.0,3.0,5.0,4.0,,,,,,,29,16,16,0,145607,,,,
+ford,escape,2017,suv,small,SUV,2WD,3652.0,1.19,5.0,5.0,5.0,4.0,optional,,optional,optional,,,29,22,6,2,1768510,22.0,29.0,25.0,regular
+jeep,patriot,2017,suv,small,SUV,4WD,3344.0,1.15,4.0,3.0,5.0,3.0,,,,,,,36,24,12,2,503880,20.0,25.0,22.0,regular
+jeep,compass,2017,suv,small,SUV,4WD,3322.0,1.24,4.0,3.0,5.0,4.0,,,,,,,40,21,20,8,401789,20.0,25.0,22.0,regular
+mitsubishi,outlander sport,2017,suv,small,SUV,2WD,,1.19,4.0,4.0,5.0,4.0,,,,,,,43,32,12,12,197002,23.0,29.0,25.0,regular
+chevrolet,trax,2017,suv,small,SUV,4WD,3346.0,1.21,5.0,5.0,5.0,4.0,optional,,optional,optional,,,45,15,33,0,166173,24.0,30.0,27.0,regular
+jeep,wrangler 2-door,2017,suv,small,SUV,4WD,,1.09,,,,3.0,,,,,,,46,23,23,20,438061,17.0,21.0,18.0,regular
+honda,hr-v,2017,suv,small,SUV,2WD,3047.0,1.2645,5.0,4.0,5.0,4.0,,,,,,,50,36,11,6,140934,26.5,33.5,29.5,regular
+nissan,rogue,2017,suv,small,SUV,2WD,3542.0,1.23,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,51,38,11,1,891138,26.0,33.0,29.0,regular
+jeep,compass,2017,suv,small,SUV,2WD,3322.0,1.2,4.0,3.0,5.0,4.0,,,,,,,55,40,15,0,321269,22.5,27.5,24.5,regular
+mitsubishi,outlander,2017,suv,small,SUV,2WD,3458.0,1.2,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,55,31,22,15,105863,25.0,30.0,27.0,regular
+jeep,patriot,2017,suv,small,SUV,2WD,3344.0,1.15,4.0,3.0,5.0,3.0,,,,,,,60,49,8,5,618728,22.5,27.5,24.5,regular
+hyundai,tucson,2017,suv,small,SUV,2WD,3469.0,1.2595,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,61,37,21,9,185863,24.0,30.0,26.5,regular
+mitsubishi,outlander sport,2017,suv,small,SUV,4WD,,1.23,4.0,4.0,5.0,4.0,,,,,,,67,45,21,5,152405,22.5,28.0,25.0,regular
+chevrolet,trax,2017,suv,small,SUV,2WD,3346.0,1.18,5.0,5.0,5.0,4.0,optional,,optional,optional,,,73,40,37,20,233527,25.0,33.0,28.0,regular
+honda,pilot,2017,suv,midsize,SUV,4WD,4226.0,1.2393,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,11,11,0,0,354126,18.5,26.0,21.5,regular
+kia,sorento,2017,suv,midsize,SUV,4WD,3854.0,1.2732,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,12,4,8,8,192211,19.0,25.0,22.0,regular
+toyota,4runner,2017,suv,midsize,SUV,4WD,4759.0,1.12,4.0,4.0,5.0,3.0,,,,,,,13,4,11,7,667774,17.0,20.0,18.0,regular
+toyota,highlander,2017,suv,midsize,SUV,4WD,4400.0,1.23,5.0,4.0,5.0,4.0,optional,,optional,standard,optional,,13,0,13,0,120591,19.5,26.0,22.0,regular
+ford,explorer,2017,suv,midsize,SUV,4WD,4633.0,1.22,5.0,5.0,5.0,4.0,optional,,optional,optional,,,13,10,3,1,604755,16.0,23.0,19.0,regular
+hyundai,santa fe,2017,suv,midsize,SUV,4WD,,,,,,,optional,,optional,optional,optional,,13,0,13,7,116678,18.0,24.0,20.0,regular
+jeep,grand cherokee,2017,suv,midsize,SUV,4WD,4679.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,16,11,6,3,1901695,16.0,23.5,19.0,midgrade | regular
+hyundai,santa fe,2017,suv,midsize,SUV,2WD,,,,,,,optional,,optional,optional,optional,,16,0,16,0,126743,18.0,25.0,21.0,regular
+honda,pilot,2017,suv,midsize,SUV,2WD,4226.0,1.2183,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,17,5,15,14,161750,19.5,27.0,22.5,regular
+jeep,grand cherokee,2017,suv,midsize,SUV,2WD,4679.0,1.17,4.0,5.0,5.0,3.0,optional,,optional,optional,optional,,17,11,5,0,465291,19.0,26.0,21.0,regular
+gmc,terrain,2017,suv,midsize,SUV,4WD,3936.0,1.22,4.0,4.0,5.0,4.0,optional,,optional,optional,,,18,12,6,4,369005,18.0,25.5,20.5,regular
+nissan,murano,2017,suv,midsize,SUV,4WD,,,,,,,optional,,optional,,optional,,19,19,0,0,251049,21.0,28.0,24.0,regular
+nissan,murano,2017,suv,midsize,SUV,2WD,,,,,,,optional,,optional,,optional,,19,19,0,0,184170,21.0,28.0,24.0,regular
+nissan,pathfinder,2017,suv,midsize,SUV,4WD,4325.0,1.21,5.0,4.0,5.0,4.0,optional,,optional,,optional,,20,7,14,12,450004,19.0,26.0,22.0,regular
+ford,edge,2017,suv,midsize,SUV,4WD,4140.0,1.2599,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,20,10,11,5,445718,17.0,24.0,20.0,regular
+jeep,cherokee,2017,suv,midsize,SUV,4WD,3960.0,1.23,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,20,12,7,2,1233091,21.0,28.0,23.0,gasoline or e85 | midgrade | regular
+ford,edge,2017,suv,midsize,SUV,2WD,4140.0,1.2618,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,21,11,12,0,269325,20.0,29.0,24.0,regular
+dodge,journey,2017,suv,midsize,SUV,4WD,4200.0,1.21,4.0,4.0,5.0,4.0,,,,,,,23,20,3,0,247043,16.0,24.0,19.0,regular
+nissan,pathfinder,2017,suv,midsize,SUV,2WD,4325.0,1.22,5.0,4.0,5.0,4.0,optional,,optional,,optional,,25,20,4,2,386988,20.0,27.0,23.0,regular
+jeep,cherokee,2017,suv,midsize,SUV,2WD,3960.0,1.22,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,26,19,8,1,601120,21.0,30.0,25.0,gasoline or e85 | midgrade | regular
+chevrolet,equinox,2017,suv,midsize,SUV,4WD,3936.0,1.22,4.0,4.0,5.0,4.0,optional,,optional,optional,,,29,20,9,2,795787,20.0,28.0,23.0,gasoline or e85 | regular
+jeep,wrangler 4-door,2017,suv,midsize,SUV,4WD,4211.0,1.09,,3.0,,3.0,,,,,,,31,15,17,10,1480243,16.0,20.5,18.0,regular
+kia,sorento,2017,suv,midsize,SUV,2WD,3854.0,1.2529,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,32,12,22,0,244783,20.0,27.0,23.0,regular
+gmc,terrain,2017,suv,midsize,SUV,2WD,3936.0,1.19,4.0,4.0,5.0,4.0,optional,,optional,optional,,,33,22,10,1,595721,21.0,31.0,25.0,gasoline or e85 | regular
+ford,explorer,2017,suv,midsize,SUV,2WD,4633.0,1.24,5.0,5.0,5.0,4.0,optional,,optional,optional,,,33,21,11,6,279681,18.0,25.5,21.0,regular
+toyota,4runner,2017,suv,midsize,SUV,2WD,4759.0,1.12,4.0,4.0,5.0,3.0,,,,,,,34,23,10,0,235145,17.0,21.0,18.0,regular
+ford,flex,2017,suv,midsize,SUV,2WD,,1.24,,,,4.0,optional,,optional,,,,38,38,0,0,166244,16.0,23.0,19.0,regular
+hyundai,santa fe sport,2017,suv,midsize,SUV,4WD,3733.0,1.29,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,39,9,35,15,296306,19.5,26.0,22.0,regular
+chevrolet,equinox,2017,suv,midsize,SUV,2WD,3936.0,1.19,4.0,4.0,5.0,4.0,optional,,optional,optional,,,45,32,12,6,1523947,21.0,31.0,25.0,gasoline or e85 | regular
+dodge,journey,2017,suv,midsize,SUV,2WD,4200.0,1.2,4.0,4.0,5.0,4.0,,,,,,,45,26,19,12,728704,18.0,25.0,20.0,gasoline or e85 | regular
+hyundai,santa fe sport,2017,suv,midsize,SUV,2WD,3733.0,1.27,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,51,26,26,15,421969,20.5,27.5,23.5,regular
+dodge,durango,2017,suv,large,SUV,2WD,4946.0,1.18,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,11,7,3,3,248854,16.5,24.0,19.0,midgrade | regular
+dodge,durango,2017,suv,large,SUV,4WD,4946.0,1.16,4.0,4.0,5.0,3.0,optional,,optional,optional,optional,,15,2,15,9,414697,16.0,23.5,19.0,midgrade | regular
+ford,expedition,2017,suv,large,SUV,4WD,6125.0,1.18,5.0,5.0,5.0,4.0,optional,,,,,,17,6,11,6,137374,15.0,20.0,17.0,regular
+chevrolet,tahoe,2017,suv,large,SUV,4WD,5672.0,1.147,4.0,5.0,5.0,3.0,optional,,optional,optional,optional,,19,12,6,4,412450,,,,
+buick,enclave,2017,suv,large,SUV,2WD,4888.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,,,20,15,4,2,349535,15.0,22.0,18.0,regular
+buick,enclave,2017,suv,large,SUV,4WD,4888.0,1.26,5.0,5.0,5.0,4.0,optional,,optional,optional,,,24,24,0,0,254700,15.0,22.0,17.0,regular
+gmc,yukon,2017,suv,large,SUV,4WD,5672.0,1.147,4.0,5.0,5.0,3.0,optional,,optional,optional,optional,,27,14,14,13,232618,,,,
+chevrolet,traverse,2017,suv,large,SUV,2WD,4888.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,,,27,16,11,3,636416,15.0,22.0,18.0,regular
+chevrolet,tahoe,2017,suv,large,SUV,2WD,5672.0,1.139,4.0,5.0,5.0,3.0,optional,,optional,optional,optional,,28,13,17,7,322663,,,,
+chevrolet,traverse,2017,suv,large,SUV,4WD,4888.0,1.26,5.0,5.0,5.0,4.0,optional,,optional,optional,,,29,19,9,2,435946,15.0,22.0,17.0,regular
+gmc,yukon,2017,suv,large,SUV,2WD,5672.0,1.139,4.0,5.0,5.0,3.0,optional,,optional,optional,optional,,40,0,40,26,119156,,,,
+ford,expedition,2017,suv,large,SUV,2WD,6125.0,1.16,5.0,5.0,5.0,3.0,optional,,,,,,55,24,29,15,105353,15.0,21.0,18.0,regular
+gmc,yukon xl 1500,2017,suv,very large,SUV,4WD,5837.0,1.172,4.0,4.0,5.0,3.0,optional,,optional,optional,optional,,0,0,0,0,186403,,,,
+chevrolet,suburban 1500,2017,suv,very large,SUV,4WD,5837.0,1.172,4.0,4.0,5.0,3.0,optional,,optional,optional,optional,,8,8,0,0,278088,,,,
+ford,expedition el,2017,suv,very large,SUV,4WD,6125.0,1.18,5.0,5.0,5.0,4.0,optional,,,,,,16,16,0,0,126577,15.0,19.0,16.0,regular
+chevrolet,suburban 1500,2017,suv,very large,SUV,2WD,5837.0,1.159,4.0,4.0,5.0,3.0,optional,,optional,optional,optional,,25,0,25,0,141444,,,,
+landrover,range rover evoque,2017,luxury suv,small,SUV,4WD,,,,,,,optional,,optional,standard,optional,,0,0,0,0,104037,20.5,28.5,23.5,premium
+buick,encore,2017,luxury suv,small,SUV,4WD,3346.0,1.21,5.0,5.0,5.0,4.0,optional,,optional,optional,,,44,10,39,24,221553,25.0,30.5,27.5,regular
+buick,encore,2017,luxury suv,small,SUV,2WD,3346.0,1.18,5.0,5.0,5.0,4.0,optional,,optional,optional,,,46,34,11,7,423729,26.0,33.0,29.0,regular
+lexus,nx 200t,2017,luxury suv,midsize,SUV,4WD,3982.0,1.248,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,0,0,0,0,133129,22.0,28.0,24.0,premium
+infiniti,qx60,2017,luxury suv,midsize,SUV,2WD,4325.0,1.22,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,0,0,0,0,144301,20.0,27.0,22.0,premium
+bmw,x5,2017,luxury suv,midsize,SUV,4WD,4679.0,1.1945,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,4,2,2,0,348071,,,,
+acura,rdx,2017,luxury suv,midsize,SUV,2WD,3821.0,1.24,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,4,4,0,0,189668,20.0,28.0,23.0,premium
+bmw,x3,2017,luxury suv,midsize,SUV,4WD,4050.0,1.23,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,5,0,5,5,334302,,,,
+infiniti,qx60,2017,luxury suv,midsize,SUV,4WD,4325.0,1.21,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,9,0,9,3,243080,19.0,26.0,22.0,premium
+audi,q5,2017,luxury suv,midsize,SUV,4WD,4189.0,1.27,4.0,4.0,5.0,4.0,optional,,optional,optional,optional,,12,4,8,4,412963,19.0,26.5,21.5,premium | premium or e85
+acura,rdx,2017,luxury suv,midsize,SUV,4WD,3821.0,1.26,5.0,5.0,5.0,4.0,optional,,optional,optional,optional,,12,12,0,0,293285,19.0,27.0,22.0,premium
+lexus,nx 200t,2017,luxury suv,midsize,SUV,2WD,3982.0,1.2472,5.0,4.0,5.0,4.0,optional,,optional,optional,optional,,15,0,15,0,130217,22.0,28.0,25.0,premium
+volvo,xc60,2017,luxury suv,midsize,SUV,4WD,4180.0,1.216,5.0,5.0,5.0,4.0,optional,,optional,optional,standard,,29,0,29,25,122100,20.0,28.0,22.5,premium | regular
+porsche,cayenne,2017,luxury suv,large,SUV,4WD,,,,,,,optional,,optional,optional,,,0,0,0,0,140637,18.0,24.0,20.0,premium
+lexus,gx 460,2017,luxury suv,large,SUV,4WD,,,,,,,optional,,optional,optional,optional,,3,0,3,4,226966,15.0,18.0,16.0,premium
+cadillac,escalade,2017,luxury suv,large,SUV,4WD,5812.0,1.15,4.0,4.0,5.0,3.0,optional,,optional,optional,optional,,6,0,6,0,120388,15.0,20.0,17.0,regular
+landrover,range rover,2017,luxury suv,large,SUV,4WD,,,,,,,,,,,,,15,0,15,18,130863,17.0,23.0,19.0,diesel | premium
+gmc,canyon crew cab,2017,pickup,small,crew cab,4WD,4418.0,1.16,4.0,4.0,5.0,3.0,,,optional,optional,,,15,7,8,0,102690,19.0,24.0,21.0,diesel | regular
+chevrolet,colorado ext. cab,2017,pickup,small,extended cab,2WD,4178.0,1.1491,4.0,4.0,5.0,3.0,,,optional,optional,,,15,0,15,8,101049,19.5,26.0,22.0,diesel | regular
+chevrolet,colorado crew cab,2017,pickup,small,crew cab,2WD,4418.0,1.15,4.0,4.0,5.0,3.0,,,optional,optional,,,16,5,11,6,141790,19.5,26.0,22.0,diesel | regular
+nissan,frontier crew cab short bed,2017,pickup,small,crew cab,4WD,4550.0,1.18,4.0,3.0,5.0,4.0,,,,,,,21,7,15,0,212739,15.5,21.0,17.5,regular
+toyota,tacoma double cab short bed,2017,pickup,small,crew cab,4WD,4536.0,1.19,4.0,4.0,5.0,4.0,optional,,,,,,21,12,9,3,255258,18.5,21.5,20.0,regular
+toyota,tacoma double cab short bed,2017,pickup,small,crew cab,2WD,4536.0,1.28,4.0,4.0,5.0,4.0,optional,,,,,,29,17,11,0,147758,19.0,23.5,21.0,regular
+chevrolet,colorado crew cab,2017,pickup,small,crew cab,4WD,4418.0,1.16,4.0,4.0,5.0,3.0,,,optional,optional,,,32,21,10,7,240560,19.0,24.0,21.0,diesel | regular
+nissan,frontier king cab,2017,pickup,small,extended cab,2WD,,1.16,,,,3.0,,,,,,,42,37,4,5,172775,16.5,22.5,19.0,regular
+nissan,frontier crew cab short bed,2017,pickup,small,crew cab,2WD,4550.0,1.16,4.0,3.0,5.0,3.0,,,,,,,58,49,11,7,220126,16.5,22.5,19.0,regular
+toyota,tundra crew max,2017,pickup,large,crew cab,4WD,5735.0,1.18,4.0,4.0,5.0,4.0,optional,,,,,,7,0,7,2,510093,13.5,17.5,15.5,regular
+ford,f-150 supercab,2017,pickup,large,extended cab,4WD,4732.0,1.19,5.0,5.0,5.0,4.0,optional,,optional,optional,,,11,2,10,2,395598,,,,
+toyota,tundra double cab short bed,2017,pickup,large,extended cab,4WD,5698.0,1.18,4.0,4.0,5.0,4.0,optional,,,,,,13,5,8,0,287843,13.5,17.5,15.5,regular
+ram,1500 crew cab long bed,2017,pickup,large,crew cab,4WD,5441.0,1.15,4.0,4.0,5.0,3.0,,,,,,,16,8,8,9,188357,15.5,22.0,18.0,diesel | gasoline or e85 | midgrade
+toyota,tundra double cab short bed,2017,pickup,large,extended cab,2WD,5698.0,1.15,4.0,4.0,5.0,3.0,optional,,,,,,17,13,4,0,174791,14.0,18.5,15.5,regular
+gmc,sierra 1500 ext. cab,2017,pickup,large,extended cab,4WD,5262.0,1.21,5.0,5.0,5.0,4.0,,,optional,optional,optional,,20,13,7,0,343354,,,,
+ford,f-150 supercab,2017,pickup,large,extended cab,2WD,4732.0,1.19,5.0,5.0,5.0,4.0,optional,,optional,optional,,,23,12,12,0,193828,,,,
+chevrolet,silverado 1500 ext. cab,2017,pickup,large,extended cab,4WD,5262.0,1.21,5.0,5.0,5.0,4.0,,,optional,optional,optional,,24,13,11,3,1152425,,,,
+ford,f-150 crew cab,2017,pickup,large,crew cab,4WD,5060.0,1.19,5.0,5.0,5.0,4.0,optional,,optional,optional,,,25,11,15,7,1552783,,,,
+chevrolet,silverado 1500 crew cab,2017,pickup,large,crew cab,4WD,5540.0,1.22,5.0,5.0,5.0,4.0,,,optional,optional,optional,,26,15,11,4,1769896,,,,
+gmc,sierra 1500 ext. cab,2017,pickup,large,extended cab,2WD,5262.0,1.22,5.0,5.0,5.0,4.0,,,optional,optional,optional,,27,27,0,0,112477,,,,
+gmc,sierra 1500 crew cab,2017,pickup,large,crew cab,4WD,5540.0,1.22,5.0,5.0,5.0,4.0,,,optional,optional,optional,,29,14,15,5,871192,,,,
+ram,1500 quad cab,2017,pickup,large,extended cab,4WD,5331.0,1.15,4.0,4.0,5.0,3.0,,,,,,,30,24,6,5,605424,15.5,22.0,18.0,diesel | gasoline or e85 | midgrade
+ford,f-150 crew cab,2017,pickup,large,crew cab,2WD,5060.0,1.19,5.0,5.0,5.0,4.0,optional,,optional,optional,,,30,20,9,3,498303,,,,
+chevrolet,silverado 1500,2017,pickup,large,pickup,2WD,5401.0,1.21,5.0,5.0,5.0,4.0,,,optional,optional,optional,,32,19,13,3,236798,,,,
+toyota,tundra crew max,2017,pickup,large,crew cab,2WD,5735.0,1.15,4.0,4.0,5.0,3.0,optional,,,,,,34,22,13,0,176345,14.0,18.5,15.5,regular
+chevrolet,silverado 1500 ext. cab,2017,pickup,large,extended cab,2WD,5262.0,1.22,5.0,5.0,5.0,4.0,,,optional,optional,optional,,37,24,13,6,432361,,,,
+ram,1500 crew cab short bed,2017,pickup,large,crew cab,2WD,5441.0,1.18,4.0,4.0,5.0,4.0,,,,,,,37,21,17,10,416552,17.0,25.0,20.0,diesel | gasoline or e85 | midgrade
+ram,1500 crew cab short bed,2017,pickup,large,crew cab,4WD,5441.0,1.15,4.0,4.0,5.0,3.0,,,,,,,39,17,22,10,1209652,15.5,22.0,18.0,diesel | gasoline or e85 | midgrade
+ram,1500 quad cab,2017,pickup,large,extended cab,2WD,5331.0,1.18,4.0,4.0,5.0,4.0,,,,,,,41,16,25,5,346230,17.0,25.0,20.0,diesel | gasoline or e85 | midgrade
+ford,f-150,2017,pickup,large,pickup,2WD,4732.0,1.19,5.0,5.0,5.0,4.0,optional,,optional,optional,,,42,36,7,8,107246,,,,
+ram,1500 short bed,2017,pickup,large,pickup,2WD,5331.0,1.18,4.0,4.0,5.0,4.0,,,,,,,44,22,22,16,103962,17.0,25.0,20.0,diesel | gasoline or e85 | midgrade
+gmc,sierra 1500 crew cab,2017,pickup,large,crew cab,2WD,5540.0,1.21,5.0,5.0,5.0,4.0,,,optional,optional,optional,,48,33,15,6,264813,,,,
+chevrolet,silverado 1500,2017,pickup,large,pickup,4WD,5401.0,1.22,5.0,5.0,5.0,4.0,,,optional,optional,optional,,51,26,26,14,119212,,,,
+chevrolet,silverado 1500 crew cab,2017,pickup,large,crew cab,2WD,5540.0,1.21,5.0,5.0,5.0,4.0,,,optional,optional,optional,,54,30,25,3,713318,,,,
+chevrolet,silverado 2500 ext. cab,2017,pickup,very large,extended cab,4WD,6569.0,1.17,4.0,4.0,5.0,3.0,,,optional,optional,,,15,10,5,0,150684,,,,
+chevrolet,silverado 3500 crew cab,2017,pickup,very large,crew cab,4WD,,,,,,,,,optional,optional,,,15,0,15,5,151813,,,,
+chevrolet,silverado 2500 crew cab,2017,pickup,very large,crew cab,4WD,,1.169,,,5.0,3.0,,,optional,optional,,,17,13,4,2,526309,,,,
+gmc,sierra 2500 crew cab,2017,pickup,very large,crew cab,4WD,,1.169,,,5.0,3.0,,,optional,optional,,,22,11,11,3,274346,,,,
+ford,f250 crew cab,2017,pickup,very large,crew cab,4WD,6697.0,1.076,4.0,5.0,5.0,3.0,optional,,optional,optional,,,30,15,15,0,150292,,,,
+ram,2500 crew cab short bed,2017,pickup,very large,crew cab,4WD,6811.0,1.13,4.0,4.0,5.0,3.0,,,,,,,30,13,17,6,580038,,,,
+ram,3500 crew cab long bed,2017,pickup,very large,crew cab,4WD,,,,,,,,,,,,,32,19,13,3,239085,,,,
+ram,2500 mega cab,2017,pickup,very large,crew cab,4WD,6811.0,1.13,4.0,4.0,5.0,3.0,,,,,,,47,18,31,0,100187,,,,
+ram,2500 crew cab long bed,2017,pickup,very large,crew cab,4WD,6811.0,1.13,4.0,4.0,5.0,3.0,,,,,,,63,26,38,11,144323,,,,
