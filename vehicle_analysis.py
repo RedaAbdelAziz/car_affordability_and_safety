@@ -15,7 +15,7 @@ import statsmodels.formula.api as smf
 from patsy import build_design_matrices
 from scipy.stats import spearmanr
 
-DATA = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
+DATA = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent / "vehicle_research"
 MAIN = ["car", "suv", "pickup"]          
 TYPES = {"multi_vehicle_death_rate": "multi", "single_vehicle_death_rate": "single"}
 
@@ -126,8 +126,21 @@ def run_q1(data, label, plot=False):
 
 
 run_q1(q1, "main", plot=True).to_csv("q1_results.csv", index=False)
-run_q1(q1[q1["nhtsa_candidates"] == 1], "sensitivity: single NHTSA match only"
+nhtsa_weight = q1["curb_weight_source"].eq("NHTSA") if "curb_weight_source" in q1 else pd.Series(True,index=q1.index)
+run_q1(q1[(q1["nhtsa_candidates"] == 1) & nhtsa_weight], "sensitivity: single NHTSA match and NHTSA weight only"
        ).to_csv("q1_sensitivity.csv", index=False)
+if "curb_weight_source" in q1:
+    run_q1(q1[nhtsa_weight], "sensitivity: original NHTSA weights only").to_csv("q1_nhtsa_only.csv",index=False)
+    if "cvs_measurement_years" in audit:
+        within = pd.Series(False,index=df.index)
+        for idx,a in audit.iterrows():
+            ys = str(a.get("cvs_measurement_years", "")).split(" | ")
+            try:
+                ys = [int(float(y)) for y in ys]
+                within.loc[idx] = bool(ys) and all(a.model_year_start <= y <= a.model_year_end for y in ys)
+            except (ValueError,TypeError):
+                pass
+        run_q1(q1[nhtsa_weight | within.reindex(q1.index)], "sensitivity: CVS measurement years within IIHS model-year span").to_csv("q1_cvs_year_sensitivity.csv", index=False)
 
 # ---------------- Question 2 ----------------
 q2 = df.dropna(subset=["static_stability_factor", "rollover_death_rate",
@@ -198,3 +211,24 @@ for ax, cls in zip(axes, MAIN):
 axes[0].set_ylabel("Rollover driver death rate")
 fig.tight_layout()
 fig.savefig("q2_scatter.png", dpi=180)
+
+
+if "track_height_ratio" in df:
+    proxy = df.dropna(subset=["track_height_ratio", "rollover_death_rate", "registered_vehicle_years"]).copy()
+    proxy = proxy[(proxy.track_height_ratio > 0) & (proxy.registered_vehicle_years > 0)]
+    proxy["exposure"] = proxy.registered_vehicle_years / 1e6
+    proxy["deaths"] = np.rint(proxy.rollover_death_rate * proxy.exposure).astype(int)
+    proxy["ratio10"] = (proxy.track_height_ratio - proxy.track_height_ratio.mean()) / 0.1
+    comparison=[]
+    for label, sample, predictor in [("Track/height proxy, all available", proxy, "ratio10"),
+            ("Track/height proxy, SSF overlap",proxy.dropna(subset=["static_stability_factor"]).copy(),"ratio10"),
+            ("Actual SSF, same overlap",proxy.dropna(subset=["static_stability_factor"]).copy(),"ssf10")]:
+        if len(sample)<20: continue
+        if predictor=="ssf10": sample["ssf10"]=(sample.static_stability_factor-sample.static_stability_factor.mean())/0.1
+        model=fit_pois(f"deaths ~ {predictor} + C(vehicle_class) + C(model_year)",sample)
+        lo,hi=model.conf_int().loc[predictor]
+        comparison.append({"model":label,"n":len(sample),"rate_ratio_per_0.1":np.exp(model.params[predictor]),"ci_low":np.exp(lo),"ci_high":np.exp(hi),"p":model.pvalues[predictor]})
+    out=pd.DataFrame(comparison)
+    out.to_csv("q2_geometry_proxy.csv",index=False)
+    print("\n=== Q2 supplemental geometry analysis (proxy is not SSF) ===")
+    print(out.to_string(index=False,float_format=lambda v:f"{v:.4f}"))

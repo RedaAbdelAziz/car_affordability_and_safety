@@ -365,3 +365,6 @@ if __name__=='__main__':
     parser.add_argument('--input-dir',type=Path,default=Path(__file__).resolve().parent)
     parser.add_argument('--output-dir',type=Path,default=Path(__file__).resolve().parent)
     args=parser.parse_args(); build(args.input_dir,args.output_dir)
+    import sys
+    from vehicle_enrichment import enrich_outputs
+    enrich_outputs(args.input_dir,args.output_dir,sys.modules[__name__])

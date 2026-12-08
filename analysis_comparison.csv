@@ -1,0 +1,145 @@
+analysis,group,metric,before,after,change
+q1_results.csv,car,vehicle_rows,119.0,132.0,13.0
+q1_results.csv,car,models,62.0,65.0,3.0
+q1_results.csv,car,single_minus_multi,-11.783551489629568,-12.051152111685216,-0.2676006220556477
+q1_results.csv,car,p_level,1.2042905296055442e-16,9.50904019766527e-17,-2.5338650983901715e-17
+q1_results.csv,car,multi_slope_per_1000lb,-15.76113861407567,-17.806519329550923,-2.045380715475254
+q1_results.csv,car,p_multi_slope,2.070324620368807e-05,7.317166530914033e-06,-1.3386079672774038e-05
+q1_results.csv,car,single_slope_per_1000lb,-5.881656466518827,-7.115014064371271,-1.2333575978524447
+q1_results.csv,car,p_single_slope,0.1077907750065706,0.0471093221353417,-0.0606814528712289
+q1_results.csv,car,slope_diff,9.879482147556844,10.691505265179652,0.8120231176228074
+q1_results.csv,car,p_slope_diff,0.0032666513319695,0.0011657396433185,-0.0021009116886509995
+q1_results.csv,car,p_spline_shape_diff,0.0505051674737597,0.0208085146443003,-0.0296966528294594
+q1_results.csv,car,p_curvature,0.0044788886272283,0.0010458204148698,-0.0034330682123584998
+q1_results.csv,suv,vehicle_rows,162.0,189.0,27.0
+q1_results.csv,suv,models,44.0,53.0,9.0
+q1_results.csv,suv,single_minus_multi,-5.385534981826961,-4.76799238896017,0.6175425928667906
+q1_results.csv,suv,p_level,4.04418402969803e-06,6.916175697335596e-05,6.511757294365792e-05
+q1_results.csv,suv,multi_slope_per_1000lb,-4.740010963586073,-4.555398095878436,0.18461286770763685
+q1_results.csv,suv,p_multi_slope,3.2067962859153834e-05,0.0001863295647936,0.00015426160193444615
+q1_results.csv,suv,single_slope_per_1000lb,-0.5152731146221825,-0.5475542676734415,-0.032281153051259004
+q1_results.csv,suv,p_single_slope,0.5431517118225422,0.4941794558763944,-0.04897225594614779
+q1_results.csv,suv,slope_diff,4.2247378489638905,4.007843828204995,-0.21689402075889586
+q1_results.csv,suv,p_slope_diff,0.0006134928054329,0.0022185342198066,0.0016050414143736998
+q1_results.csv,suv,p_spline_shape_diff,0.0090016754043267,0.0104302097269089,0.001428534322582201
+q1_results.csv,suv,p_curvature,0.069327901856588,0.0113113377972126,-0.05801656405937541
+q1_results.csv,pickup,vehicle_rows,73.0,80.0,7.0
+q1_results.csv,pickup,models,40.0,43.0,3.0
+q1_results.csv,pickup,single_minus_multi,-1.8583662475111715,-1.631970696828779,0.22639555068239248
+q1_results.csv,pickup,p_level,0.0268329526223845,0.053698774868444,0.026865822246059504
+q1_results.csv,pickup,multi_slope_per_1000lb,0.8120682538929422,-0.1674999675360479,-0.9795682214289901
+q1_results.csv,pickup,p_multi_slope,0.4550829758374988,0.874885457470105,0.41980248163260625
+q1_results.csv,pickup,single_slope_per_1000lb,3.220091922241584,2.439371366329759,-0.7807205559118251
+q1_results.csv,pickup,p_single_slope,0.0040282644665405,0.0133201739522753,0.0092919094857348
+q1_results.csv,pickup,slope_diff,2.4080236683486413,2.606871333865807,0.1988476655171656
+q1_results.csv,pickup,p_slope_diff,0.1355459673820787,0.0724207623202947,-0.063125205061784
+q1_results.csv,pickup,p_spline_shape_diff,0.0213691948309991,0.0002324083648006,-0.0211367864661985
+q1_results.csv,pickup,p_curvature,0.0184201831578538,0.0029254726881063,-0.0154947104697475
+q1_descriptives.csv,car,rows,119.0,132.0,13.0
+q1_descriptives.csv,car,models,62.0,65.0,3.0
+q1_descriptives.csv,car,median_weight_lb,3214.0,3225.0,11.0
+q1_descriptives.csv,car,min_weight_lb,2079.0,2079.0,0.0
+q1_descriptives.csv,car,max_weight_lb,4299.0,4299.0,0.0
+q1_descriptives.csv,car,wtd_multi_rate,30.022667926327813,30.454326730441903,0.43165880411408963
+q1_descriptives.csv,car,wtd_single_rate,18.239116436698232,18.403174618756687,0.16405818205845435
+q1_descriptives.csv,luxury car,rows,24.0,32.0,8.0
+q1_descriptives.csv,luxury car,models,16.0,21.0,5.0
+q1_descriptives.csv,luxury car,median_weight_lb,3750.0,3750.0,0.0
+q1_descriptives.csv,luxury car,min_weight_lb,3362.0,3362.0,0.0
+q1_descriptives.csv,luxury car,max_weight_lb,4268.0,4321.0603388236,53.06033882360043
+q1_descriptives.csv,luxury car,wtd_multi_rate,9.22319754190875,9.31267467762517,0.08947713571641991
+q1_descriptives.csv,luxury car,wtd_single_rate,10.72461503061704,10.38416352311916,-0.34045150749788
+q1_descriptives.csv,luxury suv,rows,27.0,31.0,4.0
+q1_descriptives.csv,luxury suv,models,13.0,16.0,3.0
+q1_descriptives.csv,luxury suv,median_weight_lb,4272.0,4272.0,0.0
+q1_descriptives.csv,luxury suv,min_weight_lb,3346.0,3346.0,0.0
+q1_descriptives.csv,luxury suv,max_weight_lb,5812.0,5812.0,0.0
+q1_descriptives.csv,luxury suv,wtd_multi_rate,7.646460329013465,7.10138152121429,-0.5450788077991744
+q1_descriptives.csv,luxury suv,wtd_single_rate,6.885118027026455,6.746095705847296,-0.13902232117915947
+q1_descriptives.csv,pickup,rows,73.0,80.0,7.0
+q1_descriptives.csv,pickup,models,40.0,43.0,3.0
+q1_descriptives.csv,pickup,median_weight_lb,5441.0,5441.0,0.0
+q1_descriptives.csv,pickup,min_weight_lb,4019.0,3558.260911663924,-460.73908833607584
+q1_descriptives.csv,pickup,max_weight_lb,6994.0,6994.0,0.0
+q1_descriptives.csv,pickup,wtd_multi_rate,15.173356275507643,14.9630465645162,-0.21030971099144402
+q1_descriptives.csv,pickup,wtd_single_rate,13.314990027996467,13.331075867687415,0.016085839690948234
+q1_descriptives.csv,sports car,rows,5.0,9.0,4.0
+q1_descriptives.csv,sports car,models,3.0,5.0,2.0
+q1_descriptives.csv,sports car,median_weight_lb,3520.0,3705.970627327792,185.97062732779204
+q1_descriptives.csv,sports car,min_weight_lb,3300.0,3300.0,0.0
+q1_descriptives.csv,sports car,max_weight_lb,3791.0,3999.1854360336793,208.18543603367925
+q1_descriptives.csv,sports car,wtd_multi_rate,25.251101694155093,27.96246529304921,2.711363598894117
+q1_descriptives.csv,sports car,wtd_single_rate,27.241891543832622,30.15671384349893,2.9148222996663087
+q1_descriptives.csv,suv,rows,162.0,189.0,27.0
+q1_descriptives.csv,suv,models,44.0,53.0,9.0
+q1_descriptives.csv,suv,median_weight_lb,4185.5,4171.0,-14.5
+q1_descriptives.csv,suv,min_weight_lb,3047.0,3031.3561050420667,-15.643894957933298
+q1_descriptives.csv,suv,max_weight_lb,6125.0,6125.0,0.0
+q1_descriptives.csv,suv,wtd_multi_rate,14.563003877622474,14.335534986888268,-0.2274688907342064
+q1_descriptives.csv,suv,wtd_single_rate,9.177468895795505,9.567542597928089,0.3900737021325842
+q1_descriptives.csv,wagon/minivan,rows,21.0,27.0,6.0
+q1_descriptives.csv,wagon/minivan,models,12.0,13.0,1.0
+q1_descriptives.csv,wagon/minivan,median_weight_lb,4360.0,4360.0,0.0
+q1_descriptives.csv,wagon/minivan,min_weight_lb,2455.0,2455.0,0.0
+q1_descriptives.csv,wagon/minivan,max_weight_lb,4684.0,4684.0,0.0
+q1_descriptives.csv,wagon/minivan,wtd_multi_rate,17.158253648199597,16.22381100332634,-0.9344426448732577
+q1_descriptives.csv,wagon/minivan,wtd_single_rate,7.086948603374129,6.715965306159226,-0.3709832972149032
+q2_poisson.csv,"Poisson, SSF only (no controls)",n,504.0,504.0,0.0
+q2_poisson.csv,"Poisson, SSF only (no controls)",rate_ratio_per_0.1_SSF,0.9885553554713784,0.9885553554713784,0.0
+q2_poisson.csv,"Poisson, SSF only (no controls)",ci_low,0.886553051848583,0.886553051848583,0.0
+q2_poisson.csv,"Poisson, SSF only (no controls)",ci_high,1.1022935274921926,1.1022935274921926,0.0
+q2_poisson.csv,"Poisson, SSF only (no controls)",p,0.835885249040871,0.835885249040871,0.0
+q2_poisson.csv,Poisson + class + model year (MAIN),n,504.0,504.0,0.0
+q2_poisson.csv,Poisson + class + model year (MAIN),rate_ratio_per_0.1_SSF,0.5193489503505868,0.5193489503505868,0.0
+q2_poisson.csv,Poisson + class + model year (MAIN),ci_low,0.4266865315843982,0.4266865315843982,0.0
+q2_poisson.csv,Poisson + class + model year (MAIN),ci_high,0.6321346287371747,0.6321346287371747,0.0
+q2_poisson.csv,Poisson + class + model year (MAIN),p,6.39828815482631e-11,6.39828815482631e-11,0.0
+q2_poisson.csv,Negative binomial,n,504.0,504.0,0.0
+q2_poisson.csv,Negative binomial,rate_ratio_per_0.1_SSF,0.5481590709731184,0.5481590709731184,0.0
+q2_poisson.csv,Negative binomial,ci_low,0.4454629204626746,0.4454629204626746,0.0
+q2_poisson.csv,Negative binomial,ci_high,0.6745305911837154,0.6745305911837154,0.0
+q2_poisson.csv,Negative binomial,p,1.3474900401728872e-08,1.3474900401728872e-08,0.0
+q2_poisson.csv,Single NHTSA match only,n,487.0,487.0,0.0
+q2_poisson.csv,Single NHTSA match only,rate_ratio_per_0.1_SSF,0.511265398026496,0.511265398026496,0.0
+q2_poisson.csv,Single NHTSA match only,ci_low,0.420090174285997,0.420090174285997,0.0
+q2_poisson.csv,Single NHTSA match only,ci_high,0.6222290432368829,0.6222290432368829,0.0
+q2_poisson.csv,Single NHTSA match only,p,2.1683129138884872e-11,2.1683129138884872e-11,0.0
+q2_poisson.csv,car only,n,129.0,129.0,0.0
+q2_poisson.csv,car only,rate_ratio_per_0.1_SSF,0.5367149116563853,0.5367149116563853,0.0
+q2_poisson.csv,car only,ci_low,0.4080384794789368,0.4080384794789368,0.0
+q2_poisson.csv,car only,ci_high,0.7059699290179112,0.7059699290179112,0.0
+q2_poisson.csv,car only,p,8.602700322131412e-06,8.602700322131412e-06,0.0
+q2_poisson.csv,suv only,n,194.0,194.0,0.0
+q2_poisson.csv,suv only,rate_ratio_per_0.1_SSF,0.4916635505039561,0.4916635505039561,0.0
+q2_poisson.csv,suv only,ci_low,0.3487911137947896,0.3487911137947896,0.0
+q2_poisson.csv,suv only,ci_high,0.693059648980562,0.693059648980562,0.0
+q2_poisson.csv,suv only,p,5.055521915252248e-05,5.055521915252248e-05,0.0
+q2_poisson.csv,pickup only,n,86.0,86.0,0.0
+q2_poisson.csv,pickup only,rate_ratio_per_0.1_SSF,0.6019189016690621,0.6019189016690621,0.0
+q2_poisson.csv,pickup only,ci_low,0.353336981043231,0.353336981043231,0.0
+q2_poisson.csv,pickup only,ci_high,1.025384784566781,1.025384784566781,0.0
+q2_poisson.csv,pickup only,p,0.0617994984067507,0.0617994984067507,0.0
+q2_spearman.csv,all,n,504.0,504.0,0.0
+q2_spearman.csv,all,spearman_rho,-0.0351170252549236,-0.0351170252549236,0.0
+q2_spearman.csv,all,p_naive,0.4314806992150388,0.4314806992150388,0.0
+q2_spearman.csv,car,n,129.0,129.0,0.0
+q2_spearman.csv,car,spearman_rho,-0.2176814244181915,-0.2176814244181915,0.0
+q2_spearman.csv,car,p_naive,0.0132079216532636,0.0132079216532636,0.0
+q2_spearman.csv,luxury car,n,34.0,34.0,0.0
+q2_spearman.csv,luxury car,spearman_rho,-0.2140507725818631,-0.2140507725818631,0.0
+q2_spearman.csv,luxury car,p_naive,0.2241432566206446,0.2241432566206446,0.0
+q2_spearman.csv,luxury suv,n,31.0,31.0,0.0
+q2_spearman.csv,luxury suv,spearman_rho,-0.2166155064525274,-0.2166155064525274,0.0
+q2_spearman.csv,luxury suv,p_naive,0.2418147578471848,0.2418147578471848,0.0
+q2_spearman.csv,pickup,n,86.0,86.0,0.0
+q2_spearman.csv,pickup,spearman_rho,-0.139192559002903,-0.139192559002903,0.0
+q2_spearman.csv,pickup,p_naive,0.2011921909035647,0.2011921909035647,0.0
+q2_spearman.csv,sports car,n,7.0,7.0,0.0
+q2_spearman.csv,sports car,spearman_rho,-0.3146266024828463,-0.3146266024828463,0.0
+q2_spearman.csv,sports car,p_naive,0.4919125567806135,0.4919125567806135,0.0
+q2_spearman.csv,suv,n,194.0,194.0,0.0
+q2_spearman.csv,suv,spearman_rho,-0.1793111659914498,-0.1793111659914498,0.0
+q2_spearman.csv,suv,p_naive,0.0123603872974614,0.0123603872974614,0.0
+q2_spearman.csv,wagon/minivan,n,23.0,23.0,0.0
+q2_spearman.csv,wagon/minivan,spearman_rho,-0.3344999898642712,-0.3344999898642712,0.0
+q2_spearman.csv,wagon/minivan,p_naive,0.118741915262825,0.118741915262825,0.0

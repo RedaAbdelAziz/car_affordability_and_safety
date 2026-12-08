@@ -1,0 +1,1126 @@
+make,model,model_year,vehicle_class,vehicle_size,body_style,drivetrain,recall_match_key,recall_cutoff_year,recall_model_key_found,recall_models,total_recalls,recalls_before_study_period,brake_recalls,steering_recalls,airbag_recalls,seatbelt_recalls,tire_recalls,suspension_recalls,electrical_recalls,safety_critical_recalls,has_safety_critical_recall
+toyota,yaris,2008,car,mini,sedan,FWD,yaris,2009,True,yaris,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,accent,2008,car,mini,sedan,FWD,accent,2009,True,accent,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,rio,2008,car,mini,sedan,FWD,rio,2009,True,rio,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,aveo,2008,car,mini,sedan,FWD,aveo,2009,True,aveo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,prius,2008,car,small,sedan,FWD,priushybrid,2009,True,prius,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,3,2008,car,small,sedan,FWD,3,2009,True,mazda3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,civic hybrid,2008,car,small,sedan,FWD,civichybrid,2009,True,civic hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,civic,2008,car,small,sedan,FWD,civic,2009,True,civic,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,focus,2008,car,small,sedan,FWD,focus,2009,True,focus,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+suzuki,forenza,2008,car,small,sedan,FWD,forenza,2009,True,forenza,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,sentra,2008,car,small,sedan,FWD,sentra,2009,True,sentra,2.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+toyota,corolla,2008,car,small,sedan,FWD,corolla,2009,True,corolla,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,elantra,2008,car,small,sedan,FWD,elantra,2009,True,elantra,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,spectra,2008,car,small,sedan,FWD,spectra,2009,False,,,,,,,,,,,,
+nissan,versa,2008,car,small,sedan,FWD,versa,2009,True,versa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,cobalt,2008,car,small,sedan,FWD,cobalt,2009,True,cobalt,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,accord,2008,car,midsize,sedan,FWD,accord,2009,True,accord,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,fusion,2008,car,midsize,sedan,AWD/FWD,fusion,2009,True,fusion,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,tsx,2008,car,midsize,sedan,FWD,tsx,2009,True,tsx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,jetta,2008,car,midsize,sedan,FWD,jetta,2009,True,jetta,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,sonata,2008,car,midsize,sedan,FWD,sonata,2009,True,sonata,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,camry hybrid,2008,car,midsize,sedan,FWD,camryhybrid,2009,True,camry hybrid,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,avenger,2008,car,midsize,sedan,FWD,avenger,2009,True,avenger,6.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+toyota,camry,2008,car,midsize,sedan,FWD,camry,2009,True,camry,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+saturn,aura,2008,car,midsize,sedan,FWD,aura,2009,True,aura,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,6,2008,car,midsize,sedan,FWD,6,2009,True,mazda6,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,optima,2008,car,midsize,sedan,FWD,optima,2009,True,optima,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pontiac,g6,2008,car,midsize,sedan,FWD,g6,2009,True,g6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,malibu,2008,car,midsize,sedan,FWD,malibu,2009,True,malibu,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,altima,2008,car,midsize,sedan,FWD,altima,2009,True,altima,3.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,2.0,1.0
+chrysler,sebring,2008,car,midsize,sedan,AWD/FWD,sebring,2009,True,sebring,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+nissan,maxima,2008,car,midsize,sedan,FWD,maxima,2009,False,,,,,,,,,,,,
+mitsubishi,galant,2008,car,midsize,sedan,FWD,galant,2009,False,,,,,,,,,,,,
+subaru,legacy,2008,car,midsize,sedan,AWD,legacy,2009,True,legacy,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,malibu/malibu classic,2008,car,midsize,sedan,,malibumalibuclassic,2009,False,,,,,,,,,,,,
+chrysler,300 hemi,2008,car,large,sedan,,300hemi,2009,False,,,,,,,,,,,,
+hyundai,azera,2008,car,large,sedan,FWD,azera,2009,True,azera,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+chrysler,300,2008,car,large,sedan,AWD/RWD,300,2009,True,300,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,avalon,2008,car,large,sedan,FWD,avalon,2009,True,avalon,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,charger,2008,car,large,sedan,AWD/RWD,charger,2009,True,charger,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pontiac,grand prix,2008,car,large,sedan,FWD,grandprix,2009,True,grand prix,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,charger hemi,2008,car,large,sedan,,chargerhemi,2009,False,,,,,,,,,,,,
+chevrolet,impala,2008,car,large,sedan,FWD,impala,2009,True,impala,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,lacrosse,2008,car,large,sedan,FWD,lacrosse,2009,True,lacrosse,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,lucerne,2008,car,large,sedan,FWD,lucerne,2009,True,lucerne,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,crown victoria,2008,car,very large,sedan,RWD,crownvictoria,2009,True,crown victoria,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+mercury,grand marquis,2008,car,very large,sedan,RWD,grandmarquis,2009,True,grand marquis,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+toyota,yaris,2008,car,mini,coupe,,yaris,2009,True,yaris,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,civic,2008,car,small,coupe,FWD,civic,2009,True,civic,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tiburon,2008,car,small,coupe,FWD,tiburon,2009,True,tiburon,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,camry solara convertible,2008,car,midsize,convertible,FWD,camrysolara,2009,True,camry solara,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mitsubishi,eclipse,2008,car,midsize,coupe,FWD,eclipse,2009,True,eclipse,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,miata mx-5,2008,sports car,mini,,,miatamx5,2009,False,,,,,,,,,,,,
+mercedesbenz,slk-class,2008,sports car,small,convertible,RWD,slkclass,2009,False,,,,,,,,,,,,
+pontiac,solstice convertible,2008,sports car,small,convertible,RWD,solstice,2009,True,solstice,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,corvette 2-door,2008,sports car,midsize,coupe,RWD,corvette,2009,False,,,,,,,,,,,,
+nissan,350z 2-door,2008,sports car,midsize,coupe,2WD,350z,2009,True,350z,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+saab,9-3 4-door,2008,luxury car,midsize,sedan,FWD,93,2009,True,9-3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,3.2 tl,2008,luxury car,midsize,,,32tl,2009,False,,,,,,,,,,,,
+audi,a4 4-door,2008,luxury car,midsize,sedan,4WD,a4,2009,True,a4 | a4 cabriolet,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,es 350,2008,luxury car,midsize,sedan,FWD,es350,2009,True,es350,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,clk-class convertible,2008,luxury car,midsize,convertible,RWD,clkclass,2009,False,,,,,,,,,,,,
+lexus,is 250 4-door,2008,luxury car,midsize,sedan,,is250,2009,True,is 250,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,3 series 4-door,2008,luxury car,midsize,sedan,AWD/RWD,3series,2009,True,3 series,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+lincoln,zephyr/mkz,2008,luxury car,midsize,,,zephyrmkz,2009,False,,,,,,,,,,,,
+audi,a6 4-door,2008,luxury car,large,sedan,4WD,a6,2009,True,a6,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,e-class 4-door,2008,luxury car,large,sedan,4WD,eclass,2009,False,,,,,,,,,,,,
+mercedesbenz,e-class 4-door,2008,luxury car,large,sedan,AWD/RWD,eclass,2009,False,,,,,,,,,,,,
+acura,rl,2008,luxury car,large,sedan,AWD,rl,2009,True,rl,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+cadillac,sts v6,2008,luxury car,large,,,stsv6,2009,False,,,,,,,,,,,,
+bmw,7 series,2008,luxury car,very large,sedan,RWD,7series,2009,True,7 series,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lincoln,town car,2008,luxury car,very large,sedan,RWD,towncar,2009,True,town car,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,aveo,2008,wagon/minivan,mini,wagon,,aveo,2009,True,aveo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,fit,2008,wagon/minivan,mini,wagon,FWD,fit,2009,True,fit,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,caliber,2008,wagon/minivan,small,wagon,,caliber,2009,False,,,,,,,,,,,,
+toyota,matrix,2008,wagon/minivan,small,wagon,FWD,matrix,2009,True,matrix,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pontiac,vibe,2008,wagon/minivan,small,wagon,FWD,vibe,2009,True,vibe,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,hhr,2008,wagon/minivan,small,wagon,,hhr,2009,True,hhr,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+kia,spectra,2008,wagon/minivan,small,wagon,,spectra,2009,False,,,,,,,,,,,,
+subaru,outback,2008,wagon/minivan,midsize,wagon,,outback,2009,True,outback,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,5,2008,wagon/minivan,midsize,wagon,,5,2009,False,,,,,,,,,,,,
+dodge,magnum,2008,wagon/minivan,large,wagon,,magnum,2009,True,magnum,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,magnum hemi,2008,wagon/minivan,large,wagon,,magnumhemi,2009,False,,,,,,,,,,,,
+toyota,sienna,2008,wagon/minivan,very large,van,,sienna,2009,True,sienna,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,sedona,2008,wagon/minivan,very large,van,FWD,sedona,2009,True,sedona,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,odyssey,2008,wagon/minivan,very large,van,FWD,odyssey,2009,True,odyssey,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pontiac,montana sv6,2008,wagon/minivan,very large,van,,montanasv6,2009,False,,,,,,,,,,,,
+chrysler,town & country,2008,wagon/minivan,very large,van,,towncountry,2009,False,,,,,,,,,,,,
+chevrolet,uplander,2008,wagon/minivan,very large,van,FWD,uplander,2009,True,uplander,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,quest,2008,wagon/minivan,very large,van,FWD,quest,2009,True,quest,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,grand caravan,2008,wagon/minivan,very large,van,,grandcaravan,2009,True,grand caravan,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+honda,cr-v,2008,suv,small,SUV,4WD,crv,2009,True,cr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,wrangler 2-door,2008,suv,small,SUV,4WD,wrangler2door,2009,False,,,,,,,,,,,,
+toyota,rav4,2008,suv,small,SUV,4WD,rav4,2009,True,rav4,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,sportage,2008,suv,small,SUV,4WD,sportage,2009,True,sportage,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,forester,2008,suv,small,SUV,4WD,forester,2009,True,forester,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson,2008,suv,small,SUV,4WD,tucson,2009,True,tucson,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,edge,2008,suv,midsize,SUV,4WD,edge,2009,True,edge,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,grand cherokee,2008,suv,midsize,SUV,4WD,grandcherokee,2009,True,grand cherokee,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+acura,mdx,2008,suv,midsize,SUV,4WD,mdx,2009,False,,,,,,,,,,,,
+lexus,rx 400h,2008,suv,midsize,SUV,4WD,rx400h,2009,False,,,,,,,,,,,,
+mercedesbenz,m-class,2008,suv,midsize,SUV,4WD,mclass,2009,True,m class,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+jeep,wrangler,2008,suv,midsize,SUV,4WD,wranglerunspecified,2009,True,wrangler,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+honda,pilot,2008,suv,midsize,SUV,4WD,pilot,2009,True,pilot,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,x3,2008,suv,midsize,SUV,4WD,x3,2009,True,x3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,rx 350,2008,suv,midsize,SUV,4WD,rx350,2009,False,,,,,,,,,,,,
+dodge,nitro,2008,suv,midsize,SUV,4WD,nitro,2009,True,nitro,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,xterra,2008,suv,midsize,SUV,4WD,xterra,2009,True,xterra,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0
+volvo,xc90,2008,suv,midsize,SUV,4WD,xc90,2009,True,xc90,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,pathfinder,2008,suv,midsize,SUV,4WD,pathfinder,2009,True,pathfinder,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+mazda,cx-7,2008,suv,midsize,SUV,4WD,cx7,2009,True,cx-7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+infiniti,fx35,2008,suv,midsize,SUV,4WD,fx35,2009,True,fx35,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,b9 tribeca,2008,suv,midsize,SUV,4WD,b9tribeca,2009,False,,,,,,,,,,,,
+cadillac,srx,2008,suv,midsize,SUV,4WD,srx,2009,False,,,,,,,,,,,,
+nissan,armada,2008,suv,large,SUV,4WD,armada,2009,True,armada,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+landrover,lr3,2008,suv,large,SUV,4WD,lr3,2009,False,,,,,,,,,,,,
+landrover,range rover sport,2008,suv,large,SUV,4WD,rangeroversport,2009,False,,,,,,,,,,,,
+lexus,gx 470,2008,suv,large,SUV,4WD,gx470,2009,False,,,,,,,,,,,,
+jeep,commander,2008,suv,large,SUV,4WD,commander,2009,True,commander,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+landrover,range rover,2008,suv,large,SUV,4WD,rangerover,2009,True,range rover,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+porsche,cayenne,2008,suv,large,SUV,4WD,cayenne,2009,True,cayenne,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cadillac,escalade,2008,suv,large,SUV,4WD,escalade,2009,True,escalade | escalade ext,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+honda,cr-v,2008,suv,small,SUV,2WD,crv,2009,True,cr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,rav4,2008,suv,small,SUV,2WD,rav4,2009,True,rav4,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson,2008,suv,small,SUV,2WD,tucson,2009,True,tucson,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,escape,2008,suv,small,SUV,2WD,escape,2009,True,escape,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,sportage,2008,suv,small,SUV,2WD,sportage,2009,True,sportage,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,pilot,2008,suv,midsize,SUV,2WD,pilot,2009,True,pilot,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,edge,2008,suv,midsize,SUV,2WD,edge,2009,True,edge,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe,2008,suv,midsize,SUV,2WD,santafe,2009,True,santa fe,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,pathfinder,2008,suv,midsize,SUV,2WD,pathfinder,2009,True,pathfinder,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,xterra,2008,suv,midsize,SUV,2WD,xterra,2009,True,xterra,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0
+nissan,armada,2008,suv,large,SUV,2WD,armada,2009,True,armada,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+dodge,dakota crew cab,2008,pickup,small,crew cab,4WD,dakota,2009,True,dakota,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier crew cab,2008,pickup,small,crew cab,4WD,frontier,2009,True,frontier,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,dakota extended cab,2008,pickup,small,extended cab,4WD,dakota,2009,True,dakota,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma extended cab,2008,pickup,small,extended cab,4WD,tacoma,2009,True,tacoma,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma crew cab,2008,pickup,small,crew cab,4WD,tacoma,2009,True,tacoma,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,colorado crew cab,2008,pickup,small,crew cab,4WD,colorado,2009,True,colorado,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,ranger extended cab,2008,pickup,small,extended cab,4WD,ranger,2009,True,ranger,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,ridgeline crew cab,2008,pickup,large,crew cab,4WD,ridgeline,2009,True,ridgeline,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-150 crew cab,2008,pickup,large,crew cab,4WD,f150,2009,True,f-150,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,ram 1500 crew cab,2008,pickup,large,crew cab,4WD,ram1500,2009,True,ram 1500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-150 extended cab,2008,pickup,large,extended cab,4WD,f150,2009,True,f-150,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-150,2008,pickup,large,pickup,4WD,f150,2009,True,f-150,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,titan crew cab,2008,pickup,large,crew cab,4WD,titan,2009,True,titan,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,ram 2500 crew cab,2008,pickup,very large,crew cab,4WD,ram2500,2009,True,ram 2500,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,ram 3500 crew cab,2008,pickup,very large,crew cab,4WD,ram3500,2009,True,ram 3500,4.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,dakota extended cab,2008,pickup,small,extended cab,2WD,dakota,2009,True,dakota,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma extended cab,2008,pickup,small,extended cab,2WD,tacoma,2009,True,tacoma,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma crew cab,2008,pickup,small,crew cab,2WD,tacoma,2009,True,tacoma,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,dakota crew cab,2008,pickup,small,crew cab,2WD,dakota,2009,True,dakota,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,colorado,2008,pickup,small,pickup,2WD,colorado,2009,True,colorado,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,colorado crew cab,2008,pickup,small,crew cab,2WD,colorado,2009,True,colorado,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,tacoma,2008,pickup,small,pickup,2WD,tacoma,2009,True,tacoma,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier extended cab,2008,pickup,small,extended cab,2WD,frontier,2009,True,frontier,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,ranger extended cab,2008,pickup,small,extended cab,2WD,ranger,2009,True,ranger,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier crew cab,2008,pickup,small,crew cab,2WD,frontier,2009,True,frontier,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,ranger,2008,pickup,small,pickup,2WD,ranger,2009,True,ranger,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,colorado extended cab,2008,pickup,small,extended cab,2WD,colorado,2009,True,colorado,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,tundra crew cab,2008,pickup,large,crew cab,2WD,tundra,2009,True,tundra,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,ram 1500,2008,pickup,large,pickup,2WD,ram1500,2009,True,ram 1500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-150 crew cab,2008,pickup,large,crew cab,2WD,f150,2009,True,f-150,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,ram 1500 crew cab,2008,pickup,large,crew cab,2WD,ram1500,2009,True,ram 1500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-150 extended cab,2008,pickup,large,extended cab,2WD,f150,2009,True,f-150,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-150,2008,pickup,large,pickup,2WD,f150,2009,True,f-150,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,titan extended cab,2008,pickup,large,extended cab,2WD,titan,2009,True,titan,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,titan crew cab,2008,pickup,large,crew cab,2WD,titan,2009,True,titan,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,aveo,2011,car,mini,sedan,FWD,aveo,2012,False,,,,,,,,,,,,
+hyundai,accent,2011,car,mini,sedan,FWD,accent,2012,True,accent,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,rio,2011,car,mini,sedan,FWD,rio,2012,False,,,,,,,,,,,,
+toyota,prius hybrid,2011,car,small,sedan,,priushybrid,2012,True,prius,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,corolla,2011,car,small,sedan,FWD,corolla,2012,True,corolla,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,cruze,2011,car,small,sedan,FWD,cruze,2012,True,cruze,5.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+kia,forte,2011,car,small,sedan,FWD,forte,2012,True,forte,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,civic,2011,car,small,sedan,FWD,civic,2012,True,civic,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,focus,2011,car,small,sedan,FWD,focus,2012,False,,,,,,,,,,,,
+nissan,versa hatchback,2011,car,small,hatchback,FWD,versa,2012,True,versa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,versa sedan,2011,car,small,sedan,FWD,versa,2012,True,versa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,legacy,2011,car,midsize,sedan,4WD,legacy,2012,True,legacy,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,tsx,2011,car,midsize,sedan,FWD,tsx,2012,True,tsx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,cc,2011,car,midsize,sedan,FWD,cc,2012,True,cc,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,accord,2011,car,midsize,sedan,FWD,accord,2012,True,accord,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+volkswagen,jetta,2011,car,midsize,sedan,FWD,jetta,2012,True,jetta,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+nissan,maxima,2011,car,midsize,sedan,FWD,maxima,2012,False,,,,,,,,,,,,
+toyota,camry hybrid,2011,car,midsize,sedan,FWD,camryhybrid,2012,True,camry hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,fusion,2011,car,midsize,sedan,2WD,fusion,2012,True,fusion,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,sonata,2011,car,midsize,sedan,FWD,sonata,2012,True,sonata,3.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+toyota,camry,2011,car,midsize,sedan,FWD,camry,2012,True,camry,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,malibu,2011,car,midsize,sedan,FWD,malibu,2012,True,malibu,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,altima,2011,car,midsize,sedan,FWD,altima,2012,True,altima,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+mazda,6,2011,car,midsize,sedan,FWD,6,2012,True,mazda6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,taurus,2011,car,large,sedan,2WD,taurus,2012,True,taurus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,impala,2011,car,large,sedan,FWD,impala,2012,True,impala,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+toyota,avalon,2011,car,large,sedan,FWD,avalon,2012,True,avalon,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,lacrosse,2011,car,large,sedan,2WD,lacrosse,2012,True,lacrosse,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,crown victoria,2011,car,very large,sedan,RWD,crownvictoria,2012,True,crown victoria,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercury,grand marquis,2011,car,very large,sedan,RWD,grandmarquis,2012,True,grand marquis,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mini,cooper,2011,car,mini,coupe,,cooper,2012,True,cooper,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+smart,fortwo coupe,2011,car,mini,coupe,RWD,fortwo,2012,False,,,,,,,,,,,,
+hyundai,accent,2011,car,mini,coupe,,accent,2012,True,accent,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,civic,2011,car,small,coupe,FWD,civic,2012,True,civic,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,accord,2011,car,midsize,coupe,FWD,accord,2012,True,accord,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+dodge,challenger,2011,car,large,coupe,RWD,challenger,2012,True,challenger,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,camaro coupe,2011,sports car,large,coupe,RWD,camaro,2012,True,camaro,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+audi,a4,2011,luxury car,midsize,sedan,4WD,a4,2012,False,,,,,,,,,,,,
+acura,tl,2011,luxury car,midsize,sedan,2WD,tl,2012,True,tl,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,c-class,2011,luxury car,midsize,sedan,4WD,cclass,2012,False,,,,,,,,,,,,
+bmw,328i sedan,2011,luxury car,midsize,sedan,,328i,2012,True,328i,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,es 350,2011,luxury car,midsize,sedan,FWD,es350,2012,True,es350,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,328xi sedan,2011,luxury car,midsize,sedan,,328xi,2012,True,328xi,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,c-class,2011,luxury car,midsize,sedan,2WD,cclass,2012,False,,,,,,,,,,,,
+lexus,is 250,2011,luxury car,midsize,sedan,2WD,is250,2012,True,is 250,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,is 250,2011,luxury car,midsize,sedan,4WD,is250,2012,True,is 250,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+infiniti,g37 coupe,2011,luxury car,midsize,coupe,2WD,g37,2012,True,g37,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cadillac,cts sedan,2011,luxury car,large,sedan,2WD,cts,2012,True,cts,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cadillac,dts,2011,luxury car,large,sedan,FWD,dts,2012,True,dts,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+lexus,ls 460,2011,luxury car,very large,sedan,2WD,ls460,2012,False,,,,,,,,,,,,
+chevrolet,aveo,2011,wagon/minivan,mini,wagon,,aveo,2012,False,,,,,,,,,,,,
+subaru,impreza,2011,wagon/minivan,small,wagon,4WD,impreza,2012,True,impreza,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scion,xb,2011,wagon/minivan,small,wagon,FWD,xb,2012,True,xb,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,soul,2011,wagon/minivan,small,wagon,FWD,soul,2012,True,soul,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,caliber,2011,wagon/minivan,small,hatchback,2WD,caliber,2012,True,caliber,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,hhr,2011,wagon/minivan,small,wagon,,hhr,2012,True,hhr,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,cube,2011,wagon/minivan,small,wagon,FWD,cube,2012,False,,,,,,,,,,,,
+subaru,outback,2011,wagon/minivan,midsize,wagon,4WD,outback,2012,True,outback,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,jetta,2011,wagon/minivan,midsize,wagon,,jetta,2012,True,jetta,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+honda,odyssey,2011,wagon/minivan,very large,van,FWD,odyssey,2012,True,odyssey,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,sedona,2011,wagon/minivan,very large,van,FWD,sedona,2012,True,sedona,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chrysler,town & country,2011,wagon/minivan,very large,van,,towncountry,2012,False,,,,,,,,,,,,
+dodge,grand caravan,2011,wagon/minivan,very large,van,FWD,grandcaravan,2012,True,grand caravan,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,sienna,2011,wagon/minivan,very large,van,2WD,sienna,2012,True,sienna,5.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,compass,2011,suv,small,SUV,2WD,compass,2012,True,compass,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,patriot,2011,suv,small,SUV,4WD,patriot,2012,True,patriot,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+honda,element,2011,suv,small,SUV,4WD,element,2012,True,element,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+honda,cr-v,2011,suv,small,SUV,4WD,crv,2012,True,cr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,cr-v,2011,suv,small,SUV,2WD,crv,2012,True,cr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,rav4,2011,suv,small,SUV,4WD,rav4,2012,True,rav4,2.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,2.0,1.0
+subaru,forester,2011,suv,small,SUV,4WD,forester,2012,True,forester,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+nissan,rogue,2011,suv,small,SUV,4WD,rogue,2012,True,rogue,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,escape,2011,suv,small,SUV,2WD,escape,2012,True,escape,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,wrangler 2-door,2011,suv,small,SUV,4WD,wrangler2door,2012,False,,,,,,,,,,,,
+ford,escape,2011,suv,small,SUV,4WD,escape,2012,True,escape,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,rav4,2011,suv,small,SUV,2WD,rav4,2012,True,rav4,2.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,2.0,1.0
+nissan,rogue,2011,suv,small,SUV,2WD,rogue,2012,True,rogue,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,patriot,2011,suv,small,SUV,2WD,patriot,2012,True,patriot,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+kia,sorento,2011,suv,midsize,SUV,2WD,sorento,2012,True,sorento,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+toyota,highlander hybrid,2011,suv,midsize,SUV,4WD,highlanderhybrid,2012,True,highlander hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,pilot,2011,suv,midsize,SUV,4WD,pilot,2012,True,pilot,2.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,2.0,1.0
+chevrolet,equinox,2011,suv,midsize,SUV,2WD,equinox,2012,True,equinox,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,equinox,2011,suv,midsize,SUV,4WD,equinox,2012,True,equinox,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+ford,flex,2011,suv,midsize,SUV,2WD,flex,2012,True,flex,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,cx-9,2011,suv,midsize,SUV,4WD,cx9,2012,True,cx-9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,grand cherokee,2011,suv,midsize,SUV,4WD,grandcherokee,2012,True,grand cherokee,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,highlander,2011,suv,midsize,SUV,2WD,highlander,2012,True,highlander,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,pilot,2011,suv,midsize,SUV,2WD,pilot,2012,True,pilot,2.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,2.0,1.0
+hyundai,santa fe,2011,suv,midsize,SUV,4WD,santafe,2012,True,santa fe,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+mazda,cx-9,2011,suv,midsize,SUV,2WD,cx9,2012,True,cx-9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,nitro,2011,suv,midsize,SUV,4WD,nitro,2012,True,nitro,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,venza,2011,suv,midsize,SUV,4WD,venza,2012,True,venza,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,edge,2011,suv,midsize,SUV,2WD,edge,2012,True,edge,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,highlander,2011,suv,midsize,SUV,4WD,highlander,2012,True,highlander,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe,2011,suv,midsize,SUV,2WD,santafe,2012,True,santa fe,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,fj cruiser,2011,suv,midsize,SUV,4WD,fjcruiser,2012,True,fj cruiser,2.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,2.0,1.0
+jeep,liberty,2011,suv,midsize,SUV,4WD,liberty,2012,True,liberty,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,wrangler 4-door,2011,suv,midsize,SUV,4WD,wrangler4door,2012,False,,,,,,,,,,,,
+nissan,murano,2011,suv,midsize,SUV,4WD,murano,2012,False,,,,,,,,,,,,
+toyota,venza,2011,suv,midsize,SUV,2WD,venza,2012,True,venza,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,murano,2011,suv,midsize,SUV,2WD,murano,2012,False,,,,,,,,,,,,
+dodge,journey,2011,suv,midsize,SUV,2WD,journey,2012,True,journey,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,liberty,2011,suv,midsize,SUV,2WD,liberty,2012,True,liberty,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+gmc,terrain,2011,suv,midsize,SUV,2WD,terrain,2012,True,terrain,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+ford,edge,2011,suv,midsize,SUV,4WD,edge,2012,True,edge,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+dodge,nitro,2011,suv,midsize,SUV,2WD,nitro,2012,True,nitro,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,sequoia,2011,suv,large,SUV,4WD,sequoia,2012,True,sequoia,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+gmc,yukon,2011,suv,large,SUV,4WD,yukon,2012,True,yukon,2.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+ford,expedition,2011,suv,large,SUV,4WD,expedition,2012,False,,,,,,,,,,,,
+gmc,yukon,2011,suv,large,SUV,2WD,yukon,2012,True,yukon,2.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+nissan,armada,2011,suv,large,SUV,2WD,armada,2012,True,armada,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,enclave,2011,suv,large,SUV,2WD,enclave,2012,True,enclave,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,traverse,2011,suv,large,SUV,2WD,traverse,2012,True,traverse,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,acadia,2011,suv,large,SUV,4WD,acadia,2012,True,acadia,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,enclave,2011,suv,large,SUV,4WD,enclave,2012,True,enclave,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,tahoe,2011,suv,large,SUV,4WD,tahoe,2012,True,tahoe,2.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+chevrolet,traverse,2011,suv,large,SUV,4WD,traverse,2012,True,traverse,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,acadia,2011,suv,large,SUV,2WD,acadia,2012,True,acadia,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,tahoe,2011,suv,large,SUV,2WD,tahoe,2012,True,tahoe,2.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+ford,expedition,2011,suv,large,SUV,2WD,expedition,2012,False,,,,,,,,,,,,
+gmc,yukon xl 1500,2011,suv,very large,SUV,4WD,yukonxl1500,2012,True,yukon xl 1500,2.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+chevrolet,avalanche 1500,2011,suv,very large,SUV,2WD,avalanche1500,2012,True,avalanche 1500,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,1.0
+chevrolet,suburban 1500,2011,suv,very large,SUV,4WD,suburban1500,2012,True,suburban 1500,2.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+chevrolet,avalanche 1500,2011,suv,very large,SUV,4WD,avalanche1500,2012,True,avalanche 1500,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,1.0
+chevrolet,suburban 1500,2011,suv,very large,SUV,2WD,suburban1500,2012,True,suburban 1500,2.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+lexus,rx 350,2011,luxury suv,midsize,SUV,4WD,rx350,2012,True,rx350,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+volvo,xc90,2011,luxury suv,midsize,SUV,4WD,xc90,2012,True,xc90,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+mercedesbenz,m-class,2011,luxury suv,midsize,SUV,4WD,mclass,2012,False,,,,,,,,,,,,
+lexus,rx 350,2011,luxury suv,midsize,SUV,2WD,rx350,2012,True,rx350,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+acura,mdx,2011,luxury suv,midsize,SUV,4WD,mdx,2012,False,,,,,,,,,,,,
+acura,rdx,2011,luxury suv,midsize,SUV,4WD,rdx,2012,True,rdx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lincoln,mkx,2011,luxury suv,midsize,SUV,4WD,mkx,2012,True,mkx,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+bmw,x5,2011,luxury suv,midsize,SUV,4WD,x5,2012,True,x5,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lincoln,mkx,2011,luxury suv,midsize,SUV,2WD,mkx,2012,True,mkx,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mercedesbenz,gl-class,2011,luxury suv,large,SUV,4WD,glclass,2012,False,,,,,,,,,,,,
+landrover,range rover sport,2011,luxury suv,large,SUV,4WD,rangeroversport,2012,True,range rover sport,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cadillac,escalade,2011,luxury suv,large,SUV,4WD,escalade,2012,True,escalade | escalade ext,3.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0,0.0,3.0,1.0
+toyota,tacoma double short bed,2011,pickup,small,crew cab,2WD,tacoma,2012,True,tacoma,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,tacoma double short bed,2011,pickup,small,crew cab,4WD,tacoma,2012,True,tacoma,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,tacoma xtra,2011,pickup,small,extended cab,4WD,tacoma,2012,True,tacoma,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,tacoma xtra,2011,pickup,small,extended cab,2WD,tacoma,2012,True,tacoma,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+dodge,ram 1500 quad,2011,pickup,large,extended cab,4WD,ram1500,2012,True,ram 1500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+chevrolet,silverado 1500 crew,2011,pickup,large,crew cab,2WD,silverado1500,2012,True,silverado 1500,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,1.0
+honda,ridgeline,2011,pickup,large,crew cab,4WD,ridgeline,2012,True,ridgeline,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,tundra double short bed,2011,pickup,large,extended cab,4WD,tundra,2012,True,tundra,5.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0,1.0
+dodge,ram 1500 crew short bed,2011,pickup,large,crew cab,2WD,ram1500,2012,True,ram 1500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+toyota,tundra double short bed,2011,pickup,large,extended cab,2WD,tundra,2012,True,tundra,5.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0,1.0
+ford,f-150 crew,2011,pickup,large,crew cab,2WD,f150,2012,True,f-150,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,tundra crew max,2011,pickup,large,crew cab,4WD,tundra,2012,True,tundra,5.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0,1.0
+ford,f-150 super,2011,pickup,large,extended cab,2WD,f150,2012,True,f-150,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,f-150 crew,2011,pickup,large,crew cab,4WD,f150,2012,True,f-150,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+dodge,ram 1500 crew short bed,2011,pickup,large,crew cab,4WD,ram1500,2012,True,ram 1500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+dodge,ram 1500 quad,2011,pickup,large,extended cab,2WD,ram1500,2012,True,ram 1500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+ford,f-150 regular,2011,pickup,large,regular cab,2WD,f150,2012,True,f-150,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+chevrolet,silverado 1500 ext,2011,pickup,large,extended cab,4WD,silverado1500,2012,True,silverado 1500,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,1.0
+ford,f-150 super,2011,pickup,large,extended cab,4WD,f150,2012,True,f-150,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,tundra crew max,2011,pickup,large,crew cab,2WD,tundra,2012,True,tundra,5.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0,3.0,1.0
+chevrolet,silverado 1500 crew,2011,pickup,large,crew cab,4WD,silverado1500,2012,True,silverado 1500,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,1.0
+mazda,2,2014,car,mini,hatchback,FWD,2,2015,True,mazda2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,fiesta,2014,car,mini,sedan,FWD,fiesta,2015,True,fiesta,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,versa,2014,car,mini,sedan,FWD,versa,2015,True,versa,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+chevrolet,spark,2014,car,mini,hatchback,FWD,spark,2015,True,spark,3.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+kia,rio,2014,car,mini,sedan,FWD,rio,2015,True,rio,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,accent,2014,car,mini,sedan,FWD,accent,2015,True,accent,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,volt,2014,car,small,sedan,FWD,volt,2015,False,,,,,,,,,,,,
+nissan,leaf,2014,car,small,hatchback,FWD,leaf,2015,True,leaf,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+nissan,juke,2014,car,small,sedan,2WD,juke,2015,True,juke,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+hyundai,elantra gt,2014,car,small,hatchback,FWD,elantragt,2015,False,,,,,,,,,,,,
+toyota,prius,2014,car,small,hatchback,FWD,priushybrid,2015,True,prius,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+dodge,dart,2014,car,small,sedan,FWD,dart,2015,True,dart,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,juke,2014,car,small,sedan,4WD,juke,2015,True,juke,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+honda,civic,2014,car,small,sedan,FWD,civic,2015,True,civic,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+chevrolet,cruze,2014,car,small,sedan,FWD,cruze,2015,True,cruze,6.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,2.0,1.0
+toyota,corolla,2014,car,small,sedan,FWD,corolla,2015,True,corolla,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,elantra,2014,car,small,sedan,FWD,elantra,2015,True,elantra | elantra coupe,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,prius c,2014,car,small,hatchback,FWD,priusc,2015,False,,,,,,,,,,,,
+chevrolet,sonic,2014,car,small,sedan,FWD,sonic,2015,True,sonic,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+subaru,impreza,2014,car,small,sedan,4WD,impreza,2015,True,impreza,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mitsubishi,lancer,2014,car,small,sedan,2WD,lancer,2015,False,,,,,,,,,,,,
+volkswagen,golf,2014,car,small,sedan,FWD,golf,2015,True,golf,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,focus,2014,car,small,sedan,FWD,focus,2015,True,focus,5.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0
+nissan,sentra,2014,car,small,sedan,FWD,sentra,2015,True,sentra,2.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,2.0,1.0
+acura,tsx,2014,car,midsize,sedan,FWD,tsx,2015,True,tsx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,legacy,2014,car,midsize,sedan,4WD,legacy,2015,True,legacy,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,cc,2014,car,midsize,sedan,2WD,cc,2015,True,cc,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,camry hybrid,2014,car,midsize,sedan,,camryhybrid,2015,True,camry hybrid,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,jetta,2014,car,midsize,sedan,FWD,jetta,2015,True,jetta,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,fusion,2014,car,midsize,sedan,2WD,fusion,2015,True,fusion,5.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,2.0,1.0
+buick,verano,2014,car,midsize,sedan,FWD,verano,2015,True,verano,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+hyundai,sonata,2014,car,midsize,sedan,FWD,sonata,2015,True,sonata,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,malibu,2014,car,midsize,sedan,FWD,malibu,2015,True,malibu,5.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,1.0
+honda,accord,2014,car,midsize,sedan,FWD,accord,2015,True,accord,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,camry,2014,car,midsize,sedan,FWD,camry,2015,True,camry,3.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+volkswagen,passat,2014,car,midsize,sedan,2WD,passat,2015,True,passat,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+kia,optima,2014,car,midsize,sedan,FWD,optima,2015,True,optima,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,sonata hybrid,2014,car,midsize,sedan,FWD,sonatahybrid,2015,True,sonata hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,altima,2014,car,midsize,sedan,FWD,altima,2015,True,altima,4.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,2.0,1.0
+nissan,maxima,2014,car,midsize,sedan,FWD,maxima,2015,False,,,,,,,,,,,,
+dodge,avenger,2014,car,midsize,sedan,2WD,avenger,2015,True,avenger,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chrysler,200,2014,car,midsize,sedan,FWD,200,2015,True,200,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,avalon,2014,car,large,sedan,FWD,avalon,2015,True,avalon,3.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+buick,lacrosse,2014,car,large,sedan,2WD,lacrosse,2015,True,lacrosse,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+dodge,charger hemi,2014,car,large,sedan,2WD,chargerhemi,2015,False,,,,,,,,,,,,
+buick,regal,2014,car,large,sedan,2WD,regal,2015,True,regal,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,charger,2014,car,large,sedan,2WD,charger,2015,True,charger,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0
+ford,taurus,2014,car,large,sedan,2WD,taurus,2015,True,taurus,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chrysler,300,2014,car,large,sedan,2WD,300,2015,True,300,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+chevrolet,impala,2014,car,large,sedan,FWD,impala,2015,True,impala,12.0,0.0,4.0,2.0,2.0,0.0,0.0,0.0,3.0,8.0,1.0
+fiat,500,2014,car,mini,coupe,,500,2015,True,500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,civic,2014,car,small,coupe,FWD,civic,2015,True,civic,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+hyundai,veloster,2014,car,small,coupe,FWD,veloster,2015,True,veloster,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,new beetle,2014,car,small,coupe,,beetle,2015,True,beetle | beetle convertible,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+scion,tc,2014,car,small,coupe,FWD,tc,2015,False,,,,,,,,,,,,
+honda,accord,2014,car,midsize,coupe,FWD,accord,2015,True,accord,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,genesis coupe,2014,car,midsize,coupe,RWD,genesis,2015,True,genesis coupe,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+dodge,challenger,2014,car,large,coupe,RWD,challenger,2015,True,challenger,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,mustang gt coupe,2014,sports car,midsize,coupe,,mustanggt,2015,False,,,,,,,,,,,,
+ford,mustang coupe,2014,sports car,midsize,coupe,RWD,mustang,2015,True,mustang,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,mustang convertible,2014,sports car,midsize,convertible,RWD,mustang,2015,True,mustang,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,camaro convertible,2014,sports car,large,convertible,RWD,camaro,2015,True,camaro,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+chevrolet,camaro coupe,2014,sports car,large,coupe,RWD,camaro,2015,True,camaro,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+lexus,ct 200h,2014,luxury car,midsize,hatchback,FWD,ct200h,2015,False,,,,,,,,,,,,
+mercedesbenz,c-class sedan,2014,luxury car,midsize,sedan,2WD,cclass,2015,False,,,,,,,,,,,,
+audi,a4,2014,luxury car,midsize,sedan,4WD,a4,2015,False,,,,,,,,,,,,
+volvo,s60,2014,luxury car,midsize,sedan,2WD,s60,2015,True,s60,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+bmw,328i,2014,luxury car,midsize,sedan,RWD,328i,2015,True,328i,4.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+acura,tl,2014,luxury car,midsize,sedan,2WD,tl,2015,True,tl,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,c-class sedan,2014,luxury car,midsize,sedan,4WD,cclass,2015,False,,,,,,,,,,,,
+lexus,es 350,2014,luxury car,midsize,sedan,FWD,es350,2015,True,es350,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+audi,a6,2014,luxury car,large,sedan,4WD,a6,2015,True,a6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,535i/is,2014,luxury car,large,,2WD,535iis,2015,False,,,,,,,,,,,,
+bmw,535xi,2014,luxury car,large,,4WD,535xi,2015,True,535xi,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,e-class sedan,2014,luxury car,large,sedan,2WD,eclass,2015,False,,,,,,,,,,,,
+mercedesbenz,e-class sedan,2014,luxury car,large,sedan,4WD,eclass,2015,False,,,,,,,,,,,,
+hyundai,genesis sedan,2014,luxury car,large,sedan,RWD,genesis,2015,True,genesis coupe,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+bmw,528i,2014,luxury car,large,sedan,2WD,528i,2015,True,528i,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,fiesta,2014,wagon/minivan,mini,wagon,,fiesta,2015,True,fiesta,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,accent,2014,wagon/minivan,mini,wagon,,accent,2015,True,accent,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mini,countryman,2014,wagon/minivan,small,wagon,2WD,countryman,2015,False,,,,,,,,,,,,
+subaru,impreza,2014,wagon/minivan,small,wagon,4WD,impreza,2015,True,impreza,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,xv crosstrek,2014,wagon/minivan,small,wagon,4WD,xvcrosstrek,2015,False,,,,,,,,,,,,
+ford,focus,2014,wagon/minivan,small,wagon,,focus,2015,True,focus,5.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0
+scion,xb,2014,wagon/minivan,small,wagon,FWD,xb,2015,True,xb,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,sonic,2014,wagon/minivan,small,wagon,,sonic,2015,True,sonic,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+kia,soul,2014,wagon/minivan,small,wagon,FWD,soul,2015,True,soul,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,outback,2014,wagon/minivan,midsize,wagon,4WD,outback,2015,True,outback,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,jetta,2014,wagon/minivan,midsize,wagon,,jetta,2015,True,jetta,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+mazda,5,2014,wagon/minivan,midsize,wagon,,5,2015,False,,,,,,,,,,,,
+toyota,prius v,2014,wagon/minivan,midsize,wagon,FWD,priusv,2015,True,prius v,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+honda,odyssey,2014,wagon/minivan,very large,van,FWD,odyssey,2015,True,odyssey,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,sienna,2014,wagon/minivan,very large,van,2WD,sienna,2015,True,sienna,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,sienna,2014,wagon/minivan,very large,van,4WD,sienna,2015,True,sienna,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chrysler,town & country,2014,wagon/minivan,very large,van,,towncountry,2015,False,,,,,,,,,,,,
+dodge,grand caravan,2014,wagon/minivan,very large,van,FWD,grandcaravan,2015,True,grand caravan,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0
+nissan,quest,2014,wagon/minivan,very large,van,FWD,quest,2015,False,,,,,,,,,,,,
+volkswagen,tiguan,2014,suv,small,SUV,2WD,tiguan,2015,True,tiguan,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+kia,sportage,2014,suv,small,SUV,4WD,sportage,2015,True,sportage,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,rav4,2014,suv,small,SUV,2WD,rav4,2015,True,rav4,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+honda,cr-v,2014,suv,small,SUV,4WD,crv,2015,True,cr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,escape,2014,suv,small,SUV,4WD,escape,2015,True,escape,9.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,2.0,2.0,1.0
+honda,cr-v,2014,suv,small,SUV,2WD,crv,2015,True,cr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,compass,2014,suv,small,SUV,4WD,compass,2015,True,compass,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,rav4,2014,suv,small,SUV,4WD,rav4,2015,True,rav4,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+hyundai,tucson,2014,suv,small,SUV,2WD,tucson,2015,True,tucson,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+subaru,forester,2014,suv,small,SUV,4WD,forester,2015,True,forester,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,cx-5,2014,suv,small,SUV,2WD,cx5,2015,True,cx-5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mitsubishi,outlander sport,2014,suv,small,SUV,2WD,outlandersport,2015,True,outlander sport,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+ford,escape,2014,suv,small,SUV,2WD,escape,2015,True,escape,9.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,2.0,2.0,1.0
+volkswagen,tiguan,2014,suv,small,SUV,4WD,tiguan,2015,True,tiguan,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,wrangler 2-door,2014,suv,small,SUV,4WD,wrangler2door,2015,False,,,,,,,,,,,,
+kia,sportage,2014,suv,small,SUV,2WD,sportage,2015,True,sportage,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,compass,2014,suv,small,SUV,2WD,compass,2015,True,compass,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson,2014,suv,small,SUV,4WD,tucson,2015,True,tucson,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,cherokee,2014,suv,midsize,SUV,4WD,cherokee,2015,True,cherokee,6.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,2.0,1.0
+mazda,cx-9,2014,suv,midsize,SUV,2WD,cx9,2015,True,cx-9,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+ford,explorer,2014,suv,midsize,SUV,4WD,explorer,2015,True,explorer,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,pathfinder,2014,suv,midsize,SUV,4WD,pathfinder,2015,True,pathfinder,7.0,0.0,2.0,0.0,3.0,0.0,0.0,0.0,2.0,5.0,1.0
+toyota,venza,2014,suv,midsize,SUV,4WD,venza,2015,True,venza,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,4runner,2014,suv,midsize,SUV,4WD,4runner,2015,True,4runner,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,grand cherokee,2014,suv,midsize,SUV,2WD,grandcherokee,2015,True,grand cherokee,9.0,0.0,2.0,0.0,1.0,1.0,0.0,0.0,4.0,3.0,1.0
+nissan,murano,2014,suv,midsize,SUV,4WD,murano,2015,True,murano,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,venza,2014,suv,midsize,SUV,2WD,venza,2015,True,venza,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,journey,2014,suv,midsize,SUV,4WD,journey,2015,True,journey,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,xterra,2014,suv,midsize,SUV,4WD,xterra,2015,False,,,,,,,,,,,,
+honda,pilot,2014,suv,midsize,SUV,4WD,pilot,2015,True,pilot,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,grand cherokee,2014,suv,midsize,SUV,4WD,grandcherokee,2015,True,grand cherokee,9.0,0.0,2.0,0.0,1.0,1.0,0.0,0.0,4.0,3.0,1.0
+honda,pilot,2014,suv,midsize,SUV,2WD,pilot,2015,True,pilot,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,fj cruiser,2014,suv,midsize,SUV,4WD,fjcruiser,2015,True,fj cruiser,4.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+nissan,pathfinder,2014,suv,midsize,SUV,2WD,pathfinder,2015,True,pathfinder,7.0,0.0,2.0,0.0,3.0,0.0,0.0,0.0,2.0,5.0,1.0
+toyota,4runner,2014,suv,midsize,SUV,2WD,4runner,2015,True,4runner,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,cx-9,2014,suv,midsize,SUV,4WD,cx9,2015,True,cx-9,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+dodge,journey,2014,suv,midsize,SUV,2WD,journey,2015,True,journey,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,equinox,2014,suv,midsize,SUV,4WD,equinox,2015,True,equinox,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe sport,2014,suv,midsize,SUV,2WD,santafesport,2015,True,santa fe sport,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,edge,2014,suv,midsize,SUV,4WD,edge,2015,True,edge,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,edge,2014,suv,midsize,SUV,2WD,edge,2015,True,edge,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,explorer,2014,suv,midsize,SUV,2WD,explorer,2015,True,explorer,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,wrangler 4-door,2014,suv,midsize,SUV,4WD,wrangler4door,2015,False,,,,,,,,,,,,
+gmc,terrain,2014,suv,midsize,SUV,4WD,terrain,2015,True,terrain,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,equinox,2014,suv,midsize,SUV,2WD,equinox,2015,True,equinox,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,captiva sport,2014,suv,midsize,SUV,2WD,captivasport,2015,False,,,,,,,,,,,,
+nissan,murano,2014,suv,midsize,SUV,2WD,murano,2015,True,murano,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,flex,2014,suv,midsize,SUV,2WD,flex,2015,True,flex,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,terrain,2014,suv,midsize,SUV,2WD,terrain,2015,True,terrain,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,expedition,2014,suv,large,SUV,2WD,expedition,2015,False,,,,,,,,,,,,
+chevrolet,tahoe,2014,suv,large,SUV,2WD,tahoe,2015,True,tahoe,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+buick,enclave,2014,suv,large,SUV,4WD,enclave,2015,True,enclave,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0,1.0
+dodge,durango,2014,suv,large,SUV,2WD,durango,2015,True,durango,7.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,3.0,2.0,1.0
+dodge,durango,2014,suv,large,SUV,4WD,durango,2015,True,durango,7.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,3.0,2.0,1.0
+gmc,acadia,2014,suv,large,SUV,2WD,acadia,2015,True,acadia,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0,1.0
+chevrolet,traverse,2014,suv,large,SUV,4WD,traverse,2015,True,traverse,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0,1.0
+gmc,acadia,2014,suv,large,SUV,4WD,acadia,2015,True,acadia,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0,1.0
+ford,expedition,2014,suv,large,SUV,4WD,expedition,2015,False,,,,,,,,,,,,
+gmc,yukon,2014,suv,large,SUV,4WD,yukon,2015,True,yukon,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+chevrolet,traverse,2014,suv,large,SUV,2WD,traverse,2015,True,traverse,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0,1.0
+gmc,yukon,2014,suv,large,SUV,2WD,yukon,2015,True,yukon,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+buick,enclave,2014,suv,large,SUV,2WD,enclave,2015,True,enclave,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0,1.0
+chevrolet,tahoe,2014,suv,large,SUV,4WD,tahoe,2015,True,tahoe,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+chevrolet,suburban 1500,2014,suv,very large,SUV,2WD,suburban1500,2015,False,,,,,,,,,,,,
+gmc,yukon xl 1500,2014,suv,very large,SUV,4WD,yukonxl1500,2015,False,,,,,,,,,,,,
+chevrolet,suburban 1500,2014,suv,very large,SUV,4WD,suburban1500,2015,False,,,,,,,,,,,,
+lexus,rx 350,2014,luxury suv,midsize,SUV,2WD,rx350,2015,False,,,,,,,,,,,,
+mercedesbenz,m-class,2014,luxury suv,midsize,SUV,4WD,mclass,2015,False,,,,,,,,,,,,
+lexus,rx 350,2014,luxury suv,midsize,SUV,4WD,rx350,2015,False,,,,,,,,,,,,
+audi,q5,2014,luxury suv,midsize,SUV,4WD,q5,2015,True,q5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,glk-class,2014,luxury suv,midsize,SUV,4WD,glkclass,2015,False,,,,,,,,,,,,
+bmw,x3,2014,luxury suv,midsize,SUV,4WD,x3,2015,True,x3,2.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+mercedesbenz,glk-class,2014,luxury suv,midsize,SUV,2WD,glkclass,2015,False,,,,,,,,,,,,
+volvo,xc60,2014,luxury suv,midsize,SUV,4WD,xc60,2015,True,xc60,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+lincoln,mkx,2014,luxury suv,midsize,SUV,4WD,mkx,2015,True,mkx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cadillac,srx,2014,luxury suv,midsize,SUV,2WD,srx,2015,True,srx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+cadillac,srx,2014,luxury suv,midsize,SUV,4WD,srx,2015,True,srx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+lincoln,mkx,2014,luxury suv,midsize,SUV,2WD,mkx,2015,True,mkx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+audi,q7,2014,luxury suv,large,SUV,4WD,q7,2015,True,q7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,gx 460,2014,luxury suv,large,SUV,4WD,gx460,2015,True,gx460,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+porsche,cayenne,2014,luxury suv,large,SUV,4WD,cayenne,2015,True,cayenne,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,tacoma double cab long bed,2014,pickup,small,crew cab,4WD,tacoma,2015,True,tacoma,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma double cab short bed,2014,pickup,small,crew cab,2WD,tacoma,2015,True,tacoma,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier crew cab short bed,2014,pickup,small,crew cab,4WD,frontier,2015,True,frontier,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0
+toyota,tacoma access cab,2014,pickup,small,extended cab,4WD,tacoma,2015,True,tacoma,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma double cab short bed,2014,pickup,small,crew cab,4WD,tacoma,2015,True,tacoma,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma access cab,2014,pickup,small,extended cab,2WD,tacoma,2015,True,tacoma,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier crew cab short bed,2014,pickup,small,crew cab,2WD,frontier,2015,True,frontier,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0
+toyota,tundra double cab short bed,2014,pickup,large,extended cab,4WD,tundra,2015,True,tundra,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,tundra double cab short bed,2014,pickup,large,extended cab,2WD,tundra,2015,True,tundra,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,f-150 supercab,2014,pickup,large,extended cab,2WD,f150,2015,True,f-150,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+ford,f-150 regular cab,2014,pickup,large,regular cab,2WD,f150,2015,True,f-150,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+ford,f-150 supercrew,2014,pickup,large,crew cab,2WD,f150,2015,True,f-150,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+ford,f-150 supercrew,2014,pickup,large,crew cab,4WD,f150,2015,True,f-150,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+toyota,tundra crewmax,2014,pickup,large,crew cab,4WD,tundra,2015,True,tundra,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+honda,ridgeline,2014,pickup,large,crew cab,4WD,ridgeline,2015,True,ridgeline,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,silverado 1500 double cab,2014,pickup,large,extended cab,4WD,silverado1500,2015,True,silverado 1500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-150 supercab,2014,pickup,large,extended cab,4WD,f150,2015,True,f-150,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+toyota,tundra crewmax,2014,pickup,large,crew cab,2WD,tundra,2015,True,tundra,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ram,1500 quad cab,2014,pickup,large,extended cab,2WD,1500,2015,True,1500,8.0,0.0,0.0,0.0,3.0,1.0,0.0,1.0,3.0,4.0,1.0
+chevrolet,silverado 1500 crew cab,2014,pickup,large,crew cab,4WD,silverado1500,2015,True,silverado 1500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ram,1500 quad cab,2014,pickup,large,extended cab,4WD,1500,2015,True,1500,8.0,0.0,0.0,0.0,3.0,1.0,0.0,1.0,3.0,4.0,1.0
+ram,1500 crew cab short bed,2014,pickup,large,crew cab,4WD,1500,2015,True,1500,8.0,0.0,0.0,0.0,3.0,1.0,0.0,1.0,3.0,4.0,1.0
+nissan,titan crew cab short bed,2014,pickup,large,crew cab,4WD,titan,2015,True,titan,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-350 crew cab,2014,pickup,very large,crew cab,4WD,f350,2015,False,,,,,,,,,,,,
+gmc,sierra 2500 crew cab,2014,pickup,very large,crew cab,4WD,sierra2500,2015,True,sierra 2500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-250 supercab,2014,pickup,very large,extended cab,4WD,f250,2015,False,,,,,,,,,,,,
+chevrolet,silverado 3500 crew cab,2014,pickup,very large,crew cab,4WD,silverado3500,2015,True,silverado 3500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,silverado 2500 crew cab,2014,pickup,very large,crew cab,4WD,silverado2500,2015,True,silverado 2500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,f-250 crew cab,2014,pickup,very large,crew cab,4WD,f250,2015,False,,,,,,,,,,,,
+ram,2500 crew cab short bed,2014,pickup,very large,crew cab,4WD,2500,2015,True,2500,6.0,0.0,0.0,1.0,2.0,1.0,0.0,0.0,2.0,3.0,1.0
+mitsubishi,mirage hatchback,2017,car,mini,hatchback,FWD,mirage,2018,True,mirage,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+kia,rio,2017,car,mini,sedan,FWD,rio,2018,True,rio,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,accent,2017,car,mini,sedan,FWD,accent,2018,False,,,,,,,,,,,,
+ford,fiesta,2017,car,mini,sedan,FWD,fiesta,2018,False,,,,,,,,,,,,
+volkswagen,golf,2017,car,small,sedan,FWD,golf,2018,True,golf,2.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,2.0,1.0
+nissan,leaf,2017,car,small,sedan,FWD,leaf,2018,True,leaf,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+volkswagen,gti,2017,car,small,sedan,FWD,gti,2018,True,gti,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,juke,2017,car,small,sedan,2WD,juke,2018,True,juke,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+acura,ilx,2017,car,small,sedan,FWD,ilx,2018,True,ilx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mazda,3 hatchback,2017,car,small,hatchback,FWD,3,2018,True,mazda3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mitsubishi,lancer,2017,car,small,sedan,2WD,lancer,2018,False,,,,,,,,,,,,
+mazda,3 sedan,2017,car,small,sedan,FWD,3,2018,True,mazda3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,elantra gt,2017,car,small,hatchback,FWD,elantragt,2018,False,,,,,,,,,,,,
+honda,civic,2017,car,small,sedan,FWD,civic,2018,True,civic | civic hatchback,4.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0
+chevrolet,cruze,2017,car,small,sedan,FWD,cruze,2018,True,cruze,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,corolla,2017,car,small,sedan,FWD,corolla,2018,True,corolla,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+subaru,wrx,2017,car,small,sedan,AWD,wrx,2018,True,wrx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,juke,2017,car,small,sedan,4WD,juke,2018,True,juke,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,focus,2017,car,small,sedan,FWD,focus,2018,True,focus,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+nissan,sentra,2017,car,small,sedan,FWD,sentra,2018,True,sentra,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+nissan,versa,2017,car,small,sedan,FWD,versa,2018,True,versa,3.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,2.0,1.0
+hyundai,elantra,2017,car,small,sedan,FWD,elantra,2018,True,elantra,4.0,0.0,1.0,1.0,2.0,0.0,0.0,0.0,0.0,4.0,1.0
+kia,forte,2017,car,small,sedan,FWD,forte,2018,True,forte,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,sonic,2017,car,small,sedan,FWD,sonic,2018,False,,,,,,,,,,,,
+subaru,legacy,2017,car,midsize,sedan,AWD,legacy,2018,True,legacy,2.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0
+ford,fusion plug-in hybrid,2017,car,midsize,sedan,FWD,fusionpluginhybrid,2018,False,,,,,,,,,,,,
+ford,fusion,2017,car,midsize,sedan,4WD,fusion,2018,True,fusion,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,fusion hybrid,2017,car,midsize,sedan,2WD,fusionhybrid,2018,False,,,,,,,,,,,,
+toyota,camry,2017,car,midsize,sedan,FWD,camry,2018,True,camry,2.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,2.0,1.0
+honda,accord,2017,car,midsize,sedan,FWD,accord,2018,True,accord,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,optima,2017,car,midsize,sedan,FWD,optima,2018,True,optima,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,fusion,2017,car,midsize,sedan,2WD,fusion,2018,True,fusion,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,camry hybrid,2017,car,midsize,sedan,FWD,camryhybrid,2018,True,camry hybrid,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+mazda,6,2017,car,midsize,sedan,2WD,6,2018,True,mazda6,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,sonata,2017,car,midsize,sedan,FWD,sonata,2018,True,sonata,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+chrysler,200,2017,car,midsize,sedan,2WD,200,2018,True,200,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+volkswagen,jetta,2017,car,midsize,sedan,FWD,jetta,2018,True,jetta,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,altima,2017,car,midsize,sedan,FWD,altima,2018,True,altima,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,malibu,2017,car,midsize,sedan,FWD,malibu,2018,True,malibu,3.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,1.0
+buick,verano,2017,car,midsize,sedan,FWD,verano,2018,True,verano,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+nissan,maxima,2017,car,midsize,sedan,FWD,maxima,2018,True,maxima,3.0,0.0,2.0,0.0,1.0,0.0,0.0,0.0,0.0,3.0,1.0
+chrysler,300,2017,car,large,sedan,4WD,300,2018,True,300,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+dodge,charger,2017,car,large,sedan,4WD,charger,2018,True,charger,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+chrysler,300,2017,car,large,sedan,2WD,300,2018,True,300,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+buick,regal,2017,car,large,sedan,2WD,regal,2018,False,,,,,,,,,,,,
+chevrolet,impala,2017,car,large,sedan,FWD,impala,2018,False,,,,,,,,,,,,
+dodge,charger hemi,2017,car,large,sedan,2WD,chargerhemi,2018,False,,,,,,,,,,,,
+dodge,charger,2017,car,large,sedan,2WD,charger,2018,True,charger,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mini,cooper,2017,car,mini,coupe,,cooper,2018,True,cooper,3.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,3.0,1.0
+fiat,500,2017,car,mini,coupe,,500,2018,True,500,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,beetle,2017,car,small,coupe,FWD,beetle,2018,True,beetle | beetle convertible,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,veloster,2017,car,small,coupe,FWD,veloster,2018,False,,,,,,,,,,,,
+honda,accord,2017,car,midsize,coupe,FWD,accord,2018,True,accord,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,challenger,2017,car,large,coupe,2WD,challenger,2018,True,challenger,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,mustang coupe,2017,sports car,midsize,coupe,RWD,mustang,2018,True,mustang,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,corvette coupe,2017,sports car,midsize,coupe,RWD,corvette,2018,True,corvette,2.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0
+ford,mustang gt coupe,2017,sports car,midsize,coupe,,mustanggt,2018,False,,,,,,,,,,,,
+chevrolet,camaro coupe,2017,sports car,large,coupe,RWD,camaro,2018,True,camaro,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,c-class sedan,2017,luxury car,midsize,sedan,4WD,cclass,2018,False,,,,,,,,,,,,
+lexus,ct 200h,2017,luxury car,midsize,hatchback,FWD,ct200h,2018,False,,,,,,,,,,,,
+acura,tlx,2017,luxury car,midsize,sedan,2WD,tlx,2018,True,tlx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,c-class sedan,2017,luxury car,midsize,sedan,2WD,cclass,2018,False,,,,,,,,,,,,
+cadillac,ats,2017,luxury car,midsize,,2WD,ats,2018,True,ats,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+infiniti,q50,2017,luxury car,midsize,sedan,4WD,q50,2018,True,q50,3.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,2.0,1.0
+bmw,320i,2017,luxury car,midsize,,2WD,320i,2018,False,,,,,,,,,,,,
+lincoln,mkz,2017,luxury car,midsize,sedan,2WD,mkz,2018,True,mkz,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+infiniti,q50,2017,luxury car,midsize,sedan,2WD,q50,2018,True,q50,3.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,2.0,1.0
+audi,a6,2017,luxury car,large,sedan,4WD,a6,2018,True,a6,2.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,2.0,1.0
+cadillac,xts,2017,luxury car,very large,sedan,2WD,xts,2018,False,,,,,,,,,,,,
+honda,fit,2017,wagon/minivan,mini,hatchback,FWD,fit,2018,False,,,,,,,,,,,,
+ford,fiesta,2017,wagon/minivan,mini,wagon,,fiesta,2018,False,,,,,,,,,,,,
+hyundai,accent,2017,wagon/minivan,mini,wagon,,accent,2018,False,,,,,,,,,,,,
+subaru,xv crosstrek,2017,wagon/minivan,small,wagon,,xvcrosstrek,2018,False,,,,,,,,,,,,
+toyota,prius v,2017,wagon/minivan,small,wagon,FWD,priusv,2018,True,prius v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fiat,500l,2017,wagon/minivan,small,hatchback,2WD,500l,2018,False,,,,,,,,,,,,
+ford,c-max hybrid,2017,wagon/minivan,small,hatchback,FWD,cmaxhybrid,2018,False,,,,,,,,,,,,
+ford,focus,2017,wagon/minivan,small,wagon,,focus,2018,True,focus,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+kia,soul,2017,wagon/minivan,small,wagon,FWD,soul,2018,True,soul,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,sonic,2017,wagon/minivan,small,wagon,,sonic,2018,False,,,,,,,,,,,,
+nissan,versa note,2017,wagon/minivan,small,hatchback,FWD,versanote,2018,True,versa note,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+subaru,outback,2017,wagon/minivan,midsize,wagon,AWD,outback,2018,True,outback,3.0,0.0,1.0,2.0,1.0,0.0,0.0,1.0,0.0,3.0,1.0
+toyota,sienna,2017,wagon/minivan,very large,van,4WD,sienna,2018,True,sienna,3.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0
+honda,odyssey,2017,wagon/minivan,very large,van,FWD,odyssey,2018,True,odyssey,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,sienna,2017,wagon/minivan,very large,van,2WD,sienna,2018,True,sienna,3.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0
+kia,sedona,2017,wagon/minivan,very large,van,FWD,sedona,2018,True,sedona,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+chrysler,pacifica,2017,wagon/minivan,very large,van,FWD,pacifica,2018,True,pacifica,8.0,0.0,1.0,0.0,0.0,2.0,0.0,0.0,4.0,3.0,1.0
+dodge,grand caravan,2017,wagon/minivan,very large,van,FWD,grandcaravan,2018,True,grand caravan,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mitsubishi,outlander,2017,suv,small,SUV,4WD,outlander,2018,True,outlander,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,1.0
+honda,hr-v,2017,suv,small,SUV,4WD,hrv,2018,False,,,,,,,,,,,,
+toyota,rav4,2017,suv,small,SUV,4WD,rav4,2018,True,rav4,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+nissan,rogue,2017,suv,small,SUV,4WD,rogue,2018,True,rogue,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,2.0,1.0
+jeep,renegade,2017,suv,small,SUV,2WD,renegade,2018,True,renegade,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+subaru,forester,2017,suv,small,SUV,AWD,forester,2018,True,forester,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson,2017,suv,small,SUV,4WD,tucson,2018,True,tucson,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+honda,cr-v,2017,suv,small,SUV,2WD,crv,2018,True,cr-v,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,escape,2017,suv,small,SUV,4WD,escape,2018,True,escape,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+volkswagen,tiguan,2017,suv,small,SUV,2WD,tiguan,2018,True,tiguan,3.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,2.0,1.0
+honda,cr-v,2017,suv,small,SUV,4WD,crv,2018,True,cr-v,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,renegade,2017,suv,small,SUV,4WD,renegade,2018,True,renegade,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,rav4,2017,suv,small,SUV,2WD,rav4,2018,True,rav4,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+volkswagen,tiguan,2017,suv,small,SUV,4WD,tiguan,2018,True,tiguan,3.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,2.0,1.0
+ford,escape,2017,suv,small,SUV,2WD,escape,2018,True,escape,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+jeep,patriot,2017,suv,small,SUV,4WD,patriot,2018,False,,,,,,,,,,,,
+jeep,compass,2017,suv,small,SUV,4WD,compass,2018,True,compass,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mitsubishi,outlander sport,2017,suv,small,SUV,2WD,outlandersport,2018,False,,,,,,,,,,,,
+chevrolet,trax,2017,suv,small,SUV,4WD,trax,2018,True,trax,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+jeep,wrangler 2-door,2017,suv,small,SUV,4WD,wrangler2door,2018,False,,,,,,,,,,,,
+honda,hr-v,2017,suv,small,SUV,2WD,hrv,2018,False,,,,,,,,,,,,
+nissan,rogue,2017,suv,small,SUV,2WD,rogue,2018,True,rogue,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,2.0,1.0
+jeep,compass,2017,suv,small,SUV,2WD,compass,2018,True,compass,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mitsubishi,outlander,2017,suv,small,SUV,2WD,outlander,2018,True,outlander,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,1.0
+jeep,patriot,2017,suv,small,SUV,2WD,patriot,2018,False,,,,,,,,,,,,
+hyundai,tucson,2017,suv,small,SUV,2WD,tucson,2018,True,tucson,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mitsubishi,outlander sport,2017,suv,small,SUV,4WD,outlandersport,2018,False,,,,,,,,,,,,
+chevrolet,trax,2017,suv,small,SUV,2WD,trax,2018,True,trax,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+honda,pilot,2017,suv,midsize,SUV,4WD,pilot,2018,True,pilot,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,sorento,2017,suv,midsize,SUV,4WD,sorento,2018,True,sorento,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,4runner,2017,suv,midsize,SUV,4WD,4runner,2018,True,4runner,5.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,highlander,2017,suv,midsize,SUV,4WD,highlander,2018,True,highlander,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+ford,explorer,2017,suv,midsize,SUV,4WD,explorer,2018,True,explorer,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+hyundai,santa fe,2017,suv,midsize,SUV,4WD,santafe,2018,True,santa fe,5.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,2.0,1.0
+jeep,grand cherokee,2017,suv,midsize,SUV,4WD,grandcherokee,2018,True,grand cherokee,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+hyundai,santa fe,2017,suv,midsize,SUV,2WD,santafe,2018,True,santa fe,5.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,2.0,1.0
+honda,pilot,2017,suv,midsize,SUV,2WD,pilot,2018,True,pilot,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,grand cherokee,2017,suv,midsize,SUV,2WD,grandcherokee,2018,True,grand cherokee,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+gmc,terrain,2017,suv,midsize,SUV,4WD,terrain,2018,True,terrain,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,murano,2017,suv,midsize,SUV,4WD,murano,2018,True,murano,2.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+nissan,murano,2017,suv,midsize,SUV,2WD,murano,2018,True,murano,2.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+nissan,pathfinder,2017,suv,midsize,SUV,4WD,pathfinder,2018,True,pathfinder,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,edge,2017,suv,midsize,SUV,4WD,edge,2018,True,edge,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,cherokee,2017,suv,midsize,SUV,4WD,cherokee,2018,True,cherokee,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+ford,edge,2017,suv,midsize,SUV,2WD,edge,2018,True,edge,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,journey,2017,suv,midsize,SUV,4WD,journey,2018,True,journey,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+nissan,pathfinder,2017,suv,midsize,SUV,2WD,pathfinder,2018,True,pathfinder,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,cherokee,2017,suv,midsize,SUV,2WD,cherokee,2018,True,cherokee,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+chevrolet,equinox,2017,suv,midsize,SUV,4WD,equinox,2018,False,,,,,,,,,,,,
+jeep,wrangler 4-door,2017,suv,midsize,SUV,4WD,wrangler4door,2018,False,,,,,,,,,,,,
+kia,sorento,2017,suv,midsize,SUV,2WD,sorento,2018,True,sorento,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+gmc,terrain,2017,suv,midsize,SUV,2WD,terrain,2018,True,terrain,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,explorer,2017,suv,midsize,SUV,2WD,explorer,2018,True,explorer,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,4runner,2017,suv,midsize,SUV,2WD,4runner,2018,True,4runner,5.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+ford,flex,2017,suv,midsize,SUV,2WD,flex,2018,True,flex,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe sport,2017,suv,midsize,SUV,4WD,santafesport,2018,True,santa fe sport,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,equinox,2017,suv,midsize,SUV,2WD,equinox,2018,False,,,,,,,,,,,,
+dodge,journey,2017,suv,midsize,SUV,2WD,journey,2018,True,journey,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+hyundai,santa fe sport,2017,suv,midsize,SUV,2WD,santafesport,2018,True,santa fe sport,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+dodge,durango,2017,suv,large,SUV,2WD,durango,2018,True,durango,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+dodge,durango,2017,suv,large,SUV,4WD,durango,2018,True,durango,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,expedition,2017,suv,large,SUV,4WD,expedition,2018,True,expedition,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,tahoe,2017,suv,large,SUV,4WD,tahoe,2018,True,tahoe,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+buick,enclave,2017,suv,large,SUV,2WD,enclave,2018,True,enclave,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,enclave,2017,suv,large,SUV,4WD,enclave,2018,True,enclave,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,yukon,2017,suv,large,SUV,4WD,yukon,2018,True,yukon,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,traverse,2017,suv,large,SUV,2WD,traverse,2018,True,traverse,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,tahoe,2017,suv,large,SUV,2WD,tahoe,2018,True,tahoe,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,traverse,2017,suv,large,SUV,4WD,traverse,2018,True,traverse,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,yukon,2017,suv,large,SUV,2WD,yukon,2018,True,yukon,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+ford,expedition,2017,suv,large,SUV,2WD,expedition,2018,True,expedition,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,yukon xl 1500,2017,suv,very large,SUV,4WD,yukonxl1500,2018,False,,,,,,,,,,,,
+chevrolet,suburban 1500,2017,suv,very large,SUV,4WD,suburban1500,2018,False,,,,,,,,,,,,
+ford,expedition el,2017,suv,very large,SUV,4WD,expeditionel,2018,False,,,,,,,,,,,,
+chevrolet,suburban 1500,2017,suv,very large,SUV,2WD,suburban1500,2018,False,,,,,,,,,,,,
+landrover,range rover evoque,2017,luxury suv,small,SUV,4WD,rangeroverevoque,2018,True,range rover evoque,2.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,2.0,1.0
+buick,encore,2017,luxury suv,small,SUV,4WD,encore,2018,True,encore,2.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0
+buick,encore,2017,luxury suv,small,SUV,2WD,encore,2018,True,encore,2.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0
+lexus,nx 200t,2017,luxury suv,midsize,SUV,4WD,nx200t,2018,False,,,,,,,,,,,,
+infiniti,qx60,2017,luxury suv,midsize,SUV,2WD,qx60,2018,True,qx60,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+bmw,x5,2017,luxury suv,midsize,SUV,4WD,x5,2018,True,x5,3.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,2.0,1.0
+acura,rdx,2017,luxury suv,midsize,SUV,2WD,rdx,2018,True,rdx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,x3,2017,luxury suv,midsize,SUV,4WD,x3,2018,True,x3,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+infiniti,qx60,2017,luxury suv,midsize,SUV,4WD,qx60,2018,True,qx60,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+audi,q5,2017,luxury suv,midsize,SUV,4WD,q5,2018,True,q5,5.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+acura,rdx,2017,luxury suv,midsize,SUV,4WD,rdx,2018,True,rdx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,nx 200t,2017,luxury suv,midsize,SUV,2WD,nx200t,2018,False,,,,,,,,,,,,
+volvo,xc60,2017,luxury suv,midsize,SUV,4WD,xc60,2018,True,xc60,4.0,0.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,3.0,1.0
+porsche,cayenne,2017,luxury suv,large,SUV,4WD,cayenne,2018,True,cayenne,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,gx 460,2017,luxury suv,large,SUV,4WD,gx460,2018,True,gx460,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+cadillac,escalade,2017,luxury suv,large,SUV,4WD,escalade,2018,True,escalade,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+landrover,range rover,2017,luxury suv,large,SUV,4WD,rangerover,2018,True,range rover,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0,1.0
+gmc,canyon crew cab,2017,pickup,small,crew cab,4WD,canyon,2018,True,canyon,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,colorado ext. cab,2017,pickup,small,extended cab,2WD,colorado,2018,True,colorado,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,colorado crew cab,2017,pickup,small,crew cab,2WD,colorado,2018,True,colorado,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier crew cab short bed,2017,pickup,small,crew cab,4WD,frontier,2018,True,frontier,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,tacoma double cab short bed,2017,pickup,small,crew cab,4WD,tacoma,2018,True,tacoma,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,tacoma double cab short bed,2017,pickup,small,crew cab,2WD,tacoma,2018,True,tacoma,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,colorado crew cab,2017,pickup,small,crew cab,4WD,colorado,2018,True,colorado,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier king cab,2017,pickup,small,extended cab,2WD,frontier,2018,True,frontier,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+nissan,frontier crew cab short bed,2017,pickup,small,crew cab,2WD,frontier,2018,True,frontier,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,tundra crew max,2017,pickup,large,crew cab,4WD,tundra,2018,True,tundra,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+ford,f-150 supercab,2017,pickup,large,extended cab,4WD,f150,2018,True,f-150,11.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,1.0,4.0,1.0
+toyota,tundra double cab short bed,2017,pickup,large,extended cab,4WD,tundra,2018,True,tundra,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+ram,1500 crew cab long bed,2017,pickup,large,crew cab,4WD,1500,2018,True,1500,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,tundra double cab short bed,2017,pickup,large,extended cab,2WD,tundra,2018,True,tundra,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+gmc,sierra 1500 ext. cab,2017,pickup,large,extended cab,4WD,sierra1500,2018,True,sierra 1500,3.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0
+ford,f-150 supercab,2017,pickup,large,extended cab,2WD,f150,2018,True,f-150,11.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,1.0,4.0,1.0
+chevrolet,silverado 1500 ext. cab,2017,pickup,large,extended cab,4WD,silverado1500,2018,True,silverado 1500,4.0,0.0,0.0,0.0,2.0,2.0,0.0,1.0,0.0,3.0,1.0
+ford,f-150 crew cab,2017,pickup,large,crew cab,4WD,f150,2018,True,f-150,11.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,1.0,4.0,1.0
+chevrolet,silverado 1500 crew cab,2017,pickup,large,crew cab,4WD,silverado1500,2018,True,silverado 1500,4.0,0.0,0.0,0.0,2.0,2.0,0.0,1.0,0.0,3.0,1.0
+gmc,sierra 1500 ext. cab,2017,pickup,large,extended cab,2WD,sierra1500,2018,True,sierra 1500,3.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0
+gmc,sierra 1500 crew cab,2017,pickup,large,crew cab,4WD,sierra1500,2018,True,sierra 1500,3.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0
+ram,1500 quad cab,2017,pickup,large,extended cab,4WD,1500,2018,True,1500,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,f-150 crew cab,2017,pickup,large,crew cab,2WD,f150,2018,True,f-150,11.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,1.0,4.0,1.0
+chevrolet,silverado 1500,2017,pickup,large,pickup,2WD,silverado1500,2018,True,silverado 1500,4.0,0.0,0.0,0.0,2.0,2.0,0.0,1.0,0.0,3.0,1.0
+toyota,tundra crew max,2017,pickup,large,crew cab,2WD,tundra,2018,True,tundra,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,silverado 1500 ext. cab,2017,pickup,large,extended cab,2WD,silverado1500,2018,True,silverado 1500,4.0,0.0,0.0,0.0,2.0,2.0,0.0,1.0,0.0,3.0,1.0
+ram,1500 crew cab short bed,2017,pickup,large,crew cab,2WD,1500,2018,True,1500,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ram,1500 crew cab short bed,2017,pickup,large,crew cab,4WD,1500,2018,True,1500,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ram,1500 quad cab,2017,pickup,large,extended cab,2WD,1500,2018,True,1500,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ford,f-150,2017,pickup,large,pickup,2WD,f150,2018,True,f-150,11.0,0.0,0.0,0.0,1.0,3.0,0.0,0.0,1.0,4.0,1.0
+ram,1500 short bed,2017,pickup,large,pickup,2WD,1500,2018,True,1500,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+gmc,sierra 1500 crew cab,2017,pickup,large,crew cab,2WD,sierra1500,2018,True,sierra 1500,3.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,0.0,2.0,1.0
+chevrolet,silverado 1500,2017,pickup,large,pickup,4WD,silverado1500,2018,True,silverado 1500,4.0,0.0,0.0,0.0,2.0,2.0,0.0,1.0,0.0,3.0,1.0
+chevrolet,silverado 1500 crew cab,2017,pickup,large,crew cab,2WD,silverado1500,2018,True,silverado 1500,4.0,0.0,0.0,0.0,2.0,2.0,0.0,1.0,0.0,3.0,1.0
+chevrolet,silverado 2500 ext. cab,2017,pickup,very large,extended cab,4WD,silverado2500,2018,True,silverado 2500,2.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,2.0,1.0
+chevrolet,silverado 3500 crew cab,2017,pickup,very large,crew cab,4WD,silverado3500,2018,True,silverado 3500,2.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,2.0,1.0
+chevrolet,silverado 2500 crew cab,2017,pickup,very large,crew cab,4WD,silverado2500,2018,True,silverado 2500,2.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,2.0,1.0
+gmc,sierra 2500 crew cab,2017,pickup,very large,crew cab,4WD,sierra2500,2018,True,sierra 2500,3.0,0.0,0.0,0.0,2.0,3.0,0.0,0.0,0.0,3.0,1.0
+ford,f250 crew cab,2017,pickup,very large,crew cab,4WD,f250,2018,False,,,,,,,,,,,,
+ram,2500 crew cab short bed,2017,pickup,very large,crew cab,4WD,2500,2018,True,2500,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ram,3500 crew cab long bed,2017,pickup,very large,crew cab,4WD,3500,2018,True,3500,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ram,2500 mega cab,2017,pickup,very large,crew cab,4WD,2500,2018,True,2500,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+ram,2500 crew cab long bed,2017,pickup,very large,crew cab,4WD,2500,2018,True,2500,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+kia,rio sedan,2020,car,mini,sedan,FWD,rio,2021,True,rio,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,spark,2020,car,mini,hatchback,FWD,spark,2021,False,,,,,,,,,,,,
+hyundai,accent,2020,car,mini,sedan,FWD,accent,2021,True,accent,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mitsubishi,mirage hatchback,2020,car,mini,hatchback,FWD,mirage,2021,False,,,,,,,,,,,,
+mitsubishi,mirage g4,2020,car,mini,sedan,FWD,mirageg4,2021,False,,,,,,,,,,,,
+kia,niro hybrid,2020,wagon/minivan,mini,SUV,FWD,nirohybrid,2021,False,,,,,,,,,,,,
+honda,fit,2020,wagon/minivan,mini,hatchback,FWD,fit,2021,True,fit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,bolt,2020,car,small,,,bolt,2021,False,,,,,,,,,,,,
+chevrolet,sonic,2020,car,small,,,sonic,2021,False,,,,,,,,,,,,
+honda,civic,2020,car,small,,,civic,2021,True,civic | civic hatchback,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,civic hatchback,2020,car,small,hatchback,FWD,civic,2021,True,civic | civic hatchback,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,elantra,2020,car,small,sedan,FWD,elantra,2021,True,elantra,3.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+kia,forte,2020,car,small,sedan,FWD,forte,2021,False,,,,,,,,,,,,
+subaru,impreza sedan,2020,car,small,sedan,AWD,impreza,2021,True,impreza,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,wrx,2020,car,small,sedan,AWD,wrx,2021,True,wrx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,corolla,2020,car,small,,,corolla,2021,True,corolla | corolla hatchback,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+toyota,prius,2020,car,small,hatchback,,priushybrid,2021,False,,,,,,,,,,,,
+toyota,prius prime,2020,car,small,hatchback,FWD,priusprime,2021,True,prius prime,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+kia,soul,2020,wagon/minivan,small,SUV,FWD,soul,2021,True,soul,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,impreza wagon,2020,wagon/minivan,small,wagon,,imprezawagon,2021,False,,,,,,,,,,,,
+subaru,xv crosstrek,2020,wagon/minivan,small,,,xvcrosstrek,2021,False,,,,,,,,,,,,
+chevrolet,colorado crew cab 2wd,2020,pickup,small,crew cab,2WD,colorado,2021,False,,,,,,,,,,,,
+chevrolet,colorado crew cab 4wd,2020,pickup,small,crew cab,4WD,colorado,2021,False,,,,,,,,,,,,
+chevrolet,colorado extended cab 2wd,2020,pickup,small,extended cab,2WD,colorado,2021,False,,,,,,,,,,,,
+ford,ranger crew cab 4wd,2020,pickup,small,crew cab,4WD,ranger,2021,True,ranger,4.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+gmc,canyon crew cab 4wd,2020,pickup,small,crew cab,4WD,canyon,2021,False,,,,,,,,,,,,
+jeep,gladiator 4wd,2020,pickup,small,crew cab,4WD,gladiator,2021,True,gladiator,5.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+nissan,frontier crew cab short bed 2wd,2020,pickup,small,crew cab,2WD,frontier,2021,True,frontier,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier crew cab short bed 4wd,2020,pickup,small,crew cab,4WD,frontier,2021,True,frontier,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,frontier king cab 2wd,2020,pickup,small,extended cab,2WD,frontier,2021,True,frontier,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma double cab long bed 4wd,2020,pickup,small,crew cab,4WD,tacoma,2021,True,tacoma,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma double cab short bed 2wd,2020,pickup,small,crew cab,2WD,tacoma,2021,True,tacoma,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,tacoma double cab short bed 4wd,2020,pickup,small,crew cab,4WD,tacoma,2021,True,tacoma,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,equinox 2wd,2020,suv,small,SUV,2WD,equinox,2021,True,equinox,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,equinox 4wd,2020,suv,small,SUV,4WD,equinox,2021,True,equinox,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,trax 2wd,2020,suv,small,SUV,2WD,trax,2021,False,,,,,,,,,,,,
+chevrolet,trax 4wd,2020,suv,small,SUV,4WD,trax,2021,False,,,,,,,,,,,,
+ford,ecosport 2wd,2020,suv,small,SUV,2WD,ecosport,2021,True,ecosport,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,ecosport 4wd,2020,suv,small,SUV,4WD,ecosport,2021,True,ecosport,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,escape 4wd,2020,suv,small,SUV,4WD,escape,2021,True,escape,6.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,2.0,1.0
+honda,cr-v 4wd,2020,suv,small,SUV,4WD,crv,2021,True,cr-v,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,hr-v 2wd,2020,suv,small,SUV,2WD,hrv,2021,True,hr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,hr-v 4wd,2020,suv,small,SUV,4WD,hrv,2021,True,hr-v,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe 2wd,2020,suv,small,SUV,2WD,santafe,2021,True,santa fe,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe 4wd,2020,suv,small,SUV,4WD,santafe,2021,True,santa fe,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson 2wd,2020,suv,small,SUV,2WD,tucson,2021,True,tucson,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+hyundai,tucson 4wd,2020,suv,small,SUV,4WD,tucson,2021,True,tucson,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,compass 2wd,2020,suv,small,SUV,2WD,compass,2021,True,compass,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,compass 4wd,2020,suv,small,SUV,4WD,compass,2021,True,compass,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,renegade 2wd,2020,suv,small,SUV,2WD,renegade,2021,True,renegade,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,renegade 4wd,2020,suv,small,SUV,4WD,renegade,2021,True,renegade,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+mitsubishi,outlander 2wd,2020,suv,small,SUV,2WD,outlander,2021,True,outlander,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+mitsubishi,outlander 4wd,2020,suv,small,SUV,4WD,outlander,2021,True,outlander,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+mitsubishi,outlander sport 2wd,2020,suv,small,SUV,2WD,outlandersport,2021,True,outlander sport,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mitsubishi,outlander sport 4wd,2020,suv,small,SUV,4WD,outlandersport,2021,True,outlander sport,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,rogue 2wd,2020,suv,small,SUV,2WD,rogue,2021,True,rogue,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,rogue 4wd,2020,suv,small,SUV,4WD,rogue,2021,True,rogue,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,forester,2020,suv,small,SUV,AWD,forester,2021,False,,,,,,,,,,,,
+toyota,c-hr,2020,suv,small,SUV,FWD,chr,2021,True,c-hr,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+toyota,rav4 2wd,2020,suv,small,SUV,2WD,rav4,2021,True,rav4,5.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,0.0,3.0,1.0
+toyota,rav4 4wd,2020,suv,small,SUV,4WD,rav4,2021,True,rav4,5.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,0.0,3.0,1.0
+toyota,rav4 hybrid 4wd,2020,suv,small,SUV,4WD,rav4hybrid,2021,True,rav4 hybrid,4.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,0.0,3.0,1.0
+buick,encore 2wd,2020,luxury suv,small,SUV,2WD,encore,2021,True,encore,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,encore 4wd,2020,luxury suv,small,SUV,4WD,encore,2021,True,encore,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,gla class 4wd,2020,luxury suv,small,SUV,4WD,glaclass,2021,False,,,,,,,,,,,,
+chevrolet,malibu,2020,car,midsize,sedan,FWD,malibu,2021,True,malibu,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+ford,fusion,2020,car,midsize,sedan,,fusion,2021,True,fusion,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,fusion hybrid,2020,car,midsize,sedan,FWD,fusionhybrid,2021,False,,,,,,,,,,,,
+honda,accord,2020,car,midsize,sedan,FWD,accord,2021,True,accord,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+honda,accord hybrid,2020,car,midsize,sedan,FWD,accordhybrid,2021,True,accord hybrid,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+kia,optima,2020,car,midsize,sedan,FWD,optima,2021,False,,,,,,,,,,,,
+nissan,altima,2020,car,midsize,sedan,,altima,2021,True,altima,4.0,0.0,0.0,1.0,0.0,0.0,2.0,0.0,0.0,3.0,1.0
+toyota,camry,2020,car,midsize,sedan,FWD,camry,2021,True,camry,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,camry hybrid,2020,car,midsize,sedan,FWD,camryhybrid,2021,True,camry hybrid,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,jetta,2020,car,midsize,sedan,FWD,jetta,2021,True,jetta,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0
+acura,tlx 2wd,2020,luxury car,midsize,sedan,2WD,tlx,2021,True,tlx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+audi,a4 2wd,2020,luxury car,midsize,sedan,2WD,a4,2021,True,a4,2.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,2.0,1.0
+audi,a4 4wd,2020,luxury car,midsize,sedan,4WD,a4,2021,True,a4,2.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,2.0,1.0
+lexus,es 350,2020,luxury car,midsize,sedan,FWD,es350,2021,True,es350,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mercedesbenz,c-class sedan 2wd,2020,luxury car,midsize,sedan,2WD,cclass,2021,False,,,,,,,,,,,,
+mercedesbenz,c-class sedan 4wd,2020,luxury car,midsize,sedan,4WD,cclass,2021,False,,,,,,,,,,,,
+mercedesbenz,cla-class 2wd,2020,luxury car,midsize,sedan,2WD,claclass,2021,False,,,,,,,,,,,,
+tesla,model 3 2wd,2020,luxury car,midsize,sedan,2WD,model3,2021,True,model 3,6.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,4.0,1.0
+tesla,model 3 4wd,2020,luxury car,midsize,sedan,4WD,model3,2021,True,model 3,6.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,4.0,1.0
+ford,mustang convertible,2020,sports car,midsize,convertible,RWD,mustang,2021,True,mustang,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0
+ford,mustang coupe,2020,sports car,midsize,coupe,RWD,mustang,2021,True,mustang,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0
+ford,mustang gt coupe,2020,sports car,midsize,coupe,,mustanggt,2021,False,,,,,,,,,,,,
+subaru,outback,2020,wagon/minivan,midsize,SUV,AWD,outback,2021,True,outback,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+buick,enclave 2wd,2020,suv,midsize,SUV,2WD,enclave,2021,True,enclave,6.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+buick,enclave 4wd,2020,suv,midsize,SUV,4WD,enclave,2021,True,enclave,6.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+chevrolet,blazer 2wd,2020,suv,midsize,SUV,2WD,blazer,2021,True,blazer,3.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,2.0,1.0
+chevrolet,traverse 2wd,2020,suv,midsize,SUV,2WD,traverse,2021,True,traverse,7.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+chevrolet,traverse 4wd,2020,suv,midsize,SUV,4WD,traverse,2021,True,traverse,7.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+dodge,journey 2wd,2020,suv,midsize,SUV,2WD,journey,2021,True,journey,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,edge 2wd,2020,suv,midsize,SUV,2WD,edge,2021,True,edge,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,edge 4wd,2020,suv,midsize,SUV,4WD,edge,2021,True,edge,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,explorer 4wd,2020,suv,midsize,SUV,4WD,explorer,2021,True,explorer,12.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,2.0,4.0,1.0
+gmc,acadia 2wd,2020,suv,midsize,SUV,2WD,acadia,2021,True,acadia,5.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+gmc,acadia 4wd,2020,suv,midsize,SUV,4WD,acadia,2021,True,acadia,5.0,0.0,0.0,0.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+honda,pilot 2wd,2020,suv,midsize,SUV,2WD,pilot,2021,True,pilot,5.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,1.0
+honda,pilot 4wd,2020,suv,midsize,SUV,4WD,pilot,2021,True,pilot,5.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,1.0
+jeep,cherokee 2wd,2020,suv,midsize,SUV,2WD,cherokee,2021,True,cherokee,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,cherokee 4wd,2020,suv,midsize,SUV,4WD,cherokee,2021,True,cherokee,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,grand cherokee 2wd,2020,suv,midsize,SUV,2WD,grandcherokee,2021,True,grand cherokee,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,grand cherokee 4wd,2020,suv,midsize,SUV,4WD,grandcherokee,2021,True,grand cherokee,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,wrangler 2-door 4wd,2020,suv,midsize,SUV,4WD,wrangler2door,2021,False,,,,,,,,,,,,
+jeep,wrangler 4-door 4wd,2020,suv,midsize,SUV,4WD,wrangler4door,2021,False,,,,,,,,,,,,
+kia,sorento 2wd,2020,suv,midsize,SUV,2WD,sorento,2021,True,sorento,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,sorento 4wd,2020,suv,midsize,SUV,4WD,sorento,2021,True,sorento,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,murano 2wd,2020,suv,midsize,SUV,2WD,murano,2021,True,murano,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+nissan,murano 4wd,2020,suv,midsize,SUV,4WD,murano,2021,True,murano,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+nissan,pathfinder 2wd,2020,suv,midsize,SUV,2WD,pathfinder,2021,False,,,,,,,,,,,,
+nissan,pathfinder 4wd,2020,suv,midsize,SUV,4WD,pathfinder,2021,False,,,,,,,,,,,,
+subaru,ascent,2020,suv,midsize,SUV,AWD,ascent,2021,True,ascent,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+volkswagen,atlas 4wd,2020,suv,midsize,SUV,4WD,atlas,2021,True,atlas,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,mdx 2wd,2020,luxury suv,midsize,SUV,2WD,mdx,2021,True,mdx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,mdx 4wd,2020,luxury suv,midsize,SUV,4WD,mdx,2021,True,mdx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,rdx 4wd,2020,luxury suv,midsize,SUV,4WD,rdx,2021,True,rdx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+audi,q5 4wd,2020,luxury suv,midsize,SUV,4WD,q5,2021,True,q5,4.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+bmw,x3 4wd,2020,luxury suv,midsize,SUV,4WD,x3,2021,True,x3,12.0,0.0,0.0,3.0,2.0,1.0,0.0,1.0,4.0,5.0,1.0
+bmw,x5 4wd,2020,luxury suv,midsize,SUV,4WD,x5,2021,True,x5,8.0,0.0,1.0,2.0,0.0,0.0,0.0,1.0,1.0,4.0,1.0
+buick,envision 2wd,2020,luxury suv,midsize,SUV,2WD,envision,2021,False,,,,,,,,,,,,
+buick,envision 4wd,2020,luxury suv,midsize,SUV,4WD,envision,2021,False,,,,,,,,,,,,
+lexus,nx 300 2wd,2020,luxury suv,midsize,SUV,2WD,nx300,2021,False,,,,,,,,,,,,
+lexus,nx 300 4wd,2020,luxury suv,midsize,SUV,4WD,nx300,2021,False,,,,,,,,,,,,
+lexus,rx 350 2wd,2020,luxury suv,midsize,SUV,2WD,rx350,2021,True,rx350,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,rx 350 4wd,2020,luxury suv,midsize,SUV,4WD,rx350,2021,True,rx350,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lexus,rx 450h 4wd,2020,luxury suv,midsize,SUV,4WD,rx450h,2021,False,,,,,,,,,,,,
+porsche,macan,2020,luxury suv,midsize,SUV,AWD,macan,2021,True,macan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volvo,xc60 4wd,2020,luxury suv,midsize,SUV,4WD,xc60,2021,True,xc60,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+volvo,xc90 4wd,2020,luxury suv,midsize,SUV,4WD,xc90,2021,True,xc90,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0
+chevrolet,impala,2020,car,large,sedan,FWD,impala,2021,False,,,,,,,,,,,,
+chrysler,300 2wd,2020,car,large,sedan,2WD,300,2021,True,300,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chrysler,300 4wd,2020,car,large,sedan,4WD,300,2021,True,300,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,challenger 2wd,2020,car,large,coupe,2WD,challenger,2021,True,challenger,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,charger 2wd,2020,car,large,sedan,2WD,charger,2021,True,charger,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,charger 4wd,2020,car,large,sedan,4WD,charger,2021,True,charger,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,charger hemi 2wd,2020,car,large,,2WD,chargerhemi,2021,False,,,,,,,,,,,,
+genesis,g80,2020,luxury car,large,sedan,,g80,2021,True,g80,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+mercedesbenz,e-class sedan 2wd,2020,luxury car,large,sedan,2WD,eclass,2021,False,,,,,,,,,,,,
+mercedesbenz,e-class sedan 4wd,2020,luxury car,large,sedan,4WD,eclass,2021,False,,,,,,,,,,,,
+tesla,model s 4wd,2020,luxury car,large,,4WD,models,2021,True,model s,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,camaro convertible,2020,sports car,large,convertible,RWD,camaro,2021,True,camaro,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,camaro coupe,2020,sports car,large,coupe,RWD,camaro,2021,True,camaro,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,silverado 1500 crew cab 2wd,2020,pickup,large,crew cab,2WD,silverado1500,2021,True,silverado 1500,10.0,0.0,1.0,0.0,1.0,2.0,3.0,0.0,1.0,7.0,1.0
+chevrolet,silverado 1500 crew cab 4wd,2020,pickup,large,crew cab,4WD,silverado1500,2021,True,silverado 1500,10.0,0.0,1.0,0.0,1.0,2.0,3.0,0.0,1.0,7.0,1.0
+chevrolet,silverado 1500 extended cab 4wd,2020,pickup,large,extended cab,4WD,silverado1500,2021,True,silverado 1500,10.0,0.0,1.0,0.0,1.0,2.0,3.0,0.0,1.0,7.0,1.0
+ford,f-150 supercab 4wd,2020,pickup,large,extended cab,4WD,f150,2021,True,f-150,7.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,1.0
+ford,f-150 supercrew 2wd,2020,pickup,large,crew cab,2WD,f150,2021,True,f-150,7.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,1.0
+ford,f-150 supercrew 4wd,2020,pickup,large,crew cab,4WD,f150,2021,True,f-150,7.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0,1.0
+gmc,sierra 1500 crew cab 4wd,2020,pickup,large,crew cab,4WD,sierra1500,2021,True,sierra 1500,10.0,0.0,1.0,0.0,1.0,2.0,3.0,0.0,1.0,7.0,1.0
+ram,1500 classic crew cab short bed 4wd,2020,pickup,large,crew cab,4WD,1500classic,2021,False,,,,,,,,,,,,
+ram,1500 classic quad cab 4wd,2020,pickup,large,extended cab,4WD,1500classic,2021,False,,,,,,,,,,,,
+ram,1500 crew cab short bed 2wd,2020,pickup,large,crew cab,2WD,1500,2021,True,1500,8.0,0.0,0.0,0.0,3.0,2.0,0.0,0.0,0.0,4.0,1.0
+ram,1500 crew cab short bed 4wd,2020,pickup,large,crew cab,4WD,1500,2021,True,1500,8.0,0.0,0.0,0.0,3.0,2.0,0.0,0.0,0.0,4.0,1.0
+ram,1500 quad cab 4wd,2020,pickup,large,extended cab,4WD,1500,2021,True,1500,8.0,0.0,0.0,0.0,3.0,2.0,0.0,0.0,0.0,4.0,1.0
+toyota,tundra crew max 4wd,2020,pickup,large,crew cab,4WD,tundra,2021,True,tundra,4.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0
+toyota,tundra double cab short bed 4wd,2020,pickup,large,extended cab,4WD,tundra,2021,True,tundra,4.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0,1.0
+chevrolet,tahoe 2wd,2020,suv,large,SUV,2WD,tahoe,2021,True,tahoe,3.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0
+chevrolet,tahoe 4wd,2020,suv,large,SUV,4WD,tahoe,2021,True,tahoe,3.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0
+dodge,durango 2wd,2020,suv,large,SUV,2WD,durango,2021,True,durango,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,durango 4wd,2020,suv,large,SUV,4WD,durango,2021,True,durango,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+gmc,yukon 2wd,2020,suv,large,SUV,2WD,yukon,2021,True,yukon,3.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0
+gmc,yukon 4wd,2020,suv,large,SUV,4WD,yukon,2021,True,yukon,3.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,2.0,1.0
+cadillac,escalade 4wd,2020,luxury suv,large,SUV,4WD,escalade,2021,True,escalade,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+chrysler,pacifica 2wd,2020,wagon/minivan,very large,van,2WD,pacifica,2021,True,pacifica,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,grand caravan,2020,wagon/minivan,very large,van,FWD,grandcaravan,2021,True,grand caravan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,odyssey,2020,wagon/minivan,very large,van,FWD,odyssey,2021,True,odyssey,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,0.0
+kia,sedona,2020,wagon/minivan,very large,van,FWD,sedona,2021,True,sedona,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+toyota,sienna 2wd,2020,wagon/minivan,very large,van,2WD,sienna,2021,True,sienna,2.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,f-250 crew cab 4wd,2020,pickup,very large,crew cab,4WD,f250,2021,False,,,,,,,,,,,,
+ford,f-250 supercab 4wd,2020,pickup,very large,extended cab,4WD,f250,2021,False,,,,,,,,,,,,
+ford,f-350 crew cab 4wd,2020,pickup,very large,crew cab,4WD,f350,2021,False,,,,,,,,,,,,
+ram,2500 crew cab long bed 4wd,2020,pickup,very large,crew cab,4WD,2500,2021,True,2500,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ram,2500 crew cab short bed 4wd,2020,pickup,very large,crew cab,4WD,2500,2021,True,2500,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ram,2500 mega cab 4wd,2020,pickup,very large,crew cab,4WD,2500,2021,True,2500,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ram,3500 crew cab long bed 4wd,2020,pickup,very large,crew cab,4WD,3500,2021,True,3500,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+chevrolet,suburban 1500 2wd,2020,suv,very large,SUV,2WD,suburban1500,2021,False,,,,,,,,,,,,
+chevrolet,suburban 1500 4wd,2020,suv,very large,SUV,4WD,suburban1500,2021,False,,,,,,,,,,,,
+gmc,yukon xl 1500 4wd,2020,suv,very large,SUV,4WD,yukonxl1500,2021,False,,,,,,,,,,,,
+cadillac,escalade esv 4wd,2020,luxury suv,very large,SUV,4WD,escaladeesv,2021,True,escalade esv,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+kia,rio,2023,car,mini,,,rio,2024,False,,,,,,,,,,,,
+honda,civic,2023,car,small,,,civic,2024,True,civic | civic hatchback,4.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0
+honda,civic hatchback,2023,car,small,hatchback,FWD,civic,2024,True,civic | civic hatchback,4.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0
+hyundai,elantra,2023,car,small,sedan,FWD,elantra,2024,True,elantra,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+kia,forte,2023,car,small,sedan,FWD,forte,2024,True,forte,3.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0,0.0,3.0,1.0
+mazda,3 2wd,2023,car,small,,2WD,3,2024,False,,,,,,,,,,,,
+nissan,kicks,2023,car,small,,FWD,kicks,2024,True,kicks,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,sentra,2023,car,small,sedan,FWD,sentra,2024,True,sentra,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,versa,2023,car,small,sedan,FWD,versa,2024,True,versa,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+subaru,impreza,2023,car,small,,,impreza,2024,True,impreza,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+subaru,wrx,2023,car,small,sedan,AWD,wrx,2024,True,wrx,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,corolla,2023,car,small,,,corolla,2024,True,corolla,2.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0
+toyota,corolla hatchback,2023,car,small,hatchback,FWD,corolla,2024,True,corolla,2.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,0.0,2.0,1.0
+toyota,corolla hybrid 2wd,2023,car,small,sedan,2WD,corollahybrid,2024,True,corolla hybrid,2.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+subaru,impreza wagon,2023,wagon/minivan,small,wagon,,imprezawagon,2024,False,,,,,,,,,,,,
+subaru,xv crosstrek,2023,wagon/minivan,small,,,xvcrosstrek,2024,False,,,,,,,,,,,,
+ford,maverick hybrid supercrew 2wd,2023,pickup,small,crew cab,2WD,maverickhybrid,2024,True,maverick hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,ranger supercrew 2wd,2023,pickup,small,crew cab,2WD,ranger,2024,True,ranger,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,ranger supercrew 4wd,2023,pickup,small,crew cab,4WD,ranger,2024,True,ranger,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+honda,ridgeline crew cab 4wd,2023,pickup,small,crew cab,4WD,ridgeline,2024,True,ridgeline,3.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+jeep,gladiator crew cab 4wd,2023,pickup,small,crew cab,4WD,gladiator,2024,True,gladiator,5.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+nissan,frontier crew cab short bed 4wd,2023,pickup,small,crew cab,4WD,frontier,2024,True,frontier,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,tacoma double long bed 4wd,2023,pickup,small,crew cab,4WD,tacoma,2024,True,tacoma,3.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,tacoma double short bed 2wd,2023,pickup,small,crew cab,2WD,tacoma,2024,True,tacoma,3.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,tacoma double short bed 4wd,2023,pickup,small,crew cab,4WD,tacoma,2024,True,tacoma,3.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,tacoma xtracab 2wd,2023,pickup,small,pickup,2WD,tacomaxtracab,2024,False,,,,,,,,,,,,
+toyota,tacoma xtracab 4wd,2023,pickup,small,pickup,4WD,tacomaxtracab,2024,False,,,,,,,,,,,,
+chevrolet,equinox 2wd,2023,suv,small,SUV,2WD,equinox,2024,True,equinox,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,equinox 4wd,2023,suv,small,SUV,4WD,equinox,2024,True,equinox,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+chevrolet,trailblazer 2wd,2023,suv,small,SUV,2WD,trailblazer,2024,False,,,,,,,,,,,,
+chevrolet,trailblazer 4wd,2023,suv,small,SUV,4WD,trailblazer,2024,False,,,,,,,,,,,,
+ford,bronco sport 4wd,2023,suv,small,SUV,4WD,broncosport,2024,True,bronco sport,7.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,2.0,1.0
+ford,escape 2wd,2023,suv,small,SUV,2WD,escape,2024,True,escape,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+ford,escape 4wd,2023,suv,small,SUV,4WD,escape,2024,True,escape,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0
+ford,escape hybrid 2wd,2023,suv,small,SUV,2WD,escapehybrid,2024,False,,,,,,,,,,,,
+ford,escape hybrid 4wd,2023,suv,small,SUV,4WD,escapehybrid,2024,False,,,,,,,,,,,,
+gmc,terrain 2wd,2023,suv,small,SUV,2WD,terrain,2024,True,terrain,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+gmc,terrain 4wd,2023,suv,small,SUV,4WD,terrain,2024,True,terrain,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+hyundai,kona 2wd,2023,suv,small,SUV,2WD,kona,2024,True,kona,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,kona 4wd,2023,suv,small,SUV,4WD,kona,2024,True,kona,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe 2wd,2023,suv,small,SUV,2WD,santafe,2024,True,santa fe,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,santa fe 4wd,2023,suv,small,SUV,4WD,santafe,2024,True,santa fe,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson 2wd,2023,suv,small,SUV,2WD,tucson,2024,True,tucson,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson 4wd,2023,suv,small,SUV,4WD,tucson,2024,True,tucson,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,tucson hybrid 4wd,2023,suv,small,SUV,4WD,tucsonhybrid,2024,False,,,,,,,,,,,,
+hyundai,venue 2wd,2023,suv,small,SUV,2WD,venue,2024,False,,,,,,,,,,,,
+jeep,compass 4wd,2023,suv,small,SUV,4WD,compass,2024,True,compass,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mazda,cx-30 4wd,2023,suv,small,SUV,4WD,cx30,2024,True,cx-30,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+mazda,cx-5 4wd,2023,suv,small,SUV,4WD,cx5,2024,False,,,,,,,,,,,,
+mitsubishi,outlander 4wd,2023,suv,small,SUV,4WD,outlander,2024,True,outlander,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+nissan,rogue 2wd,2023,suv,small,SUV,2WD,rogue,2024,True,rogue,4.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,3.0,1.0
+nissan,rogue 4wd,2023,suv,small,SUV,4WD,rogue,2024,True,rogue,4.0,0.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,3.0,1.0
+subaru,forester,2023,suv,small,SUV,AWD,forester,2024,True,forester,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,rav4 2wd,2023,suv,small,SUV,2WD,rav4,2024,True,rav4,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,rav4 4wd,2023,suv,small,SUV,4WD,rav4,2024,True,rav4,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+toyota,rav4 hybrid 4wd,2023,suv,small,SUV,4WD,rav4hybrid,2024,True,rav4 hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,rav4 prime plug-in hybrid 4wd,2023,suv,small,SUV,4WD,rav4primepluginhybrid,2024,False,,,,,,,,,,,,
+toyota,venza hybrid 4wd,2023,suv,small,SUV,4WD,venzahybrid,2024,True,venza hybrid,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+audi,q3 4wd,2023,luxury suv,small,SUV,4WD,q3,2024,True,q3,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+buick,encore gx 2wd,2023,luxury suv,small,SUV,2WD,encoregx,2024,False,,,,,,,,,,,,
+buick,encore gx 4wd,2023,luxury suv,small,SUV,4WD,encoregx,2024,False,,,,,,,,,,,,
+lincoln,corsair 2wd,2023,luxury suv,small,SUV,2WD,corsair,2024,True,corsair,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+lincoln,corsair 4wd,2023,luxury suv,small,SUV,4WD,corsair,2024,True,corsair,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+mercedesbenz,glb-class 4wd,2023,luxury suv,small,SUV,4WD,glbclass,2024,False,,,,,,,,,,,,
+volvo,xc40 4wd,2023,luxury suv,small,SUV,4WD,xc40,2024,True,xc40,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+chevrolet,malibu,2023,car,midsize,sedan,FWD,malibu,2024,True,malibu,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+hyundai,sonata,2023,car,midsize,sedan,FWD,sonata,2024,True,sonata,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,k5,2023,car,midsize,sedan,,k5,2024,True,k5,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,altima,2023,car,midsize,sedan,,altima,2024,False,,,,,,,,,,,,
+nissan,maxima,2023,car,midsize,sedan,FWD,maxima,2024,False,,,,,,,,,,,,
+subaru,legacy,2023,car,midsize,sedan,AWD,legacy,2024,True,legacy,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,camry 2wd,2023,car,midsize,sedan,2WD,camry,2024,True,camry,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,camry 4wd,2023,car,midsize,sedan,4WD,camry,2024,True,camry,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,camry hybrid,2023,car,midsize,sedan,FWD,camryhybrid,2024,True,camry hybrid,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+lexus,es 350,2023,luxury car,midsize,sedan,FWD,es350,2024,False,,,,,,,,,,,,
+tesla,model 3 electric 2wd,2023,luxury car,midsize,,2WD,model3electric,2024,False,,,,,,,,,,,,
+tesla,model 3 electric 4wd,2023,luxury car,midsize,,4WD,model3electric,2024,False,,,,,,,,,,,,
+chevrolet,corvette,2023,sports car,midsize,,,corvette,2024,True,corvette,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,outback,2023,wagon/minivan,midsize,wagon,AWD,outback,2024,True,outback,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,traverse 2wd,2023,suv,midsize,SUV,2WD,traverse,2024,True,traverse,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,traverse 4wd,2023,suv,midsize,SUV,4WD,traverse,2024,True,traverse,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,bronco 4wd,2023,suv,midsize,SUV,4WD,bronco,2024,True,bronco,8.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,3.0,1.0
+ford,edge 4wd,2023,suv,midsize,SUV,4WD,edge,2024,True,edge,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,explorer 2wd,2023,suv,midsize,SUV,2WD,explorer,2024,True,explorer,7.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+ford,explorer 4wd,2023,suv,midsize,SUV,4WD,explorer,2024,True,explorer,7.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+ford,mustang mach-e electric 4wd,2023,suv,midsize,SUV,4WD,mustangmacheelectric,2024,False,,,,,,,,,,,,
+gmc,acadia 4wd,2023,suv,midsize,SUV,4WD,acadia,2024,True,acadia,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+honda,passport 4wd,2023,suv,midsize,SUV,4WD,passport,2024,True,passport,4.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0
+hyundai,palisade 2wd,2023,suv,midsize,SUV,2WD,palisade,2024,True,palisade,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+hyundai,palisade 4wd,2023,suv,midsize,SUV,4WD,palisade,2024,True,palisade,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,cherokee 4wd,2023,suv,midsize,SUV,4WD,cherokee,2024,True,cherokee,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+jeep,grand cherokee 4wd,2023,suv,midsize,SUV,4WD,grandcherokee,2024,True,grand cherokee,13.0,0.0,0.0,3.0,2.0,1.0,0.0,2.0,1.0,6.0,1.0
+jeep,grand cherokee l 4wd,2023,suv,midsize,SUV,4WD,grandcherokeel,2024,True,grand cherokee l,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+jeep,wrangler 4-door 4wd,2023,suv,midsize,SUV,4WD,wrangler4door,2024,False,,,,,,,,,,,,
+jeep,wrangler plug-in hybrid 4wd,2023,suv,midsize,SUV,4WD,wranglerpluginhybrid,2024,False,,,,,,,,,,,,
+kia,sorento 2wd,2023,suv,midsize,SUV,2WD,sorento,2024,True,sorento,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,sorento 4wd,2023,suv,midsize,SUV,4WD,sorento,2024,True,sorento,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+kia,telluride 2wd,2023,suv,midsize,SUV,2WD,telluride,2024,True,telluride,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+kia,telluride 4wd,2023,suv,midsize,SUV,4WD,telluride,2024,True,telluride,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0
+mazda,cx-9 4wd,2023,suv,midsize,SUV,4WD,cx9,2024,False,,,,,,,,,,,,
+nissan,murano 4wd,2023,suv,midsize,SUV,4WD,murano,2024,False,,,,,,,,,,,,
+nissan,pathfinder 4wd,2023,suv,midsize,SUV,4WD,pathfinder,2024,True,pathfinder,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+subaru,ascent,2023,suv,midsize,SUV,AWD,ascent,2024,True,ascent,3.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,2.0,1.0
+toyota,4runner 2wd,2023,suv,midsize,SUV,2WD,4runner,2024,True,4runner,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,4runner 4wd,2023,suv,midsize,SUV,4WD,4runner,2024,True,4runner,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,highlander 2wd,2023,suv,midsize,SUV,2WD,highlander,2024,True,highlander,5.0,0.0,0.0,1.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+toyota,highlander 4wd,2023,suv,midsize,SUV,4WD,highlander,2024,True,highlander,5.0,0.0,0.0,1.0,1.0,0.0,2.0,0.0,0.0,3.0,1.0
+toyota,highlander hybrid 4wd,2023,suv,midsize,SUV,4WD,highlanderhybrid,2024,True,highlander hybrid,3.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+volkswagen,atlas 2wd,2023,suv,midsize,SUV,2WD,atlas,2024,True,atlas,4.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,3.0,1.0
+volkswagen,atlas 4wd,2023,suv,midsize,SUV,4WD,atlas,2024,True,atlas,4.0,0.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,3.0,1.0
+volkswagen,atlas cross sport 4wd,2023,suv,midsize,SUV,4WD,atlascrosssport,2024,True,atlas cross sport,5.0,0.0,1.0,0.0,2.0,0.0,0.0,1.0,0.0,4.0,1.0
+volkswagen,tiguan 2wd,2023,suv,midsize,SUV,2WD,tiguan,2024,True,tiguan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+volkswagen,tiguan 4wd,2023,suv,midsize,SUV,4WD,tiguan,2024,True,tiguan,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,mdx 4wd,2023,luxury suv,midsize,SUV,4WD,mdx,2024,True,mdx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+acura,rdx 2wd,2023,luxury suv,midsize,SUV,2WD,rdx,2024,True,rdx,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+acura,rdx 4wd,2023,luxury suv,midsize,SUV,4WD,rdx,2024,True,rdx,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+audi,q5 4wd,2023,luxury suv,midsize,SUV,4WD,q5,2024,True,q5,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0,1.0,1.0
+bmw,x3 2wd,2023,luxury suv,midsize,SUV,2WD,x3,2024,True,x3,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,x3 4wd,2023,luxury suv,midsize,SUV,4WD,x3,2024,True,x3,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,x5 2wd,2023,luxury suv,midsize,SUV,2WD,x5,2024,True,x5,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+bmw,x5 4wd,2023,luxury suv,midsize,SUV,4WD,x5,2024,True,x5,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,envision 2wd,2023,luxury suv,midsize,SUV,2WD,envision,2024,True,envision,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+buick,envision 4wd,2023,luxury suv,midsize,SUV,4WD,envision,2024,True,envision,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cadillac,xt5 2wd,2023,luxury suv,midsize,SUV,2WD,xt5,2024,True,xt5,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+cadillac,xt5 4wd,2023,luxury suv,midsize,SUV,4WD,xt5,2024,True,xt5,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+cadillac,xt6 4wd,2023,luxury suv,midsize,SUV,4WD,xt6,2024,True,xt6,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+landrover,range rover velar,2023,luxury suv,midsize,SUV,4WD,rangerovervelar,2024,True,range rover velar,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+lincoln,aviator 4wd,2023,luxury suv,midsize,SUV,4WD,aviator,2024,True,aviator,7.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+lincoln,nautilus 4wd,2023,luxury suv,midsize,SUV,4WD,nautilus,2024,True,nautilus,2.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0
+mercedesbenz,gle-class 2wd,2023,luxury suv,midsize,SUV,2WD,gleclass,2024,False,,,,,,,,,,,,
+mercedesbenz,gle-class 4wd,2023,luxury suv,midsize,SUV,4WD,gleclass,2024,False,,,,,,,,,,,,
+porsche,macan 4wd,2023,luxury suv,midsize,SUV,4WD,macan,2024,False,,,,,,,,,,,,
+tesla,model y electric 4wd,2023,luxury suv,midsize,SUV,4WD,modelyelectric,2024,False,,,,,,,,,,,,
+volvo,xc60 4wd,2023,luxury suv,midsize,SUV,4WD,xc60,2024,True,xc60,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+volvo,xc90 4wd,2023,luxury suv,midsize,SUV,4WD,xc90,2024,True,xc90,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,1.0
+chrysler,300 2wd,2023,car,large,sedan,2WD,300,2024,True,300,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,challenger 2wd,2023,car,large,coupe,2WD,challenger,2024,True,challenger,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,charger 2wd,2023,car,large,sedan,2WD,charger,2024,True,charger,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+dodge,charger hemi 2wd,2023,car,large,,2WD,chargerhemi,2024,False,,,,,,,,,,,,
+tesla,model s electric 4wd,2023,luxury car,large,,4WD,modelselectric,2024,False,,,,,,,,,,,,
+chevrolet,camaro,2023,sports car,large,,RWD,camaro,2024,False,,,,,,,,,,,,
+chevrolet,silverado 1500 crew cab 4wd,2023,pickup,large,crew cab,4WD,silverado1500,2024,True,silverado 1500,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,f-150 supercrew 2wd,2023,pickup,large,crew cab,2WD,f150,2024,True,f-150,7.0,0.0,1.0,1.0,2.0,0.0,0.0,0.0,1.0,3.0,1.0
+ford,f-150 supercrew 4wd,2023,pickup,large,crew cab,4WD,f150,2024,True,f-150,7.0,0.0,1.0,1.0,2.0,0.0,0.0,0.0,1.0,3.0,1.0
+ford,f150 hybrid supercrew 4wd,2023,pickup,large,crew cab,4WD,f150hybrid,2024,False,,,,,,,,,,,,
+gmc,sierra 1500 crew cab 4wd,2023,pickup,large,crew cab,4WD,sierra1500,2024,True,sierra 1500,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+nissan,titan crew cab short bed 4wd,2023,pickup,large,crew cab,4WD,titan,2024,True,titan,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0
+ram,1500 classic crew cab short bed 4wd,2023,pickup,large,crew cab,4WD,1500classic,2024,False,,,,,,,,,,,,
+ram,1500 classic quad 4wd,2023,pickup,large,extended cab,4WD,1500classic,2024,False,,,,,,,,,,,,
+ram,1500 crew cab long bed 4wd,2023,pickup,large,crew cab,4WD,1500,2024,True,1500,9.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,4.0,1.0
+ram,1500 crew cab short bed 2wd,2023,pickup,large,crew cab,2WD,1500,2024,True,1500,9.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,4.0,1.0
+ram,1500 crew cab short bed 4wd,2023,pickup,large,crew cab,4WD,1500,2024,True,1500,9.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,4.0,1.0
+ram,1500 quad 2wd,2023,pickup,large,extended cab,2WD,1500,2024,True,1500,9.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,4.0,1.0
+ram,1500 quad 4wd,2023,pickup,large,extended cab,4WD,1500,2024,True,1500,9.0,0.0,1.0,3.0,1.0,0.0,0.0,0.0,0.0,4.0,1.0
+toyota,tundra crewmax 4wd,2023,pickup,large,crew cab,4WD,tundra,2024,True,tundra,10.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0
+chevrolet,tahoe 4wd,2023,suv,large,SUV,4WD,tahoe,2024,True,tahoe,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+dodge,durango 2wd,2023,suv,large,SUV,2WD,durango,2024,True,durango,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+dodge,durango 4wd,2023,suv,large,SUV,4WD,durango,2024,True,durango,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,expedition 2wd,2023,suv,large,SUV,2WD,expedition,2024,True,expedition,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ford,expedition 4wd,2023,suv,large,SUV,4WD,expedition,2024,True,expedition,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,yukon 4wd,2023,suv,large,SUV,4WD,yukon,2024,True,yukon,3.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,2.0,1.0
+audi,q7 4wd,2023,luxury suv,large,SUV,4WD,q7,2024,True,q7,2.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,1.0
+bmw,x7 4wd,2023,luxury suv,large,SUV,4WD,x7,2024,True,x7,7.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0
+lexus,gx 460 4wd,2023,luxury suv,large,SUV,4WD,gx460,2024,False,,,,,,,,,,,,
+mercedesbenz,gls-class 4wd,2023,luxury suv,large,SUV,4WD,glsclass,2024,False,,,,,,,,,,,,
+porsche,cayenne 4wd,2023,luxury suv,large,SUV,4WD,cayenne,2024,True,cayenne,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tesla,model x electric 4wd,2023,luxury suv,large,SUV,4WD,modelxelectric,2024,False,,,,,,,,,,,,
+chevrolet,express 2500 cargo 2wd,2023,large van,very large,van,2WD,express2500cargo,2024,False,,,,,,,,,,,,
+ford,t-150 transit cargo,2023,large van,very large,van,,t150transitcargo,2024,False,,,,,,,,,,,,
+ford,t-250 transit cargo,2023,large van,very large,van,,t250transitcargo,2024,False,,,,,,,,,,,,
+ford,t-350 transit,2023,large van,very large,van,,t350transit,2024,False,,,,,,,,,,,,
+ford,t-350 transit cargo,2023,large van,very large,van,,t350transitcargo,2024,False,,,,,,,,,,,,
+ford,transit connect cargo long wheelbase,2023,large van,very large,van,,transitconnectcargolongwheelbase,2024,False,,,,,,,,,,,,
+chrysler,pacifica 2wd,2023,wagon/minivan,very large,van,2WD,pacifica,2024,True,pacifica,6.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,2.0,2.0,1.0
+chrysler,pacifica plug-in hybrid,2023,wagon/minivan,very large,,,pacificapluginhybrid,2024,False,,,,,,,,,,,,
+honda,odyssey,2023,wagon/minivan,very large,van,FWD,odyssey,2024,True,odyssey,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+toyota,sienna hybrid 2wd,2023,wagon/minivan,very large,van,2WD,siennahybrid,2024,True,sienna hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+toyota,sienna hybrid 4wd,2023,wagon/minivan,very large,van,4WD,siennahybrid,2024,True,sienna hybrid,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,silverado 2500 crew cab 4wd,2023,pickup,very large,crew cab,4WD,silverado2500,2024,True,silverado 2500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+chevrolet,silverado 3500 crew cab 4wd,2023,pickup,very large,crew cab,4WD,silverado3500,2024,True,silverado 3500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,sierra 2500 crew cab 4wd,2023,pickup,very large,crew cab,4WD,sierra2500,2024,True,sierra 2500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gmc,sierra 3500 crew cab 4wd,2023,pickup,very large,crew cab,4WD,sierra3500,2024,True,sierra 3500,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+ram,2500 crew cab long bed 4wd,2023,pickup,very large,crew cab,4WD,2500,2024,True,2500,7.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,2.0,1.0
+ram,2500 crew cab short bed 4wd,2023,pickup,very large,crew cab,4WD,2500,2024,True,2500,7.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,2.0,1.0
+ram,3500 crew cab long bed 4wd,2023,pickup,very large,crew cab,4WD,3500,2024,True,3500,5.0,0.0,0.0,2.0,1.0,0.0,0.0,0.0,1.0,2.0,1.0
+chevrolet,suburban 1500 4wd,2023,suv,very large,SUV,4WD,suburban1500,2024,True,suburban 1500,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ford,expedition max 2wd,2023,suv,very large,SUV,2WD,expeditionmax,2024,False,,,,,,,,,,,,
+ford,expedition max 4wd,2023,suv,very large,SUV,4WD,expeditionmax,2024,False,,,,,,,,,,,,
