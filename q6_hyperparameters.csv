@@ -1,0 +1,26 @@
+model,fold,parameters
+dummy,1,{}
+dummy,2,{}
+dummy,3,{}
+dummy,4,{}
+dummy,5,{}
+linear,1,{}
+linear,2,{}
+linear,3,{}
+linear,4,{}
+linear,5,{}
+ridge,1,{'model__alpha': 10}
+ridge,2,{'model__alpha': 1}
+ridge,3,{'model__alpha': 10}
+ridge,4,{'model__alpha': 1}
+ridge,5,{'model__alpha': 10}
+random_forest,1,"{'model__max_depth': 10, 'model__min_samples_leaf': 3}"
+random_forest,2,"{'model__max_depth': 10, 'model__min_samples_leaf': 3}"
+random_forest,3,"{'model__max_depth': None, 'model__min_samples_leaf': 3}"
+random_forest,4,"{'model__max_depth': 10, 'model__min_samples_leaf': 3}"
+random_forest,5,"{'model__max_depth': 10, 'model__min_samples_leaf': 3}"
+gradient_boosting,1,"{'model__learning_rate': 0.1, 'model__max_depth': 2, 'model__n_estimators': 200}"
+gradient_boosting,2,"{'model__learning_rate': 0.1, 'model__max_depth': 2, 'model__n_estimators': 200}"
+gradient_boosting,3,"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 100}"
+gradient_boosting,4,"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 100}"
+gradient_boosting,5,"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 100}"

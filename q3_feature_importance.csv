@@ -1,0 +1,17 @@
+model,feature,importance
+Logistic Regression,blind_spot_detection,0.03684010652466553
+Logistic Regression,body_style,0.08498079496478592
+Logistic Regression,crash_imminent_braking,0.0013408601840603973
+Logistic Regression,curb_weight_lbs,-8.195000165791998e-05
+Logistic Regression,drivetrain,0.0418533779684678
+Logistic Regression,forward_collision_warning,0.01064892430375505
+Logistic Regression,lane_departure_warning,0.036826536895538595
+Logistic Regression,model_year,0.009090210404726018
+Random Forest,blind_spot_detection,0.02223856343817896
+Random Forest,body_style,0.05157088165086451
+Random Forest,crash_imminent_braking,0.010761743020112024
+Random Forest,curb_weight_lbs,0.05713691037728021
+Random Forest,drivetrain,0.03312764098603081
+Random Forest,forward_collision_warning,0.013805530867162723
+Random Forest,lane_departure_warning,0.021225495838065996
+Random Forest,model_year,0.023751137745670097
