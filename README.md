@@ -31,6 +31,13 @@ The actual uploaded project uses `vehicle_research/` and `vehicle_analysis.py`; 
 - `q2_geometry_proxy.csv`: supplemental track/height regression, never substituted for SSF.
 - `build.log`, `analysis.log`: execution logs.
 
+## Q1 and Q2:
+
+```bash
+python vehicle_analysis.py vehicle_research
+```
+This will run the metrics for Q1 and Q2.
+
 ## Extended analysis (Q3–Q6)
 
 The project extends the original weight and rollover analyses with additional statistical and machine learning methods to examine vehicle safety, fuel efficiency, crash-test ratings, driver-assistance systems, and real-world driver death rates.
