@@ -34,7 +34,7 @@ The actual uploaded project uses `vehicle_research/` and `vehicle_analysis.py`; 
 ## Q1 and Q2:
 
 ```bash
-python vehicle_analysis.py vehicle_research
+python vehicle_analysis.py
 ```
 This will run the metrics for Q1 and Q2.
 
