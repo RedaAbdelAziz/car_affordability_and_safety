@@ -31,19 +31,6 @@ The actual uploaded project uses `vehicle_research/` and `vehicle_analysis.py`; 
 - `q2_geometry_proxy.csv`: supplemental track/height regression, never substituted for SSF.
 - `build.log`, `analysis.log`: execution logs.
 
-## Integration decisions and limitations
-
-CVS metric values: CW is kg (multiply by 1/0.45359237 for lb); OL/OW/OH/WB/TWF/TWR/F/G are cm (multiply by 10 for mm); WDIST is front/rear percent. Official legend: https://vpic.nhtsa.dot.gov/decoder/CaVehSpec . MYR is the measurement compilation year, NOT a verified model year. The annual catalog filename supplies the reference model year for matching. Some entries were measured several years earlier; 2023 file contains only 109 entries, all measured in 2022. No 2008 catalog supplied. Do not use CVS measurements as exact US-market trims. The match uses normalized make/model, annual catalog year, body and drive compatibility, a small alias list and explicit pickup bed filtering. The candidate medians are not sales-weighted. Missing or uncertain matches remain blank; curb weights with >20% candidate max/min spread are not used. Existing NHTSA values take precedence. The original 28 columns are unchanged except 77 previously missing curb weights. Source and candidate ranges are audited. The proxy is mean front/rear track width divided by overall height, not actual SSF. No center-of-gravity height or actual SSF inferred from CVS.
-
-Recalls: tab-delimited field layout in RCL.txt. Only vehicle recalls with valid year/date and a normalized model key; unique NHTSA campaign counts (not number of records or affected units). Cutoff is end of IIHS fatality observation period, with separate count before start of period. Component categories can overlap. `safety_critical_recalls` is an exploratory definition (brake, steering, airbag, seatbelt, tire, suspension or do-not-drive advisory), not an official risk rating. Unmatched keys have missing counts rather than asserted zeros. Counts are model-level and not exposure-adjusted; do not use counts through the outcome period as prospective predictors. No recall features are used in the original Q1/Q2 models. No recall counts are appended to the rating dataset to avoid temporal leakage. No FARS, complaint, investigation or CRSS records were supplied; these are not integrated.
-
-## Results
-
-Q1 complete cases: 431 -> 500. Main class rows: car 119 -> 132, SUV 162 -> 189, pickup 73 -> 80. NHTSA-only rerun reproduces all original Q1 coefficients exactly. The broader CVS sensitivity changes the car single-vehicle p-value to .0471; it is .1014 when CVS measurements are restricted to the IIHS model-year span, so this result is not robust. Q2 actual SSF: 504 rows both before and after; all main model results identical. The original analysis approximates death counts by rounding rate x exposure; because IIHS publishes adjusted rates, these are not exact observed counts. Interpret the Poisson estimates and CIs as approximate. Observational associations do not establish causation.
-
-The provided archive excludes the original .git metadata, Windows .venv and redundant uncompressed EPA CSV. The compressed original EPA input is included. All relevant original input files, new source files and outputs are included.
-
-
 ## Extended analysis (Q3–Q6)
 
 The project extends the original weight and rollover analyses with additional statistical and machine learning methods to examine vehicle safety, fuel efficiency, crash-test ratings, driver-assistance systems, and real-world driver death rates.
